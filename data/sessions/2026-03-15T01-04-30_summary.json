@@ -1,0 +1,106 @@
+{
+  "sessionId": "2026-03-15T01-04-30",
+  "startedAt": "2026-03-15T01:04:30.350Z",
+  "endedAt": "2026-03-15T01:16:11.164Z",
+  "durationMs": 700814,
+  "startingBalanceCents": 915,
+  "endingBalanceCents": 640,
+  "trades": [
+    {
+      "market": "KXNBATOTAL-26MAR14ORLMIA-240",
+      "side": "yes",
+      "entryPrice": 61,
+      "exitPrice": 62,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T01:04:55.639Z",
+      "closedAt": "2026-03-15T01:08:14.162Z",
+      "holdTimeMs": 198523,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR14PVSOU-139",
+      "side": "no",
+      "entryPrice": 66,
+      "exitPrice": 67,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T01:08:17.637Z",
+      "closedAt": "2026-03-15T01:09:09.482Z",
+      "holdTimeMs": 51845,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14ORLMIA-234",
+      "side": "yes",
+      "entryPrice": 75,
+      "exitPrice": 76,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T01:10:10.436Z",
+      "closedAt": "2026-03-15T01:11:29.132Z",
+      "holdTimeMs": 78696,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR14PVSOU-PV10",
+      "side": "no",
+      "entryPrice": 70,
+      "exitPrice": 82,
+      "netPnlCents": 12,
+      "enteredAt": "2026-03-15T01:12:27.216Z",
+      "closedAt": "2026-03-15T01:12:42.734Z",
+      "holdTimeMs": 15518,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXMLSSPREAD-26MAR14DALSD-SD1",
+      "side": "no",
+      "entryPrice": 69,
+      "currentExitPrice": 70,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T01:05:54.583Z"
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR14PVSOU-PV10",
+      "side": "no",
+      "entryPrice": 80,
+      "currentExitPrice": 81,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T01:13:02.063Z"
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR14DETDAL-4",
+      "side": "yes",
+      "entryPrice": 63,
+      "currentExitPrice": 64,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T01:14:35.256Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 4,
+    "wins": 4,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 15,
+    "totalFeesCents": 0,
+    "netPnlCents": 15,
+    "avgHoldTimeMs": 86145.5,
+    "avgWinCents": 3.75,
+    "avgLossCents": 0,
+    "bestTradeCents": 12,
+    "worstTradeCents": 1,
+    "marketsTraded": [
+      "KXNBATOTAL-26MAR14ORLMIA-240",
+      "KXNCAAMBTOTAL-26MAR14PVSOU-139",
+      "KXNBATOTAL-26MAR14ORLMIA-234",
+      "KXNCAAMBSPREAD-26MAR14PVSOU-PV10"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "3_uncaptured_exits",
+    "drift_-290c"
+  ]
+}

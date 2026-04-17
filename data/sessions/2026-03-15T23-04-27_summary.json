@@ -1,0 +1,123 @@
+{
+  "sessionId": "2026-03-15T23-04-27",
+  "startedAt": "2026-03-15T23:04:27.922Z",
+  "endedAt": "2026-03-15T23:24:08.274Z",
+  "durationMs": 1180352,
+  "startingBalanceCents": 387,
+  "endingBalanceCents": 406,
+  "trades": [
+    {
+      "market": "KXNHLTOTAL-26MAR15SJOTT-9",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 54,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T23:06:14.892Z",
+      "closedAt": "2026-03-15T23:06:40.366Z",
+      "holdTimeMs": 25474,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR15PORPHI-223",
+      "side": "no",
+      "entryPrice": 64,
+      "exitPrice": 68,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T23:06:42.026Z",
+      "closedAt": "2026-03-15T23:10:10.647Z",
+      "holdTimeMs": 208621,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15SJOTT-9",
+      "side": "no",
+      "entryPrice": 57,
+      "exitPrice": 63,
+      "netPnlCents": 6,
+      "enteredAt": "2026-03-15T23:10:52.422Z",
+      "closedAt": "2026-03-15T23:10:54.018Z",
+      "holdTimeMs": 1596,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15SJOTT-9",
+      "side": "no",
+      "entryPrice": 57,
+      "exitPrice": 76,
+      "netPnlCents": 19,
+      "enteredAt": "2026-03-15T23:10:56.207Z",
+      "closedAt": "2026-03-15T23:10:58.617Z",
+      "holdTimeMs": 2410,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLSPREAD-26MAR15ANAMTL-ANA1",
+      "side": "no",
+      "entryPrice": 72,
+      "exitPrice": 54,
+      "netPnlCents": -18,
+      "enteredAt": "2026-03-15T23:13:50.911Z",
+      "closedAt": "2026-03-15T23:15:51.463Z",
+      "holdTimeMs": 120552,
+      "repriceCount": 2
+    },
+    {
+      "market": "KXNBATOTAL-26MAR15PORPHI-232",
+      "side": "no",
+      "entryPrice": 81,
+      "exitPrice": 84,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T23:19:14.324Z",
+      "closedAt": "2026-03-15T23:20:06.379Z",
+      "holdTimeMs": 52055,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR15PORPHI-229",
+      "side": "no",
+      "entryPrice": 75,
+      "exitPrice": 70,
+      "netPnlCents": -5,
+      "enteredAt": "2026-03-15T23:20:49.158Z",
+      "closedAt": "2026-03-15T23:24:06.183Z",
+      "holdTimeMs": 197025,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNBATOTAL-26MAR15PORPHI-229",
+      "side": "no",
+      "entryPrice": 75,
+      "currentExitPrice": 78,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T23:20:49.158Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 7,
+    "wins": 5,
+    "losses": 2,
+    "breakeven": 0,
+    "winRate": 0.7142857142857143,
+    "grossPnlCents": 13,
+    "totalFeesCents": 0,
+    "netPnlCents": 13,
+    "avgHoldTimeMs": 86819,
+    "avgWinCents": 7.2,
+    "avgLossCents": -11.5,
+    "bestTradeCents": 19,
+    "worstTradeCents": -18,
+    "marketsTraded": [
+      "KXNHLTOTAL-26MAR15SJOTT-9",
+      "KXNBATOTAL-26MAR15PORPHI-223",
+      "KXNHLSPREAD-26MAR15ANAMTL-ANA1",
+      "KXNBATOTAL-26MAR15PORPHI-232",
+      "KXNBATOTAL-26MAR15PORPHI-229"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "1_uncaptured_exits"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "sessionId": "2026-03-17T00-21-41",
+  "startedAt": "2026-03-17T00:21:41.828Z",
+  "endedAt": "2026-03-17T00:38:04.291Z",
+  "durationMs": 982463,
+  "startingBalanceCents": 294,
+  "endingBalanceCents": 170,
+  "trades": [
+    {
+      "market": "KXWBCTOTAL-26MAR162000VENITA-9",
+      "side": "yes",
+      "entryPrice": 49,
+      "exitPrice": 52,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-17T00:23:24.005Z",
+      "closedAt": "2026-03-17T00:25:19.562Z",
+      "holdTimeMs": 115557,
+      "repriceCount": 2
+    },
+    {
+      "market": "KXWBCTOTAL-26MAR162000VENITA-8",
+      "side": "yes",
+      "entryPrice": 59,
+      "exitPrice": 62,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-17T00:26:31.573Z",
+      "closedAt": "2026-03-17T00:33:26.836Z",
+      "holdTimeMs": 415263,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLTOTAL-26MAR16BOSNJ-7",
+      "side": "no",
+      "entryPrice": 71,
+      "currentExitPrice": 74,
+      "state": "exitPending",
+      "enteredAt": "2026-03-17T00:24:41.552Z"
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR16UTADAL-6",
+      "side": "yes",
+      "entryPrice": 59,
+      "currentExitPrice": 62,
+      "state": "exitPending",
+      "enteredAt": "2026-03-17T00:34:01.428Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 2,
+    "wins": 2,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 6,
+    "totalFeesCents": 0,
+    "netPnlCents": 6,
+    "avgHoldTimeMs": 265410,
+    "avgWinCents": 3,
+    "avgLossCents": 0,
+    "bestTradeCents": 3,
+    "worstTradeCents": 3,
+    "marketsTraded": [
+      "KXWBCTOTAL-26MAR162000VENITA-9",
+      "KXWBCTOTAL-26MAR162000VENITA-8"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 2,
+        "pnlCents": 6,
+        "avgHoldTimeMs": 265410
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "2_uncaptured_exits",
+    "drift_-130c"
+  ]
+}

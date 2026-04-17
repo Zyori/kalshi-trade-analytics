@@ -1,0 +1,82 @@
+{
+  "sessionId": "2026-04-06T01-22-02",
+  "dataset": "v5",
+  "startedAt": "2026-04-06T01:22:02.432Z",
+  "endedAt": "2026-04-06T02:12:33.926Z",
+  "durationMs": 3031494,
+  "startingBalanceCents": 12617,
+  "endingBalanceCents": 12617,
+  "trades": [],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": [],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "scannerStats": {
+      "samples": 49,
+      "avgTotalBooks": 386,
+      "avgWithBids": 325,
+      "avgTwoSided": 245,
+      "avgRejectReasons": {
+        "price_too_low": 15,
+        "espn_game_final": 110,
+        "awaiting_tracker": 35,
+        "price_too_high": 5,
+        "spread_persistence": 9,
+        "one_sided_book": 80,
+        "espn_pre_game": 42,
+        "espn_too_early": 45,
+        "espn_too_late": 9,
+        "startup_cooldown": 3,
+        "post_crash": 0,
+        "espn_no_match": 28,
+        "book_active": 1,
+        "price_unstable": 0,
+        "spread_too_wide": 0,
+        "low_exit_depth": 0,
+        "no_momentum": 0,
+        "bid_drift_reset": 0,
+        "empty_book": 3,
+        "ask_unstable": 0
+      }
+    }
+  }
+}

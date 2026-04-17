@@ -1,0 +1,86 @@
+{
+  "sessionId": "2026-03-16T23-47-07",
+  "startedAt": "2026-03-16T23:47:07.207Z",
+  "endedAt": "2026-03-17T00:08:21.169Z",
+  "durationMs": 1273962,
+  "startingBalanceCents": 241,
+  "endingBalanceCents": 192,
+  "trades": [
+    {
+      "market": "KXNHLSPREAD-26MAR16LANYR-LA1",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 57,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 7,
+      "enteredAt": "2026-03-16T23:47:07.929Z",
+      "closedAt": "2026-03-16T23:48:53.676Z",
+      "holdTimeMs": 105747,
+      "repriceCount": 1
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNBATOTAL-26MAR16PORBKN-219",
+      "side": "no",
+      "entryPrice": 56,
+      "currentExitPrice": 60,
+      "state": "exitPending",
+      "enteredAt": "2026-03-16T23:57:04.227Z"
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR16LANYR-5",
+      "side": "yes",
+      "entryPrice": 49,
+      "currentExitPrice": 52,
+      "state": "exitPending",
+      "enteredAt": "2026-03-17T00:07:14.572Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 1,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 7,
+    "totalFeesCents": 0,
+    "netPnlCents": 7,
+    "avgHoldTimeMs": 105747,
+    "avgWinCents": 7,
+    "avgLossCents": 0,
+    "bestTradeCents": 7,
+    "worstTradeCents": 7,
+    "marketsTraded": [
+      "KXNHLSPREAD-26MAR16LANYR-LA1"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": 7,
+        "avgHoldTimeMs": 105747
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "2_uncaptured_exits",
+    "drift_-56c"
+  ]
+}

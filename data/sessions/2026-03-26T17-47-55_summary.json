@@ -1,0 +1,92 @@
+{
+  "sessionId": "2026-03-26T17-47-55",
+  "dataset": "v3",
+  "startedAt": "2026-03-26T17:47:55.240Z",
+  "endedAt": "2026-03-26T19:06:22.819Z",
+  "durationMs": 4707579,
+  "startingBalanceCents": 6000,
+  "endingBalanceCents": 5778,
+  "trades": [],
+  "abandonedPositions": [
+    {
+      "market": "KXMLBTOTAL-26MAR261315PITNYM-16",
+      "side": "no",
+      "entryPrice": 74,
+      "currentExitPrice": 77,
+      "state": "exitPending",
+      "enteredAt": "2026-03-26T18:50:00.392Z",
+      "contracts": 3
+    }
+  ],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": [],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 155,
+      "avgActive": 0.7161290322580646,
+      "maxObserved": 2,
+      "maxSlots": 10,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 78,
+      "avgTotalBooks": 626,
+      "avgWithBids": 626,
+      "avgTwoSided": 615,
+      "avgRejectReasons": {
+        "startup_cooldown": 8,
+        "espn_too_early": 38,
+        "espn_pre_game": 500,
+        "spread_persistence": 3,
+        "price_too_low": 3,
+        "book_active": 0,
+        "price_unstable": 0,
+        "bid_drift_reset": 0,
+        "price_too_high": 4,
+        "ask_unstable": 0,
+        "post_crash": 0,
+        "spread_too_wide": 0,
+        "no_momentum": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "sessionId": "2026-03-22T02-19-11",
+  "dataset": "v1",
+  "startedAt": "2026-03-22T02:19:11.707Z",
+  "endedAt": "2026-03-22T03:46:21.263Z",
+  "durationMs": 5229556,
+  "startingBalanceCents": 2625,
+  "endingBalanceCents": 2396,
+  "trades": [
+    {
+      "market": "KXNHLSPREAD-26MAR21BOSDET-DET1",
+      "sport": "nhl",
+      "side": "no",
+      "entryPrice": 80,
+      "exitPrice": 91,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 21,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:21:00.900Z",
+      "closedAt": "2026-03-22T02:22:57.899Z",
+      "holdTimeMs": 116999,
+      "repriceCount": 1,
+      "gameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "11:58",
+        "gameProgress": 0.8005555555555556,
+        "secondsRemaining": 718,
+        "homeTeam": "DET",
+        "awayTeam": "BOS",
+        "homeScore": 2,
+        "awayScore": 2
+      },
+      "entryBook": {
+        "bestBid": 79,
+        "bestAsk": 86,
+        "bidDepth": 1431,
+        "askDepth": 634,
+        "spread": 7,
+        "oppositeBid": 14
+      },
+      "exitGameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "10:43",
+        "gameProgress": 0.8213888888888888,
+        "secondsRemaining": 643,
+        "homeTeam": "DET",
+        "awayTeam": "BOS",
+        "homeScore": 2,
+        "awayScore": 2
+      }
+    },
+    {
+      "market": "KXNBATOTAL-26MAR21GSWATL-234",
+      "sport": "nba",
+      "side": "yes",
+      "entryPrice": 82,
+      "exitPrice": 97,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 29,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:22:48.135Z",
+      "closedAt": "2026-03-22T02:24:28.311Z",
+      "holdTimeMs": 100176,
+      "repriceCount": 1,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "3:34",
+        "gameProgress": 0.9256944444444445,
+        "secondsRemaining": 214,
+        "homeTeam": "ATL",
+        "awayTeam": "GSW",
+        "homeScore": 126,
+        "awayScore": 101
+      },
+      "entryBook": {
+        "bestBid": 81,
+        "bestAsk": 93,
+        "bidDepth": 3554,
+        "askDepth": 238,
+        "spread": 12,
+        "oppositeBid": 7
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "3:34",
+        "gameProgress": 0.9256944444444445,
+        "secondsRemaining": 214,
+        "homeTeam": "ATL",
+        "awayTeam": "GSW",
+        "homeScore": 126,
+        "awayScore": 101
+      }
+    },
+    {
+      "market": "KXNBATOTAL-26MAR21LACDAL-244",
+      "sport": "nba",
+      "side": "yes",
+      "entryPrice": 86,
+      "exitPrice": 94,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 15,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:24:33.899Z",
+      "closedAt": "2026-03-22T02:24:41.927Z",
+      "holdTimeMs": 8028,
+      "repriceCount": 0,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "11:18",
+        "gameProgress": 0.7645833333333333,
+        "secondsRemaining": 678,
+        "homeTeam": "DAL",
+        "awayTeam": "LAC",
+        "homeScore": 101,
+        "awayScore": 100
+      },
+      "entryBook": {
+        "bestBid": 85,
+        "bestAsk": 95,
+        "bidDepth": 15256,
+        "askDepth": 2279,
+        "spread": 10,
+        "oppositeBid": 5
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "11:18",
+        "gameProgress": 0.7645833333333333,
+        "secondsRemaining": 678,
+        "homeTeam": "DAL",
+        "awayTeam": "LAC",
+        "homeScore": 101,
+        "awayScore": 100
+      }
+    },
+    {
+      "market": "KXNBATOTAL-26MAR21GSWATL-240",
+      "sport": "nba",
+      "side": "yes",
+      "entryPrice": 71,
+      "exitPrice": 36,
+      "exitType": "taker",
+      "temperature": "lukewarm",
+      "netPnlCents": -75,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:24:47.153Z",
+      "closedAt": "2026-03-22T02:25:19.851Z",
+      "holdTimeMs": 32698,
+      "repriceCount": 2,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "3:06",
+        "gameProgress": 0.9354166666666667,
+        "secondsRemaining": 186,
+        "homeTeam": "ATL",
+        "awayTeam": "GSW",
+        "homeScore": 126,
+        "awayScore": 103
+      },
+      "entryBook": {
+        "bestBid": 70,
+        "bestAsk": 81,
+        "bidDepth": 4866,
+        "askDepth": 3773,
+        "spread": 11,
+        "oppositeBid": 19
+      },
+      "stopLoss": {
+        "triggerReason": "max_loss(35c_=49.3%_of_entry_71,_threshold_30.2%,_bid_36,_ask_45,_confirmed_5_ticks)",
+        "triggerBid": 36,
+        "triggerAsk": 45,
+        "threshold": 50,
+        "temperature": "lukewarm"
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "2:36",
+        "gameProgress": 0.9458333333333333,
+        "secondsRemaining": 156,
+        "homeTeam": "ATL",
+        "awayTeam": "GSW",
+        "homeScore": 126,
+        "awayScore": 103
+      },
+      "stopLossFollowUp": {
+        "bid2min": 31,
+        "ask2min": 54,
+        "bid5min": null,
+        "ask5min": 1
+      }
+    },
+    {
+      "market": "KXNBASPREAD-26MAR21GSWATL-ATL16",
+      "sport": "nba",
+      "side": "yes",
+      "entryPrice": 89,
+      "exitPrice": 39,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": -105,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:23:56.891Z",
+      "closedAt": "2026-03-22T02:27:35.933Z",
+      "holdTimeMs": 219042,
+      "repriceCount": 2,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "3:34",
+        "gameProgress": 0.9256944444444445,
+        "secondsRemaining": 214,
+        "homeTeam": "ATL",
+        "awayTeam": "GSW",
+        "homeScore": 126,
+        "awayScore": 101
+      },
+      "entryBook": {
+        "bestBid": 88,
+        "bestAsk": 96,
+        "bidDepth": 918,
+        "askDepth": 828,
+        "spread": 8,
+        "oppositeBid": 4
+      },
+      "stopLoss": {
+        "triggerReason": "catastrophic_ask_collapse(ask_46,_threshold_55,_confirmed_5_ticks)",
+        "triggerBid": 39,
+        "triggerAsk": 46,
+        "threshold": 55,
+        "temperature": "warm"
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "56.3",
+        "gameProgress": 1,
+        "secondsRemaining": null,
+        "homeTeam": "ATL",
+        "awayTeam": "GSW",
+        "homeScore": 126,
+        "awayScore": 110
+      },
+      "stopLossFollowUp": {
+        "bid2min": null,
+        "ask2min": 1,
+        "bid5min": null,
+        "ask5min": 1
+      }
+    },
+    {
+      "market": "KXNBASPREAD-26MAR21PHIUTA-UTA3",
+      "sport": "nba",
+      "side": "no",
+      "entryPrice": 74,
+      "exitPrice": 78,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 7,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:28:01.639Z",
+      "closedAt": "2026-03-22T02:29:01.867Z",
+      "holdTimeMs": 60228,
+      "repriceCount": 1,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 2,
+        "clock": "6:58",
+        "gameProgress": 0.3548611111111111,
+        "secondsRemaining": 1858,
+        "homeTeam": "UTA",
+        "awayTeam": "PHI",
+        "homeScore": 47,
+        "awayScore": 50
+      },
+      "entryBook": {
+        "bestBid": 74,
+        "bestAsk": 81,
+        "bidDepth": 2156970,
+        "askDepth": 10093,
+        "spread": 7,
+        "oppositeBid": 19
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 2,
+        "clock": "6:42",
+        "gameProgress": 0.36041666666666666,
+        "secondsRemaining": 1842,
+        "homeTeam": "UTA",
+        "awayTeam": "PHI",
+        "homeScore": 49,
+        "awayScore": 50
+      }
+    },
+    {
+      "market": "KXNBASPREAD-26MAR21LACDAL-DAL8",
+      "sport": "nba",
+      "side": "no",
+      "entryPrice": 87,
+      "exitPrice": 95,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 15,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:24:41.158Z",
+      "closedAt": "2026-03-22T02:31:55.030Z",
+      "holdTimeMs": 433872,
+      "repriceCount": 0,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "11:18",
+        "gameProgress": 0.7645833333333333,
+        "secondsRemaining": 678,
+        "homeTeam": "DAL",
+        "awayTeam": "LAC",
+        "homeScore": 101,
+        "awayScore": 100
+      },
+      "entryBook": {
+        "bestBid": 87,
+        "bestAsk": 96,
+        "bidDepth": 13436,
+        "askDepth": 763,
+        "spread": 9,
+        "oppositeBid": 4
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "8:16",
+        "gameProgress": 0.8277777777777777,
+        "secondsRemaining": 496,
+        "homeTeam": "DAL",
+        "awayTeam": "LAC",
+        "homeScore": 101,
+        "awayScore": 107
+      }
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR21BOSDET-7",
+      "sport": "nhl",
+      "side": "no",
+      "entryPrice": 87,
+      "exitPrice": 98,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 21,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:23:33.593Z",
+      "closedAt": "2026-03-22T02:38:06.253Z",
+      "holdTimeMs": 872660,
+      "repriceCount": 0,
+      "cancelRaceFill": true,
+      "gameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "10:18",
+        "gameProgress": 0.8283333333333334,
+        "secondsRemaining": 618,
+        "homeTeam": "DET",
+        "awayTeam": "BOS",
+        "homeScore": 2,
+        "awayScore": 2
+      },
+      "entryBook": {
+        "bestBid": 56,
+        "bestAsk": 99,
+        "bidDepth": 871,
+        "askDepth": 11,
+        "spread": 43,
+        "oppositeBid": 1
+      },
+      "exitGameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "4:06",
+        "gameProgress": 0.9316666666666666,
+        "secondsRemaining": 246,
+        "homeTeam": "DET",
+        "awayTeam": "BOS",
+        "homeScore": 2,
+        "awayScore": 3
+      }
+    },
+    {
+      "market": "KXNBATOTAL-26MAR21LACDAL-244",
+      "sport": "nba",
+      "side": "yes",
+      "entryPrice": 86,
+      "exitPrice": 91,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 9,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:26:10.700Z",
+      "closedAt": "2026-03-22T02:40:44.363Z",
+      "holdTimeMs": 873663,
+      "repriceCount": 10,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "10:36",
+        "gameProgress": 0.7791666666666667,
+        "secondsRemaining": 636,
+        "homeTeam": "DAL",
+        "awayTeam": "LAC",
+        "homeScore": 101,
+        "awayScore": 102
+      },
+      "entryBook": {
+        "bestBid": 85,
+        "bestAsk": 92,
+        "bidDepth": 15319,
+        "askDepth": 2327,
+        "spread": 7,
+        "oppositeBid": 8
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "4:40",
+        "gameProgress": 0.9027777777777778,
+        "secondsRemaining": 280,
+        "homeTeam": "DAL",
+        "awayTeam": "LAC",
+        "homeScore": 113,
+        "awayScore": 115
+      }
+    },
+    {
+      "market": "KXNHLSPREAD-26MAR21BOSDET-BOS1",
+      "sport": "nhl",
+      "side": "no",
+      "entryPrice": 83,
+      "exitPrice": 2,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": -164,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T02:23:17.302Z",
+      "closedAt": "2026-03-22T02:43:38.423Z",
+      "holdTimeMs": 1221121,
+      "repriceCount": 10,
+      "cancelRaceFill": true,
+      "manualHold": true,
+      "gameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "10:21",
+        "gameProgress": 0.8275,
+        "secondsRemaining": 621,
+        "homeTeam": "DET",
+        "awayTeam": "BOS",
+        "homeScore": 2,
+        "awayScore": 2
+      },
+      "entryBook": {
+        "bestBid": 39,
+        "bestAsk": 93,
+        "bidDepth": 1299,
+        "askDepth": 462,
+        "spread": 54,
+        "oppositeBid": 7
+      },
+      "stopLoss": {
+        "triggerReason": "catastrophic_ask_collapse(ask_16,_threshold_55,_confirmed_5_ticks)",
+        "triggerBid": 2,
+        "triggerAsk": 16,
+        "threshold": 55,
+        "temperature": "warm"
+      },
+      "exitGameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "1:17",
+        "gameProgress": 0.9786111111111111,
+        "secondsRemaining": 77,
+        "homeTeam": "DET",
+        "awayTeam": "BOS",
+        "homeScore": 2,
+        "awayScore": 4
+      },
+      "stopLossFollowUp": {
+        "bid2min": 1,
+        "ask2min": 43,
+        "bid5min": null,
+        "ask5min": 1
+      }
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLTOTAL-26MAR21NYIMTL-9",
+      "side": "no",
+      "entryPrice": 77,
+      "currentExitPrice": 97,
+      "state": "exitPending",
+      "enteredAt": "2026-03-22T02:19:12.336Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 10,
+    "wins": 7,
+    "losses": 3,
+    "breakeven": 0,
+    "winRate": 0.7,
+    "grossPnlCents": -208,
+    "totalFeesCents": 19,
+    "netPnlCents": -227,
+    "avgHoldTimeMs": 393848.7,
+    "avgWinCents": 16.714285714285715,
+    "avgLossCents": -114.66666666666667,
+    "bestTradeCents": 29,
+    "worstTradeCents": -164,
+    "marketsTraded": [
+      "KXNHLSPREAD-26MAR21BOSDET-DET1",
+      "KXNBATOTAL-26MAR21GSWATL-234",
+      "KXNBATOTAL-26MAR21LACDAL-244",
+      "KXNBATOTAL-26MAR21GSWATL-240",
+      "KXNBASPREAD-26MAR21GSWATL-ATL16",
+      "KXNBASPREAD-26MAR21PHIUTA-UTA3",
+      "KXNBASPREAD-26MAR21LACDAL-DAL8",
+      "KXNHLTOTAL-26MAR21BOSDET-7",
+      "KXNHLSPREAD-26MAR21BOSDET-BOS1"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 8,
+        "pnlCents": -159,
+        "avgHoldTimeMs": 480695.125
+      },
+      "lukewarm": {
+        "trades": 1,
+        "pnlCents": -75,
+        "avgHoldTimeMs": 32698
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": 7,
+        "avgHoldTimeMs": 60228
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 172,
+      "avgActive": 2.0174418604651163,
+      "maxObserved": 8,
+      "maxSlots": 8,
+      "pctAtCapacity": 0.023255813953488372
+    },
+    "manualInterventions": {
+      "holds": 1,
+      "dumps": 0,
+      "holdTrades": [
+        "KXNHLSPREAD-26MAR21BOSDET-BOS1"
+      ],
+      "dumpTrades": []
+    },
+    "scannerStats": {
+      "samples": 87,
+      "avgTotalBooks": 686,
+      "avgWithBids": 584,
+      "avgTwoSided": 528,
+      "avgRejectReasons": {
+        "startup_cooldown": 14,
+        "espn_no_match": 351,
+        "price_too_low": 30,
+        "price_unstable": 1,
+        "price_too_high": 25,
+        "espn_pre_game": 4,
+        "espn_game_final": 120,
+        "espn_too_early": 69,
+        "spread_persistence": 46,
+        "book_active": 2,
+        "spread_too_wide": 8,
+        "empty_book": 0,
+        "bid_drift_reset": 0,
+        "low_exit_depth": 5,
+        "post_crash": 1,
+        "no_momentum": 1,
+        "espn_game_ending": 1
+      }
+    }
+  }
+}

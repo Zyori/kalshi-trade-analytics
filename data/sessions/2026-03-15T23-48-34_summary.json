@@ -1,0 +1,158 @@
+{
+  "sessionId": "2026-03-15T23-48-34",
+  "startedAt": "2026-03-15T23:48:34.759Z",
+  "endedAt": "2026-03-16T00:11:31.447Z",
+  "durationMs": 1376688,
+  "startingBalanceCents": 406,
+  "endingBalanceCents": 371,
+  "trades": [
+    {
+      "market": "KXNBASPREAD-26MAR15PORPHI-POR3",
+      "side": "no",
+      "entryPrice": 66,
+      "exitPrice": 70,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T23:51:52.026Z",
+      "closedAt": "2026-03-15T23:52:02.059Z",
+      "holdTimeMs": 10033,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBASPREAD-26MAR15PORPHI-POR3",
+      "side": "no",
+      "entryPrice": 72,
+      "exitPrice": 76,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T23:52:24.796Z",
+      "closedAt": "2026-03-15T23:52:49.735Z",
+      "holdTimeMs": 24939,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15TORMIN-4",
+      "side": "yes",
+      "entryPrice": 58,
+      "exitPrice": 64,
+      "netPnlCents": 6,
+      "enteredAt": "2026-03-15T23:54:01.372Z",
+      "closedAt": "2026-03-15T23:55:49.010Z",
+      "holdTimeMs": 107638,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBASPREAD-26MAR15PORPHI-PHI6",
+      "side": "no",
+      "entryPrice": 55,
+      "exitPrice": 58,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T23:55:58.495Z",
+      "closedAt": "2026-03-15T23:56:04.165Z",
+      "holdTimeMs": 5670,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15ANAMTL-7",
+      "side": "no",
+      "entryPrice": 83,
+      "exitPrice": 89,
+      "netPnlCents": 6,
+      "enteredAt": "2026-03-16T00:03:45.726Z",
+      "closedAt": "2026-03-16T00:04:05.117Z",
+      "holdTimeMs": 19391,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15ANAMTL-6",
+      "side": "no",
+      "entryPrice": 58,
+      "exitPrice": 38,
+      "netPnlCents": -20,
+      "enteredAt": "2026-03-16T00:04:57.310Z",
+      "closedAt": "2026-03-16T00:05:15.097Z",
+      "holdTimeMs": 17787,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXWBCTOTAL-26MAR152000USADOM-8",
+      "side": "yes",
+      "entryPrice": 64,
+      "exitPrice": 72,
+      "netPnlCents": 8,
+      "enteredAt": "2026-03-16T00:07:05.227Z",
+      "closedAt": "2026-03-16T00:09:33.448Z",
+      "holdTimeMs": 148221,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15ANAMTL-7",
+      "side": "no",
+      "entryPrice": 69,
+      "exitPrice": 42,
+      "netPnlCents": -27,
+      "enteredAt": "2026-03-16T00:07:16.473Z",
+      "closedAt": "2026-03-16T00:09:35.041Z",
+      "holdTimeMs": 138568,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXWBCSPREAD-26MAR152000USADOM-USA2",
+      "side": "no",
+      "entryPrice": 60,
+      "exitPrice": 64,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-16T00:09:35.206Z",
+      "closedAt": "2026-03-16T00:11:13.987Z",
+      "holdTimeMs": 98781,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBASPREAD-26MAR15PORPHI-PHI6",
+      "side": "no",
+      "entryPrice": 73,
+      "exitPrice": 63,
+      "netPnlCents": -10,
+      "enteredAt": "2026-03-16T00:11:21.427Z",
+      "closedAt": "2026-03-16T00:11:29.357Z",
+      "holdTimeMs": 7930,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNBASPREAD-26MAR15PORPHI-PHI6",
+      "side": "no",
+      "entryPrice": 73,
+      "currentExitPrice": 77,
+      "state": "exitPending",
+      "enteredAt": "2026-03-16T00:11:21.427Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 10,
+    "wins": 7,
+    "losses": 3,
+    "breakeven": 0,
+    "winRate": 0.7,
+    "grossPnlCents": -22,
+    "totalFeesCents": 0,
+    "netPnlCents": -22,
+    "avgHoldTimeMs": 57895.8,
+    "avgWinCents": 5,
+    "avgLossCents": -19,
+    "bestTradeCents": 8,
+    "worstTradeCents": -27,
+    "marketsTraded": [
+      "KXNBASPREAD-26MAR15PORPHI-POR3",
+      "KXNHLTOTAL-26MAR15TORMIN-4",
+      "KXNBASPREAD-26MAR15PORPHI-PHI6",
+      "KXNHLTOTAL-26MAR15ANAMTL-7",
+      "KXNHLTOTAL-26MAR15ANAMTL-6",
+      "KXWBCTOTAL-26MAR152000USADOM-8",
+      "KXWBCSPREAD-26MAR152000USADOM-USA2"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "1_uncaptured_exits"
+  ]
+}

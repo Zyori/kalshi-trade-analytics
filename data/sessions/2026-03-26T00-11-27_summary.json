@@ -1,0 +1,58 @@
+{
+  "sessionId": "2026-03-26T00-11-27",
+  "dataset": "v2",
+  "startedAt": "2026-03-26T00:11:27.518Z",
+  "endedAt": "2026-03-26T00:12:30.227Z",
+  "durationMs": 62709,
+  "startingBalanceCents": 2449,
+  "endingBalanceCents": 2449,
+  "trades": [],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": [],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "scannerStats": {
+      "samples": 1,
+      "avgTotalBooks": 844,
+      "avgWithBids": 844,
+      "avgTwoSided": 800,
+      "avgRejectReasons": {
+        "startup_cooldown": 739
+      }
+    }
+  }
+}

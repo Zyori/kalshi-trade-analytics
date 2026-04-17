@@ -1,0 +1,277 @@
+{
+  "sessionId": "2026-03-15T02-23-05",
+  "startedAt": "2026-03-15T02:23:05.138Z",
+  "endedAt": "2026-03-15T03:14:38.160Z",
+  "durationMs": 3093022,
+  "startingBalanceCents": 822,
+  "endingBalanceCents": 715,
+  "trades": [
+    {
+      "market": "KXNHLTOTAL-26MAR14DETDAL-3",
+      "side": "yes",
+      "entryPrice": 64,
+      "exitPrice": 65,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:23:11.869Z",
+      "closedAt": "2026-03-15T02:24:06.724Z",
+      "holdTimeMs": 54855,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14ORLMIA-237",
+      "side": "no",
+      "entryPrice": 73,
+      "exitPrice": 77,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T02:30:01.638Z",
+      "closedAt": "2026-03-15T02:30:03.402Z",
+      "holdTimeMs": 1764,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-241",
+      "side": "no",
+      "entryPrice": 68,
+      "exitPrice": 72,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T02:30:21.189Z",
+      "closedAt": "2026-03-15T02:30:26.254Z",
+      "holdTimeMs": 5065,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBASPREAD-26MAR14DENLAL-DEN7",
+      "side": "no",
+      "entryPrice": 77,
+      "exitPrice": 81,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T02:32:45.641Z",
+      "closedAt": "2026-03-15T02:33:22.155Z",
+      "holdTimeMs": 36514,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR14KENNLT-137",
+      "side": "yes",
+      "entryPrice": 58,
+      "exitPrice": 59,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:33:55.077Z",
+      "closedAt": "2026-03-15T02:34:51.510Z",
+      "holdTimeMs": 56433,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR14UVADUKE-DUKE2",
+      "side": "no",
+      "entryPrice": 55,
+      "exitPrice": 56,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:35:21.153Z",
+      "closedAt": "2026-03-15T02:35:49.586Z",
+      "holdTimeMs": 28433,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR14UVADUKE-DUKE2",
+      "side": "no",
+      "entryPrice": 55,
+      "exitPrice": 56,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:35:53.454Z",
+      "closedAt": "2026-03-15T02:36:06.460Z",
+      "holdTimeMs": 13006,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR14UVADUKE-DUKE2",
+      "side": "no",
+      "entryPrice": 56,
+      "exitPrice": 65,
+      "netPnlCents": 9,
+      "enteredAt": "2026-03-15T02:36:07.599Z",
+      "closedAt": "2026-03-15T02:36:08.471Z",
+      "holdTimeMs": 872,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR14UVADUKE-DUKE2",
+      "side": "no",
+      "entryPrice": 57,
+      "exitPrice": 58,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:36:08.727Z",
+      "closedAt": "2026-03-15T02:45:42.948Z",
+      "holdTimeMs": 574221,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-226",
+      "side": "yes",
+      "entryPrice": 76,
+      "exitPrice": 77,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:45:51.296Z",
+      "closedAt": "2026-03-15T02:46:00.163Z",
+      "holdTimeMs": 8867,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR14UVADUKE-DUKE2",
+      "side": "yes",
+      "entryPrice": 55,
+      "exitPrice": 56,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:46:03.184Z",
+      "closedAt": "2026-03-15T02:46:16.051Z",
+      "holdTimeMs": 12867,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-235",
+      "side": "no",
+      "entryPrice": 74,
+      "exitPrice": 75,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:47:48.654Z",
+      "closedAt": "2026-03-15T02:48:11.071Z",
+      "holdTimeMs": 22417,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-235",
+      "side": "no",
+      "entryPrice": 71,
+      "exitPrice": 84,
+      "netPnlCents": 13,
+      "enteredAt": "2026-03-15T02:48:27.192Z",
+      "closedAt": "2026-03-15T02:49:37.250Z",
+      "holdTimeMs": 70058,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-235",
+      "side": "no",
+      "entryPrice": 74,
+      "exitPrice": 79,
+      "netPnlCents": 5,
+      "enteredAt": "2026-03-15T02:50:37.146Z",
+      "closedAt": "2026-03-15T02:50:42.425Z",
+      "holdTimeMs": 5279,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR14CHIVGK-6",
+      "side": "yes",
+      "entryPrice": 64,
+      "exitPrice": 65,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:52:26.057Z",
+      "closedAt": "2026-03-15T03:07:38.144Z",
+      "holdTimeMs": 912087,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-244",
+      "side": "no",
+      "entryPrice": 77,
+      "exitPrice": 78,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T03:08:17.682Z",
+      "closedAt": "2026-03-15T03:08:53.658Z",
+      "holdTimeMs": 35976,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBASPREAD-26MAR14DENLAL-DEN1",
+      "side": "yes",
+      "entryPrice": 73,
+      "exitPrice": 76,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T03:08:55.218Z",
+      "closedAt": "2026-03-15T03:08:57.600Z",
+      "holdTimeMs": 2382,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-244",
+      "side": "no",
+      "entryPrice": 78,
+      "exitPrice": 87,
+      "netPnlCents": 9,
+      "enteredAt": "2026-03-15T03:09:00.019Z",
+      "closedAt": "2026-03-15T03:09:04.300Z",
+      "holdTimeMs": 4281,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-244",
+      "side": "no",
+      "entryPrice": 79,
+      "exitPrice": 80,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T03:09:08.428Z",
+      "closedAt": "2026-03-15T03:09:19.691Z",
+      "holdTimeMs": 11263,
+      "repriceCount": 1
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLTOTAL-26MAR14DETDAL-4",
+      "side": "no",
+      "entryPrice": 64,
+      "currentExitPrice": 65,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T02:23:47.359Z"
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR14SEAVAN-6",
+      "side": "no",
+      "entryPrice": 54,
+      "currentExitPrice": 55,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T02:27:04.091Z"
+    },
+    {
+      "market": "KXNBATOTAL-26MAR14DENLAL-244",
+      "side": "no",
+      "entryPrice": 82,
+      "currentExitPrice": 83,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T03:09:26.672Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 19,
+    "wins": 19,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 62,
+    "totalFeesCents": 0,
+    "netPnlCents": 62,
+    "avgHoldTimeMs": 97717.8947368421,
+    "avgWinCents": 3.263157894736842,
+    "avgLossCents": 0,
+    "bestTradeCents": 13,
+    "worstTradeCents": 1,
+    "marketsTraded": [
+      "KXNHLTOTAL-26MAR14DETDAL-3",
+      "KXNBATOTAL-26MAR14ORLMIA-237",
+      "KXNBATOTAL-26MAR14DENLAL-241",
+      "KXNBASPREAD-26MAR14DENLAL-DEN7",
+      "KXNCAAMBTOTAL-26MAR14KENNLT-137",
+      "KXNCAAMBSPREAD-26MAR14UVADUKE-DUKE2",
+      "KXNBATOTAL-26MAR14DENLAL-226",
+      "KXNBATOTAL-26MAR14DENLAL-235",
+      "KXNHLTOTAL-26MAR14CHIVGK-6",
+      "KXNBATOTAL-26MAR14DENLAL-244",
+      "KXNBASPREAD-26MAR14DENLAL-DEN1"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "3_uncaptured_exits"
+  ]
+}

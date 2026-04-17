@@ -1,0 +1,109 @@
+{
+  "sessionId": "2026-04-04T23-13-16",
+  "dataset": "v4",
+  "startedAt": "2026-04-04T23:13:16.251Z",
+  "endedAt": "2026-04-04T23:15:03.916Z",
+  "durationMs": 107665,
+  "startingBalanceCents": 4659,
+  "endingBalanceCents": 4659,
+  "trades": [
+    {
+      "market": "KXMLBSPREAD-26APR041605LADWSH-LAD7",
+      "eventTicker": null,
+      "sport": "mlb",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 83,
+      "exitPrice": 0,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -332,
+      "contracts": 4,
+      "enteredAt": "2026-04-04T22:50:46.635Z",
+      "closedAt": "2026-04-04T23:13:16.918Z",
+      "holdTimeMs": 1350283,
+      "repriceCount": 0,
+      "needsManualReconciliation": true
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 0,
+    "losses": 1,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": -332,
+    "totalFeesCents": 0,
+    "netPnlCents": -332,
+    "avgHoldTimeMs": 1350283,
+    "avgWinCents": 0,
+    "avgLossCents": -332,
+    "bestTradeCents": -332,
+    "worstTradeCents": -332,
+    "marketsTraded": [
+      "KXMLBSPREAD-26APR041605LADWSH-LAD7"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": -332,
+        "avgHoldTimeMs": 1350283
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "strategyBreakdown": {
+      "maker": {
+        "trades": 1,
+        "pnlCents": -332,
+        "wins": 0,
+        "losses": 1
+      }
+    },
+    "slotUtilization": {
+      "samples": 2,
+      "avgActive": 0,
+      "maxObserved": 0,
+      "maxSlots": 12,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 1,
+      "avgTotalBooks": 901,
+      "avgWithBids": 901,
+      "avgTwoSided": 839,
+      "avgRejectReasons": {
+        "one_sided_book": 62,
+        "espn_too_early": 123,
+        "espn_pre_game": 129,
+        "startup_cooldown": 307,
+        "espn_game_final": 62,
+        "price_too_low": 80,
+        "price_too_high": 9,
+        "price_unstable": 3,
+        "awaiting_tracker": 99,
+        "spread_persistence": 24,
+        "spread_too_wide": 1
+      }
+    }
+  }
+}

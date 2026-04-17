@@ -1,0 +1,56 @@
+{
+  "sessionId": "2026-03-15T16-20-08",
+  "startedAt": "2026-03-15T16:20:08.496Z",
+  "endedAt": "2026-03-15T16:21:17.557Z",
+  "durationMs": 69061,
+  "startingBalanceCents": 519,
+  "endingBalanceCents": 519,
+  "trades": [],
+  "abandonedPositions": [
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-148",
+      "side": "no",
+      "entryPrice": 50,
+      "currentExitPrice": null,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T16:20:09.303Z"
+    },
+    {
+      "market": "KXWTAMATCH-26MAR15DOLBAR-DOL",
+      "side": "no",
+      "entryPrice": 50,
+      "currentExitPrice": 68,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T16:20:09.304Z"
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15BELNAV-NAV",
+      "side": "no",
+      "entryPrice": 47,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-15T16:21:17.474Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": []
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "2_uncaptured_exits",
+    "no_trades"
+  ]
+}

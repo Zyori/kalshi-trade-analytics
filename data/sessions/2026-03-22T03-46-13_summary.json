@@ -1,0 +1,238 @@
+{
+  "sessionId": "2026-03-22T03-46-13",
+  "dataset": "v1",
+  "startedAt": "2026-03-22T03:46:13.684Z",
+  "endedAt": "2026-03-22T03:59:25.758Z",
+  "durationMs": 792074,
+  "startingBalanceCents": 2396,
+  "endingBalanceCents": 2328,
+  "trades": [
+    {
+      "market": "KXNBASPREAD-26MAR21PHIUTA-PHI9",
+      "sport": "nba",
+      "side": "no",
+      "entryPrice": 76,
+      "exitPrice": 27,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -102,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T03:51:00.956Z",
+      "closedAt": "2026-03-22T03:53:43.244Z",
+      "holdTimeMs": 162288,
+      "repriceCount": 3,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "3:02",
+        "gameProgress": 0.9368055555555556,
+        "secondsRemaining": 182,
+        "homeTeam": "UTA",
+        "awayTeam": "PHI",
+        "homeScore": 110,
+        "awayScore": 116
+      },
+      "entryBook": {
+        "bestBid": 75,
+        "bestAsk": 84,
+        "bidDepth": 1703,
+        "askDepth": 781,
+        "spread": 9,
+        "oppositeBid": 16
+      },
+      "stopLoss": {
+        "triggerReason": "max_loss(50c_=65.8%_of_entry_76,_threshold_31.1%,_bid_26,_ask_40,_confirmed_5_ticks)",
+        "triggerBid": 26,
+        "triggerAsk": 40,
+        "threshold": 52,
+        "temperature": "cool"
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "1:27",
+        "gameProgress": 0.9697916666666667,
+        "secondsRemaining": 87,
+        "homeTeam": "UTA",
+        "awayTeam": "PHI",
+        "homeScore": 114,
+        "awayScore": 122
+      },
+      "stopLossFollowUp": {
+        "bid2min": null,
+        "ask2min": 1,
+        "bid5min": null,
+        "ask5min": 1
+      }
+    },
+    {
+      "market": "KXNBATOTAL-26MAR21MILPHX-204",
+      "sport": "nba",
+      "side": "yes",
+      "entryPrice": 86,
+      "exitPrice": 91,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 8,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T03:52:20.714Z",
+      "closedAt": "2026-03-22T03:59:08.124Z",
+      "holdTimeMs": 407410,
+      "repriceCount": 1,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "10:45",
+        "gameProgress": 0.7760416666666666,
+        "secondsRemaining": 645,
+        "homeTeam": "PHX",
+        "awayTeam": "MIL",
+        "homeScore": 84,
+        "awayScore": 81
+      },
+      "entryBook": {
+        "bestBid": 86,
+        "bestAsk": 91,
+        "bidDepth": 17897,
+        "askDepth": 1457,
+        "spread": 5,
+        "oppositeBid": 9
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "7:42",
+        "gameProgress": 0.8395833333333333,
+        "secondsRemaining": 462,
+        "homeTeam": "PHX",
+        "awayTeam": "MIL",
+        "homeScore": 91,
+        "awayScore": 84
+      }
+    },
+    {
+      "market": "KXNBASPREAD-26MAR21MILPHX-MIL3",
+      "sport": "nba",
+      "side": "no",
+      "entryPrice": 80,
+      "exitPrice": 94,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 26,
+      "contracts": 2,
+      "enteredAt": "2026-03-22T03:54:13.253Z",
+      "closedAt": "2026-03-22T03:59:23.460Z",
+      "holdTimeMs": 310207,
+      "repriceCount": 3,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "9:41",
+        "gameProgress": 0.7982638888888889,
+        "secondsRemaining": 581,
+        "homeTeam": "PHX",
+        "awayTeam": "MIL",
+        "homeScore": 84,
+        "awayScore": 84
+      },
+      "entryBook": {
+        "bestBid": 79,
+        "bestAsk": 87,
+        "bidDepth": 2114,
+        "askDepth": 2098,
+        "spread": 8,
+        "oppositeBid": 13
+      },
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "7:26",
+        "gameProgress": 0.8451388888888889,
+        "secondsRemaining": 446,
+        "homeTeam": "PHX",
+        "awayTeam": "MIL",
+        "homeScore": 91,
+        "awayScore": 87
+      }
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 3,
+    "wins": 2,
+    "losses": 1,
+    "breakeven": 0,
+    "winRate": 0.6666666666666666,
+    "grossPnlCents": -60,
+    "totalFeesCents": 8,
+    "netPnlCents": -68,
+    "avgHoldTimeMs": 293301.6666666667,
+    "avgWinCents": 17,
+    "avgLossCents": -102,
+    "bestTradeCents": 26,
+    "worstTradeCents": -102,
+    "marketsTraded": [
+      "KXNBASPREAD-26MAR21PHIUTA-PHI9",
+      "KXNBATOTAL-26MAR21MILPHX-204",
+      "KXNBASPREAD-26MAR21MILPHX-MIL3"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 2,
+        "pnlCents": 34,
+        "avgHoldTimeMs": 358808.5
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": -102,
+        "avgHoldTimeMs": 162288
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 25,
+      "avgActive": 2.52,
+      "maxObserved": 5,
+      "maxSlots": 8,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 13,
+      "avgTotalBooks": 637,
+      "avgWithBids": 493,
+      "avgTwoSided": 474,
+      "avgRejectReasons": {
+        "startup_cooldown": 60,
+        "espn_no_match": 291,
+        "price_too_low": 18,
+        "spread_persistence": 9,
+        "espn_too_early": 4,
+        "espn_game_final": 88,
+        "price_too_high": 9,
+        "espn_game_ending": 11,
+        "price_unstable": 2,
+        "spread_too_wide": 1,
+        "book_active": 1,
+        "bid_drift_reset": 0,
+        "empty_book": 1,
+        "post_crash": 0,
+        "low_exit_depth": 0
+      }
+    }
+  }
+}

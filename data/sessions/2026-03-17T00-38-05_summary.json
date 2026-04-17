@@ -1,0 +1,86 @@
+{
+  "sessionId": "2026-03-17T00-38-05",
+  "startedAt": "2026-03-17T00:38:05.275Z",
+  "endedAt": "2026-03-17T00:44:14.929Z",
+  "durationMs": 369654,
+  "startingBalanceCents": 170,
+  "endingBalanceCents": 244,
+  "trades": [
+    {
+      "market": "KXNHLTOTAL-26MAR16BOSNJ-7",
+      "side": "no",
+      "entryPrice": 71,
+      "exitPrice": 74,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-17T00:38:05.760Z",
+      "closedAt": "2026-03-17T00:39:18.870Z",
+      "holdTimeMs": 73110,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLTOTAL-26MAR16UTADAL-6",
+      "side": "yes",
+      "entryPrice": 59,
+      "currentExitPrice": 62,
+      "state": "exitPending",
+      "enteredAt": "2026-03-17T00:38:05.759Z"
+    },
+    {
+      "market": "KXWBCSPREAD-26MAR162000VENITA-VEN3",
+      "side": "no",
+      "entryPrice": 71,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-17T00:44:14.840Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 1,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 3,
+    "totalFeesCents": 0,
+    "netPnlCents": 3,
+    "avgHoldTimeMs": 73110,
+    "avgWinCents": 3,
+    "avgLossCents": 0,
+    "bestTradeCents": 3,
+    "worstTradeCents": 3,
+    "marketsTraded": [
+      "KXNHLTOTAL-26MAR16BOSNJ-7"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": 3,
+        "avgHoldTimeMs": 73110
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "1_uncaptured_exits",
+    "drift_+71c"
+  ]
+}

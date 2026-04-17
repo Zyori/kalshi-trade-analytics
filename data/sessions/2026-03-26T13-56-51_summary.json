@@ -1,0 +1,88 @@
+{
+  "sessionId": "2026-03-26T13-56-51",
+  "dataset": "v2",
+  "startedAt": "2026-03-26T13:56:51.287Z",
+  "endedAt": "2026-03-26T13:58:24.997Z",
+  "durationMs": 93710,
+  "startingBalanceCents": 2617,
+  "endingBalanceCents": 2617,
+  "trades": [
+    {
+      "market": "KXNBATEAMTOTAL-26MAR25MILPOR-MIL102",
+      "eventTicker": null,
+      "sport": "nba",
+      "side": "yes",
+      "entryPrice": 84,
+      "exitPrice": 0,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -168,
+      "contracts": 2,
+      "enteredAt": "2026-03-26T04:23:08.468Z",
+      "closedAt": "2026-03-26T13:56:51.802Z",
+      "holdTimeMs": 34423334,
+      "repriceCount": 0,
+      "estimatedPnlCents": -168,
+      "kalshiPnlCents": -168,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 2
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 0,
+    "losses": 1,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": -168,
+    "totalFeesCents": 0,
+    "netPnlCents": -168,
+    "avgHoldTimeMs": 34423334,
+    "avgWinCents": 0,
+    "avgLossCents": -168,
+    "bestTradeCents": -168,
+    "worstTradeCents": -168,
+    "marketsTraded": [
+      "KXNBATEAMTOTAL-26MAR25MILPOR-MIL102"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": -168,
+        "avgHoldTimeMs": 34423334
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 1,
+      "avgActive": 0,
+      "maxObserved": 0,
+      "maxSlots": 10,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 1,
+      "avgTotalBooks": 619,
+      "avgWithBids": 619,
+      "avgTwoSided": 596,
+      "avgRejectReasons": {
+        "startup_cooldown": 543
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "sessionId": "2026-03-16T02-38-13",
+  "startedAt": "2026-03-16T02:38:13.216Z",
+  "endedAt": "2026-03-16T02:38:21.295Z",
+  "durationMs": 8079,
+  "startingBalanceCents": 291,
+  "endingBalanceCents": 291,
+  "trades": [],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": []
+  },
+  "dataQuality": "empty",
+  "dataQualityIssues": [
+    "no_trades"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "sessionId": "2026-03-17T00-08-23",
+  "startedAt": "2026-03-17T00:08:23.272Z",
+  "endedAt": "2026-03-17T00:10:32.075Z",
+  "durationMs": 128803,
+  "startingBalanceCents": 192,
+  "endingBalanceCents": 244,
+  "trades": [
+    {
+      "market": "KXNHLTOTAL-26MAR16LANYR-5",
+      "side": "yes",
+      "entryPrice": null,
+      "exitPrice": 52,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": null,
+      "enteredAt": "2026-03-17T00:08:23.775Z",
+      "closedAt": "2026-03-17T00:09:02.096Z",
+      "holdTimeMs": 38321,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNBATOTAL-26MAR16PORBKN-219",
+      "side": "no",
+      "entryPrice": null,
+      "currentExitPrice": null,
+      "state": "exitPending",
+      "enteredAt": "2026-03-17T00:08:23.776Z"
+    },
+    {
+      "market": "KXNHLSPREAD-26MAR16UTADAL-UTA1",
+      "side": "no",
+      "entryPrice": 78,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-17T00:10:31.992Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": null,
+    "totalFeesCents": null,
+    "netPnlCents": null,
+    "avgHoldTimeMs": 38321,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": null,
+    "worstTradeCents": null,
+    "marketsTraded": [
+      "KXNHLTOTAL-26MAR16LANYR-5"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": null,
+        "avgHoldTimeMs": 38321
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "1_uncaptured_exits",
+    "drift_+52c"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "sessionId": "2026-03-15T15-10-10",
+  "startedAt": "2026-03-15T15:10:10.101Z",
+  "endedAt": "2026-03-15T15:12:37.988Z",
+  "durationMs": 147887,
+  "startingBalanceCents": 813,
+  "endingBalanceCents": 758,
+  "trades": [],
+  "abandonedPositions": [
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15JUAARN-ARN",
+      "side": "no",
+      "entryPrice": 55,
+      "currentExitPrice": 60,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T15:11:35.899Z"
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15NFOFUL-3",
+      "side": "no",
+      "entryPrice": 85,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-15T15:12:37.834Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": []
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "1_uncaptured_exits",
+    "no_trades"
+  ]
+}

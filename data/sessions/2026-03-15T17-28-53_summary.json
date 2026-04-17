@@ -1,0 +1,160 @@
+{
+  "sessionId": "2026-03-15T17-28-53",
+  "startedAt": "2026-03-15T17:28:53.745Z",
+  "endedAt": "2026-03-15T17:42:42.281Z",
+  "durationMs": 828536,
+  "startingBalanceCents": 564,
+  "endingBalanceCents": 527,
+  "trades": [
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15DAYVCU-137",
+      "side": "yes",
+      "entryPrice": 55,
+      "exitPrice": 59,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T17:30:31.153Z",
+      "closedAt": "2026-03-15T17:31:53.562Z",
+      "holdTimeMs": 82409,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15DAYVCU-131",
+      "side": "yes",
+      "entryPrice": 75,
+      "exitPrice": 58,
+      "netPnlCents": -17,
+      "enteredAt": "2026-03-15T17:32:38.410Z",
+      "closedAt": "2026-03-15T17:32:59.055Z",
+      "holdTimeMs": 20645,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-157",
+      "side": "no",
+      "entryPrice": 56,
+      "exitPrice": 59,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T17:36:09.594Z",
+      "closedAt": "2026-03-15T17:36:18.902Z",
+      "holdTimeMs": 9308,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE6",
+      "side": "no",
+      "entryPrice": 52,
+      "exitPrice": 64,
+      "netPnlCents": 12,
+      "enteredAt": "2026-03-15T17:36:33.574Z",
+      "closedAt": "2026-03-15T17:36:43.605Z",
+      "holdTimeMs": 10031,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-157",
+      "side": "no",
+      "entryPrice": 58,
+      "exitPrice": 62,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T17:37:20.310Z",
+      "closedAt": "2026-03-15T17:37:35.995Z",
+      "holdTimeMs": 15685,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-148",
+      "side": "yes",
+      "entryPrice": 63,
+      "exitPrice": 66,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T17:38:37.532Z",
+      "closedAt": "2026-03-15T17:39:01.007Z",
+      "holdTimeMs": 23475,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE6",
+      "side": "no",
+      "entryPrice": 68,
+      "exitPrice": 54,
+      "netPnlCents": -14,
+      "enteredAt": "2026-03-15T17:38:29.372Z",
+      "closedAt": "2026-03-15T17:39:29.086Z",
+      "holdTimeMs": 59714,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15VANARK-167",
+      "side": "no",
+      "entryPrice": 77,
+      "exitPrice": 64,
+      "netPnlCents": -13,
+      "enteredAt": "2026-03-15T17:39:46.836Z",
+      "closedAt": "2026-03-15T17:40:19.092Z",
+      "holdTimeMs": 32256,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15DAYVCU-VCU17",
+      "side": "no",
+      "entryPrice": 84,
+      "exitPrice": 76,
+      "netPnlCents": -8,
+      "enteredAt": "2026-03-15T17:39:50.345Z",
+      "closedAt": "2026-03-15T17:41:09.162Z",
+      "holdTimeMs": 78817,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-154",
+      "side": "no",
+      "entryPrice": 60,
+      "exitPrice": 63,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T17:41:42.009Z",
+      "closedAt": "2026-03-15T17:41:49.915Z",
+      "holdTimeMs": 7906,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE3",
+      "side": "no",
+      "entryPrice": 44,
+      "exitPrice": 48,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T17:41:54.002Z",
+      "closedAt": "2026-03-15T17:41:57.528Z",
+      "holdTimeMs": 3526,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 11,
+    "wins": 7,
+    "losses": 4,
+    "breakeven": 0,
+    "winRate": 0.6363636363636364,
+    "grossPnlCents": -19,
+    "totalFeesCents": 0,
+    "netPnlCents": -19,
+    "avgHoldTimeMs": 31252,
+    "avgWinCents": 4.714285714285714,
+    "avgLossCents": -13,
+    "bestTradeCents": 12,
+    "worstTradeCents": -17,
+    "marketsTraded": [
+      "KXNCAAMBTOTAL-26MAR15DAYVCU-137",
+      "KXNCAAMBTOTAL-26MAR15DAYVCU-131",
+      "KXNCAAMBTOTAL-26MAR15PENNYALE-157",
+      "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE6",
+      "KXNCAAMBTOTAL-26MAR15PENNYALE-148",
+      "KXNCAAMBTOTAL-26MAR15VANARK-167",
+      "KXNCAAMBSPREAD-26MAR15DAYVCU-VCU17",
+      "KXNCAAMBTOTAL-26MAR15PENNYALE-154",
+      "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE3"
+    ]
+  },
+  "dataQuality": "verified",
+  "dataQualityIssues": []
+}

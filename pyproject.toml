@@ -1,0 +1,19 @@
+[project]
+name = "kalshi-trade-analytics"
+version = "0.1.0"
+description = "Data analysis of 1,600+ automated event contract trades from a live Kalshi sports trading bot."
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+    "pydantic>=2.7",
+    "numpy>=1.26",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "scikit-learn>=1.5",
+    "scipy>=1.13",
+    "jupyter>=1.0",
+    "ipykernel>=6.29",
+]
+
+[project.scripts]
+export-data = "src.export:main"

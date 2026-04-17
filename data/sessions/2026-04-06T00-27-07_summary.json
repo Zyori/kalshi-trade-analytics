@@ -1,0 +1,158 @@
+{
+  "sessionId": "2026-04-06T00-27-07",
+  "dataset": "v5",
+  "startedAt": "2026-04-06T00:27:07.929Z",
+  "endedAt": "2026-04-06T00:55:33.087Z",
+  "durationMs": 1705158,
+  "startingBalanceCents": 12609,
+  "endingBalanceCents": 12613,
+  "trades": [
+    {
+      "market": "KXNBATOTAL-26APR05INDCLE-234",
+      "eventTicker": null,
+      "sport": "nba",
+      "strategyName": "session",
+      "side": "yes",
+      "entryPrice": 85,
+      "exitPrice": 7,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": -473,
+      "contracts": 6,
+      "enteredAt": "2026-04-06T00:02:09.307Z",
+      "closedAt": "2026-04-06T00:17:48.388899Z",
+      "holdTimeMs": 939081,
+      "repriceCount": 0,
+      "estimatedPnlCents": -473,
+      "kalshiPnlCents": -473,
+      "kalshiFeesCents": 5,
+      "kalshiContracts": 6
+    },
+    {
+      "market": "KXNBATOTAL-26APR05INDCLE-237",
+      "eventTicker": null,
+      "sport": "nba",
+      "strategyName": "session",
+      "side": "yes",
+      "entryPrice": 76,
+      "exitPrice": 1,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": -453,
+      "contracts": 6,
+      "enteredAt": "2026-04-06T00:03:09.300Z",
+      "closedAt": "2026-04-06T00:18:03.023982Z",
+      "holdTimeMs": 893723,
+      "repriceCount": 0,
+      "estimatedPnlCents": -453,
+      "kalshiPnlCents": -453,
+      "kalshiFeesCents": 3,
+      "kalshiContracts": 6
+    },
+    {
+      "market": "KXNBATOTAL-26APR05UTAOKC-253",
+      "eventTicker": "KXNBATOTAL-26APR05UTAOKC",
+      "sport": "nba",
+      "strategyName": "session",
+      "side": "no",
+      "entryPrice": 76,
+      "exitPrice": 78,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 4,
+      "estimatedPnlCents": 4,
+      "contracts": 3,
+      "enteredAt": "2026-04-06T00:50:43.501Z",
+      "closedAt": "2026-04-06T00:50:51.229Z",
+      "holdTimeMs": 7728,
+      "repriceCount": 0,
+      "kalshiOrderIds": [
+        "105c951b-650d-4396-be0a-9f896807aef9"
+      ],
+      "kalshiPnlCents": 4,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 3,
+    "wins": 1,
+    "losses": 2,
+    "breakeven": 0,
+    "winRate": 0.3333333333333333,
+    "grossPnlCents": -912,
+    "totalFeesCents": 10,
+    "netPnlCents": -922,
+    "avgHoldTimeMs": 613510.6666666666,
+    "avgWinCents": 4,
+    "avgLossCents": -463,
+    "bestTradeCents": 4,
+    "worstTradeCents": -473,
+    "marketsTraded": [
+      "KXNBATOTAL-26APR05INDCLE-234",
+      "KXNBATOTAL-26APR05INDCLE-237",
+      "KXNBATOTAL-26APR05UTAOKC-253"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 3,
+        "pnlCents": -922,
+        "avgHoldTimeMs": 613510.6666666666
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "strategyBreakdown": {
+      "session": {
+        "trades": 3,
+        "pnlCents": -922,
+        "wins": 1,
+        "losses": 2
+      }
+    },
+    "scannerStats": {
+      "samples": 27,
+      "avgTotalBooks": 362,
+      "avgWithBids": 350,
+      "avgTwoSided": 303,
+      "avgRejectReasons": {
+        "spread_persistence": 7,
+        "price_too_low": 19,
+        "startup_cooldown": 1,
+        "awaiting_tracker": 43,
+        "one_sided_book": 47,
+        "price_too_high": 5,
+        "book_active": 1,
+        "bid_drift_reset": 0,
+        "price_unstable": 0,
+        "espn_too_early": 121,
+        "espn_pre_game": 83,
+        "espn_no_match": 20,
+        "espn_game_final": 12,
+        "no_momentum": 0,
+        "spread_too_wide": 2,
+        "post_crash": 1,
+        "ask_unstable": 0
+      }
+    }
+  }
+}

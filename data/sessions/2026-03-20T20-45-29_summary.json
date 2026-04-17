@@ -1,0 +1,87 @@
+{
+  "sessionId": "2026-03-20T20-45-29",
+  "dataset": "v1",
+  "startedAt": "2026-03-20T20:45:29.927Z",
+  "endedAt": "2026-03-20T20:47:33.595Z",
+  "durationMs": 123668,
+  "startingBalanceCents": 4547,
+  "endingBalanceCents": 4547,
+  "trades": [],
+  "abandonedPositions": [
+    {
+      "market": "KXNCAAMBTOTAL-26MAR21TEXGONZ-135",
+      "side": "yes",
+      "entryPrice": 74,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-20T20:47:33.503Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": [],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 4,
+      "avgActive": 5.75,
+      "maxObserved": 8,
+      "maxSlots": 8,
+      "pctAtCapacity": 0.5
+    },
+    "scannerStats": {
+      "samples": 2,
+      "avgTotalBooks": 1088,
+      "avgWithBids": 1052,
+      "avgTwoSided": 1034,
+      "avgRejectReasons": {
+        "price_too_low": 399,
+        "spread_persistence": 306,
+        "startup_cooldown": 147,
+        "price_unstable": 151,
+        "price_too_high": 37,
+        "spread_too_wide": 2,
+        "book_active": 3,
+        "no_momentum": 1,
+        "bid_drift_reset": 1
+      }
+    }
+  }
+}

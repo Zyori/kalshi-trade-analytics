@@ -1,0 +1,3328 @@
+{
+  "sessionId": "2026-03-29T01-21-47",
+  "dataset": "v3",
+  "startedAt": "2026-03-29T01:21:47.524Z",
+  "endedAt": "2026-03-29T02:09:39.792Z",
+  "durationMs": 2872268,
+  "startingBalanceCents": 5820,
+  "endingBalanceCents": 5381,
+  "trades": [
+    {
+      "market": "KXNHLTOTAL-26MAR28TORSTL-6",
+      "eventTicker": "KXNHLTOTAL-26MAR28TORSTL",
+      "sport": "nhl",
+      "side": "no",
+      "entryPrice": 84,
+      "exitPrice": 94,
+      "exitType": "maker",
+      "temperature": "freezing",
+      "netPnlCents": 30,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:25:27.341Z",
+      "closedAt": "2026-03-29T01:25:45.923Z",
+      "holdTimeMs": 18582,
+      "repriceCount": 0,
+      "cancelRaceFill": true,
+      "gameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "8:09",
+        "gameProgress": 0.8641666666666666,
+        "secondsRemaining": 489,
+        "homeTeam": "STL",
+        "awayTeam": "TOR",
+        "homeScore": 4,
+        "awayScore": 1
+      },
+      "entryBook": {
+        "bestBid": 83,
+        "bestAsk": 85,
+        "bidDepth": 1111,
+        "askDepth": 906,
+        "spread": 2,
+        "oppositeBid": 15
+      },
+      "entryDecision": {
+        "spreadPercent": 8,
+        "expectedNetPnl": 4,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.13583333333333336,
+        "timeToResolutionMs": 2077092,
+        "trackerAgeMs": 171293,
+        "crashCheck": "drop2m=-22c,net=+25c,ups=7,downs=2,window=90",
+        "isTotalsMarket": true,
+        "marketType": "total",
+        "spreadSize": null
+      },
+      "holdSnapshots": [
+        {
+          "ts": 2143,
+          "bid": 8,
+          "ask": 94,
+          "bidDepth": 12,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 86
+        },
+        {
+          "ts": 12147,
+          "bid": 23,
+          "ask": 94,
+          "bidDepth": 4,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 71
+        }
+      ],
+      "exitGameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "7:41",
+        "gameProgress": 0.8719444444444444,
+        "secondsRemaining": 461,
+        "homeTeam": "STL",
+        "awayTeam": "TOR",
+        "homeScore": 4,
+        "awayScore": 1
+      },
+      "estimatedPnlCents": 28,
+      "kalshiPnlCents": 30,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNHLSPREAD-26MAR28TORSTL-STL2",
+      "eventTicker": "KXNHLSPREAD-26MAR28TORSTL",
+      "sport": "nhl",
+      "side": "yes",
+      "entryPrice": 81,
+      "exitPrice": 92,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 33,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:24:27.509Z",
+      "closedAt": "2026-03-29T01:32:02.128Z",
+      "holdTimeMs": 454619,
+      "repriceCount": 11,
+      "gameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "8:59",
+        "gameProgress": 0.8502777777777778,
+        "secondsRemaining": 539,
+        "homeTeam": "STL",
+        "awayTeam": "TOR",
+        "homeScore": 4,
+        "awayScore": 1
+      },
+      "entryBook": {
+        "bestBid": 81,
+        "bestAsk": 89,
+        "bidDepth": 1322,
+        "askDepth": 1003,
+        "spread": 8,
+        "oppositeBid": 11
+      },
+      "entryDecision": {
+        "spreadPercent": 9,
+        "expectedNetPnl": 5,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.1497222222222222,
+        "timeToResolutionMs": 2175821,
+        "trackerAgeMs": 72569,
+        "crashCheck": "drop2m=0c,net=0c,ups=3,downs=2,window=34",
+        "isTotalsMarket": true,
+        "marketType": "spread",
+        "spreadSize": 2
+      },
+      "exitReasons": [
+        "ask_track_down",
+        "ask_track_down",
+        "ladder_up",
+        "ladder_up_timeout",
+        "ask_track_up",
+        "ask_track_down",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "ask_track_up",
+        "ask_track_up",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 1905,
+          "bid": 80,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 44,
+          "exitPrice": 88,
+          "spread": 8
+        },
+        {
+          "ts": 11927,
+          "bid": 51,
+          "ask": 87,
+          "bidDepth": 16,
+          "askDepth": 88,
+          "exitPrice": 88,
+          "spread": 36
+        },
+        {
+          "ts": 21929,
+          "bid": 51,
+          "ask": 85,
+          "bidDepth": 3,
+          "askDepth": 9,
+          "exitPrice": 86,
+          "spread": 34
+        },
+        {
+          "ts": 31959,
+          "bid": 81,
+          "ask": 84,
+          "bidDepth": 100,
+          "askDepth": 3,
+          "exitPrice": 84,
+          "spread": 3
+        },
+        {
+          "ts": 41970,
+          "bid": 82,
+          "ask": 87,
+          "bidDepth": 100,
+          "askDepth": 17,
+          "exitPrice": 87,
+          "spread": 5
+        },
+        {
+          "ts": 51973,
+          "bid": 74,
+          "ask": 87,
+          "bidDepth": 75,
+          "askDepth": 17,
+          "exitPrice": 87,
+          "spread": 13
+        },
+        {
+          "ts": 61975,
+          "bid": 74,
+          "ask": 87,
+          "bidDepth": 75,
+          "askDepth": 17,
+          "exitPrice": 87,
+          "spread": 13
+        },
+        {
+          "ts": 71979,
+          "bid": 77,
+          "ask": 86,
+          "bidDepth": 50,
+          "askDepth": 3,
+          "exitPrice": 86,
+          "spread": 9
+        },
+        {
+          "ts": 82009,
+          "bid": 82,
+          "ask": 86,
+          "bidDepth": 100,
+          "askDepth": 3,
+          "exitPrice": 86,
+          "spread": 4
+        },
+        {
+          "ts": 92044,
+          "bid": 72,
+          "ask": 85,
+          "bidDepth": 40,
+          "askDepth": 12,
+          "exitPrice": 86,
+          "spread": 13
+        },
+        {
+          "ts": 102070,
+          "bid": 81,
+          "ask": 88,
+          "bidDepth": 100,
+          "askDepth": 17,
+          "exitPrice": 88,
+          "spread": 7
+        },
+        {
+          "ts": 112073,
+          "bid": 51,
+          "ask": 88,
+          "bidDepth": 17,
+          "askDepth": 17,
+          "exitPrice": 88,
+          "spread": 37
+        },
+        {
+          "ts": 122078,
+          "bid": 84,
+          "ask": 88,
+          "bidDepth": 100,
+          "askDepth": 17,
+          "exitPrice": 88,
+          "spread": 4
+        },
+        {
+          "ts": 132081,
+          "bid": 84,
+          "ask": 88,
+          "bidDepth": 100,
+          "askDepth": 17,
+          "exitPrice": 88,
+          "spread": 4
+        },
+        {
+          "ts": 142089,
+          "bid": 84,
+          "ask": 88,
+          "bidDepth": 100,
+          "askDepth": 131,
+          "exitPrice": 88,
+          "spread": 4
+        },
+        {
+          "ts": 152100,
+          "bid": 85,
+          "ask": 86,
+          "bidDepth": 100,
+          "askDepth": 3,
+          "exitPrice": 86,
+          "spread": 1
+        },
+        {
+          "ts": 162119,
+          "bid": 85,
+          "ask": 86,
+          "bidDepth": 100,
+          "askDepth": 40,
+          "exitPrice": 86,
+          "spread": 1
+        },
+        {
+          "ts": 172163,
+          "bid": 52,
+          "ask": 83,
+          "bidDepth": 1,
+          "askDepth": 19,
+          "exitPrice": 86,
+          "spread": 31
+        },
+        {
+          "ts": 184162,
+          "bid": 52,
+          "ask": 84,
+          "bidDepth": 5,
+          "askDepth": 5,
+          "exitPrice": 85,
+          "spread": 32
+        },
+        {
+          "ts": 194190,
+          "bid": 52,
+          "ask": 84,
+          "bidDepth": 5,
+          "askDepth": 5,
+          "exitPrice": 87,
+          "spread": 32
+        },
+        {
+          "ts": 204191,
+          "bid": 18,
+          "ask": 82,
+          "bidDepth": 1,
+          "askDepth": 2,
+          "exitPrice": 87,
+          "spread": 64
+        },
+        {
+          "ts": 214203,
+          "bid": 18,
+          "ask": 87,
+          "bidDepth": 18,
+          "askDepth": 3,
+          "exitPrice": 87,
+          "spread": 69
+        },
+        {
+          "ts": 224235,
+          "bid": 83,
+          "ask": 92,
+          "bidDepth": 100,
+          "askDepth": 2,
+          "exitPrice": 94,
+          "spread": 9
+        },
+        {
+          "ts": 234246,
+          "bid": 83,
+          "ask": 92,
+          "bidDepth": 100,
+          "askDepth": 17,
+          "exitPrice": 94,
+          "spread": 9
+        },
+        {
+          "ts": 244246,
+          "bid": 84,
+          "ask": 92,
+          "bidDepth": 100,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 8
+        },
+        {
+          "ts": 254248,
+          "bid": 5,
+          "ask": 92,
+          "bidDepth": 15,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 87
+        },
+        {
+          "ts": 264249,
+          "bid": 85,
+          "ask": 92,
+          "bidDepth": 100,
+          "askDepth": 220,
+          "exitPrice": 92,
+          "spread": 7
+        },
+        {
+          "ts": 274277,
+          "bid": 27,
+          "ask": 92,
+          "bidDepth": 15,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 65
+        },
+        {
+          "ts": 286277,
+          "bid": 27,
+          "ask": 92,
+          "bidDepth": 17,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 65
+        },
+        {
+          "ts": 296284,
+          "bid": 27,
+          "ask": 92,
+          "bidDepth": 17,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 65
+        },
+        {
+          "ts": 306289,
+          "bid": 9,
+          "ask": 92,
+          "bidDepth": 2,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 83
+        },
+        {
+          "ts": 316289,
+          "bid": 9,
+          "ask": 92,
+          "bidDepth": 2,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 83
+        },
+        {
+          "ts": 326294,
+          "bid": 9,
+          "ask": 92,
+          "bidDepth": 2,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 83
+        },
+        {
+          "ts": 336300,
+          "bid": 9,
+          "ask": 92,
+          "bidDepth": 2,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 83
+        },
+        {
+          "ts": 346308,
+          "bid": 9,
+          "ask": 92,
+          "bidDepth": 2,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 83
+        },
+        {
+          "ts": 356311,
+          "bid": 67,
+          "ask": 92,
+          "bidDepth": 58,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 25
+        },
+        {
+          "ts": 366311,
+          "bid": 67,
+          "ask": 92,
+          "bidDepth": 58,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 25
+        },
+        {
+          "ts": 376323,
+          "bid": 67,
+          "ask": 92,
+          "bidDepth": 58,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 25
+        },
+        {
+          "ts": 386340,
+          "bid": 67,
+          "ask": 92,
+          "bidDepth": 58,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 25
+        },
+        {
+          "ts": 398339,
+          "bid": 67,
+          "ask": 92,
+          "bidDepth": 58,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 25
+        },
+        {
+          "ts": 408344,
+          "bid": 81,
+          "ask": 92,
+          "bidDepth": 23,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 11
+        },
+        {
+          "ts": 418347,
+          "bid": 81,
+          "ask": 92,
+          "bidDepth": 24,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 11
+        },
+        {
+          "ts": 428355,
+          "bid": 86,
+          "ask": 92,
+          "bidDepth": 55,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 6
+        },
+        {
+          "ts": 438360,
+          "bid": 67,
+          "ask": 92,
+          "bidDepth": 1,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 25
+        },
+        {
+          "ts": 448392,
+          "bid": 67,
+          "ask": 92,
+          "bidDepth": 3,
+          "askDepth": 20,
+          "exitPrice": 92,
+          "spread": 25
+        }
+      ],
+      "exitGameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "4:23",
+        "gameProgress": 0.9269444444444445,
+        "secondsRemaining": 263,
+        "homeTeam": "STL",
+        "awayTeam": "TOR",
+        "homeScore": 4,
+        "awayScore": 1
+      },
+      "estimatedPnlCents": 31,
+      "kalshiPnlCents": 33,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXMLBSPREAD-26MAR281910LAAHOU-LAA2",
+      "eventTicker": "KXMLBSPREAD-26MAR281910LAAHOU",
+      "sport": "mlb",
+      "side": "no",
+      "entryPrice": 91,
+      "exitPrice": 98,
+      "exitType": "maker",
+      "temperature": "hot",
+      "netPnlCents": 7,
+      "contracts": 1,
+      "enteredAt": "2026-03-29T01:31:01.846Z",
+      "closedAt": "2026-03-29T01:33:21.609Z",
+      "holdTimeMs": 139763,
+      "repriceCount": 0,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 6,
+        "clock": "0:00",
+        "gameProgress": 0.5555555555555556,
+        "secondsRemaining": 7800,
+        "homeTeam": "HOU",
+        "awayTeam": "LAA",
+        "homeScore": 11,
+        "awayScore": 6
+      },
+      "entryBook": {
+        "bestBid": 91,
+        "bestAsk": 99,
+        "bidDepth": 18387,
+        "askDepth": 1458,
+        "spread": 8,
+        "oppositeBid": 1
+      },
+      "entryDecision": {
+        "spreadPercent": 9,
+        "expectedNetPnl": 5,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.4444444444444444,
+        "timeToResolutionMs": 2363010,
+        "trackerAgeMs": 485532,
+        "crashCheck": "drop2m=-1c,net=+4c,ups=6,downs=4,window=90",
+        "isTotalsMarket": true,
+        "marketType": "spread",
+        "spreadSize": 2
+      },
+      "holdSnapshots": [
+        {
+          "ts": 6001,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 16008,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 26010,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 36017,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 46022,
+          "bid": 91,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 7
+        },
+        {
+          "ts": 56058,
+          "bid": 92,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 6
+        },
+        {
+          "ts": 66061,
+          "bid": 91,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 7
+        },
+        {
+          "ts": 76063,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 86066,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 96078,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 20,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 106086,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 20,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 116094,
+          "bid": 97,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 1
+        },
+        {
+          "ts": 128092,
+          "bid": 92,
+          "ask": 98,
+          "bidDepth": 1011,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 6
+        },
+        {
+          "ts": 138110,
+          "bid": 96,
+          "ask": 98,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 98,
+          "spread": 2
+        }
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 7,
+        "clock": "0:00",
+        "gameProgress": 0.6666666666666666,
+        "secondsRemaining": 5400,
+        "homeTeam": "HOU",
+        "awayTeam": "LAA",
+        "homeScore": 11,
+        "awayScore": 6
+      },
+      "estimatedPnlCents": 5,
+      "kalshiPnlCents": 7,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 1
+    },
+    {
+      "market": "KXMLBTOTAL-26MAR281915KCATL-8",
+      "eventTicker": "KXMLBTOTAL-26MAR281915KCATL",
+      "sport": "mlb",
+      "side": "no",
+      "entryPrice": 85,
+      "exitPrice": 92,
+      "exitType": "maker",
+      "temperature": "freezing",
+      "netPnlCents": 21,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:32:08.900Z",
+      "closedAt": "2026-03-29T01:36:53.410Z",
+      "holdTimeMs": 284510,
+      "repriceCount": 3,
+      "cancelRaceFill": true,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 9,
+        "clock": "0:00",
+        "gameProgress": 0.8888888888888888,
+        "secondsRemaining": 600,
+        "homeTeam": "ATL",
+        "awayTeam": "KCR",
+        "homeScore": 0,
+        "awayScore": 2
+      },
+      "entryBook": {
+        "bestBid": 81,
+        "bestAsk": 95,
+        "bidDepth": 1393,
+        "askDepth": 816,
+        "spread": 14,
+        "oppositeBid": 5
+      },
+      "entryDecision": {
+        "spreadPercent": 11,
+        "expectedNetPnl": 7,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.11111111111111116,
+        "timeToResolutionMs": 2612204,
+        "trackerAgeMs": 536259,
+        "crashCheck": "drop2m=1c,net=-3c,ups=15,downs=4,window=90",
+        "isTotalsMarket": true,
+        "marketType": "total",
+        "spreadSize": null
+      },
+      "exitReasons": [
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 1009,
+          "bid": 17,
+          "ask": 94,
+          "bidDepth": 2,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 77
+        },
+        {
+          "ts": 11010,
+          "bid": 67,
+          "ask": 94,
+          "bidDepth": 4,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 27
+        },
+        {
+          "ts": 21012,
+          "bid": 22,
+          "ask": 93,
+          "bidDepth": 2,
+          "askDepth": 4,
+          "exitPrice": 94,
+          "spread": 71
+        },
+        {
+          "ts": 31025,
+          "bid": 30,
+          "ask": 92,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 62
+        },
+        {
+          "ts": 41033,
+          "bid": 28,
+          "ask": 92,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 64
+        },
+        {
+          "ts": 51037,
+          "bid": 60,
+          "ask": 92,
+          "bidDepth": 40,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 32
+        },
+        {
+          "ts": 61038,
+          "bid": 15,
+          "ask": 93,
+          "bidDepth": 15,
+          "askDepth": 4,
+          "exitPrice": 94,
+          "spread": 78
+        },
+        {
+          "ts": 71056,
+          "bid": 77,
+          "ask": 93,
+          "bidDepth": 40,
+          "askDepth": 4,
+          "exitPrice": 94,
+          "spread": 16
+        },
+        {
+          "ts": 81058,
+          "bid": 26,
+          "ask": 91,
+          "bidDepth": 8,
+          "askDepth": 4,
+          "exitPrice": 92,
+          "spread": 65
+        },
+        {
+          "ts": 91086,
+          "bid": 78,
+          "ask": 91,
+          "bidDepth": 15,
+          "askDepth": 4,
+          "exitPrice": 94,
+          "spread": 13
+        },
+        {
+          "ts": 101090,
+          "bid": 21,
+          "ask": 90,
+          "bidDepth": 2,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 69
+        },
+        {
+          "ts": 111093,
+          "bid": 17,
+          "ask": 90,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 73
+        },
+        {
+          "ts": 121094,
+          "bid": 30,
+          "ask": 90,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 60
+        },
+        {
+          "ts": 131095,
+          "bid": 39,
+          "ask": 90,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 51
+        },
+        {
+          "ts": 141100,
+          "bid": 25,
+          "ask": 90,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 65
+        },
+        {
+          "ts": 151102,
+          "bid": 17,
+          "ask": 90,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 73
+        },
+        {
+          "ts": 161128,
+          "bid": 49,
+          "ask": 90,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 41
+        },
+        {
+          "ts": 171133,
+          "bid": 20,
+          "ask": 90,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 70
+        },
+        {
+          "ts": 183134,
+          "bid": 47,
+          "ask": 90,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 94,
+          "spread": 43
+        },
+        {
+          "ts": 193135,
+          "bid": 79,
+          "ask": 94,
+          "bidDepth": 40,
+          "askDepth": 17,
+          "exitPrice": 94,
+          "spread": 15
+        },
+        {
+          "ts": 203348,
+          "bid": 93,
+          "ask": 94,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 1
+        },
+        {
+          "ts": 213364,
+          "bid": 93,
+          "ask": 94,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 1
+        },
+        {
+          "ts": 223367,
+          "bid": 93,
+          "ask": 94,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 1
+        },
+        {
+          "ts": 233371,
+          "bid": 93,
+          "ask": 94,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 1
+        },
+        {
+          "ts": 243386,
+          "bid": 93,
+          "ask": 94,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 1
+        },
+        {
+          "ts": 253387,
+          "bid": 93,
+          "ask": 94,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 1
+        },
+        {
+          "ts": 263392,
+          "bid": 51,
+          "ask": 94,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 43
+        },
+        {
+          "ts": 273395,
+          "bid": 80,
+          "ask": 92,
+          "bidDepth": 20,
+          "askDepth": 17,
+          "exitPrice": 92,
+          "spread": 12
+        },
+        {
+          "ts": 283409,
+          "bid": 71,
+          "ask": 91,
+          "bidDepth": 5,
+          "askDepth": 14,
+          "exitPrice": 92,
+          "spread": 20
+        }
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 9,
+        "clock": "0:00",
+        "gameProgress": 0.8888888888888888,
+        "secondsRemaining": 600,
+        "homeTeam": "ATL",
+        "awayTeam": "KCR",
+        "homeScore": 0,
+        "awayScore": 2
+      },
+      "estimatedPnlCents": 19,
+      "kalshiPnlCents": 21,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXMLBSPREAD-26MAR281910CWSMIL-MIL7",
+      "eventTicker": "KXMLBSPREAD-26MAR281910CWSMIL",
+      "sport": "mlb",
+      "side": "no",
+      "entryPrice": 88,
+      "exitPrice": 62,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": -83,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:35:26.318Z",
+      "closedAt": "2026-03-29T01:45:48.983Z",
+      "holdTimeMs": 622665,
+      "repriceCount": 4,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 7,
+        "clock": "0:00",
+        "gameProgress": 0.6666666666666666,
+        "secondsRemaining": 5400,
+        "homeTeam": "MIL",
+        "awayTeam": "CHW",
+        "homeScore": 5,
+        "awayScore": 1
+      },
+      "entryBook": {
+        "bestBid": 86,
+        "bestAsk": 99,
+        "bidDepth": 612,
+        "askDepth": 500,
+        "spread": 13,
+        "oppositeBid": 1
+      },
+      "entryDecision": {
+        "spreadPercent": 12,
+        "expectedNetPnl": 8,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.33333333333333337,
+        "timeToResolutionMs": 2076127,
+        "trackerAgeMs": 772416,
+        "crashCheck": "drop2m=-32c,net=+32c,ups=6,downs=9,window=33",
+        "isTotalsMarket": true,
+        "marketType": "spread",
+        "spreadSize": 7
+      },
+      "exitReasons": [
+        "ask_track_down",
+        "stuck_stepdown",
+        "stuck_stepdown",
+        "max_hold_exceeded"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 1718,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 84,
+          "exitPrice": 98,
+          "spread": 33
+        },
+        {
+          "ts": 11946,
+          "bid": 87,
+          "ask": 88,
+          "bidDepth": 500,
+          "askDepth": 84,
+          "exitPrice": 91,
+          "spread": 1
+        },
+        {
+          "ts": 21948,
+          "bid": 87,
+          "ask": 88,
+          "bidDepth": 500,
+          "askDepth": 84,
+          "exitPrice": 91,
+          "spread": 1
+        },
+        {
+          "ts": 31952,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 84,
+          "exitPrice": 91,
+          "spread": 33
+        },
+        {
+          "ts": 41953,
+          "bid": 56,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 84,
+          "exitPrice": 91,
+          "spread": 32
+        },
+        {
+          "ts": 51969,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 91,
+          "spread": 7
+        },
+        {
+          "ts": 61970,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 91,
+          "spread": 7
+        },
+        {
+          "ts": 71978,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 91,
+          "spread": 7
+        },
+        {
+          "ts": 81990,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 91,
+          "spread": 7
+        },
+        {
+          "ts": 91998,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 248,
+          "exitPrice": 91,
+          "spread": 7
+        },
+        {
+          "ts": 102024,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 91,
+          "spread": 7
+        },
+        {
+          "ts": 112026,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 91,
+          "spread": 7
+        },
+        {
+          "ts": 122035,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 91,
+          "spread": 7
+        },
+        {
+          "ts": 132038,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 90,
+          "spread": 7
+        },
+        {
+          "ts": 142054,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 84,
+          "exitPrice": 90,
+          "spread": 33
+        },
+        {
+          "ts": 152067,
+          "bid": 80,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 90,
+          "spread": 7
+        },
+        {
+          "ts": 162132,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 84,
+          "exitPrice": 90,
+          "spread": 33
+        },
+        {
+          "ts": 172141,
+          "bid": 79,
+          "ask": 87,
+          "bidDepth": 1,
+          "askDepth": 250,
+          "exitPrice": 90,
+          "spread": 8
+        },
+        {
+          "ts": 182146,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 192157,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 202164,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 1,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 212166,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 224166,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 234170,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 244172,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 254181,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 264182,
+          "bid": 55,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 89,
+          "spread": 32
+        },
+        {
+          "ts": 274183,
+          "bid": 55,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 89,
+          "spread": 32
+        },
+        {
+          "ts": 284184,
+          "bid": 55,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 89,
+          "spread": 32
+        },
+        {
+          "ts": 294185,
+          "bid": 55,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 89,
+          "spread": 32
+        },
+        {
+          "ts": 304190,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 314192,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 324193,
+          "bid": 79,
+          "ask": 86,
+          "bidDepth": 500,
+          "askDepth": 4,
+          "exitPrice": 89,
+          "spread": 7
+        },
+        {
+          "ts": 334195,
+          "bid": 55,
+          "ask": 86,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 89,
+          "spread": 31
+        },
+        {
+          "ts": 344212,
+          "bid": 76,
+          "ask": 83,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 7
+        },
+        {
+          "ts": 354215,
+          "bid": 73,
+          "ask": 82,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 364218,
+          "bid": 73,
+          "ask": 82,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 374246,
+          "bid": 73,
+          "ask": 82,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 384272,
+          "bid": 73,
+          "ask": 82,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 394284,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 404285,
+          "bid": 73,
+          "ask": 82,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 414287,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 424288,
+          "bid": 75,
+          "ask": 84,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 434301,
+          "bid": 72,
+          "ask": 88,
+          "bidDepth": 25,
+          "askDepth": 109,
+          "exitPrice": 89,
+          "spread": 16
+        },
+        {
+          "ts": 444325,
+          "bid": 73,
+          "ask": 82,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 454353,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 464386,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 474387,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 484389,
+          "bid": 55,
+          "ask": 88,
+          "bidDepth": 111,
+          "askDepth": 84,
+          "exitPrice": 89,
+          "spread": 33
+        },
+        {
+          "ts": 494410,
+          "bid": 69,
+          "ask": 85,
+          "bidDepth": 25,
+          "askDepth": 25,
+          "exitPrice": 89,
+          "spread": 16
+        },
+        {
+          "ts": 504422,
+          "bid": 55,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 89,
+          "spread": 32
+        },
+        {
+          "ts": 514445,
+          "bid": 70,
+          "ask": 79,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 524449,
+          "bid": 70,
+          "ask": 79,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 534449,
+          "bid": 70,
+          "ask": 79,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 546448,
+          "bid": 62,
+          "ask": 71,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 556457,
+          "bid": 62,
+          "ask": 71,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 566458,
+          "bid": 62,
+          "ask": 71,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 576459,
+          "bid": 62,
+          "ask": 71,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 586463,
+          "bid": 62,
+          "ask": 71,
+          "bidDepth": 525,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 596464,
+          "bid": 62,
+          "ask": 71,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 606468,
+          "bid": 62,
+          "ask": 71,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        },
+        {
+          "ts": 616472,
+          "bid": 62,
+          "ask": 71,
+          "bidDepth": 500,
+          "askDepth": 250,
+          "exitPrice": 89,
+          "spread": 9
+        }
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 7,
+        "clock": "0:00",
+        "gameProgress": 0.6666666666666666,
+        "secondsRemaining": 5400,
+        "homeTeam": "MIL",
+        "awayTeam": "CHW",
+        "homeScore": 6,
+        "awayScore": 1
+      },
+      "estimatedPnlCents": -84,
+      "kalshiPnlCents": -83,
+      "kalshiFeesCents": 5,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXMLBTOTAL-26MAR281915NYYSF-6",
+      "eventTicker": "KXMLBTOTAL-26MAR281915NYYSF",
+      "sport": "mlb",
+      "side": "no",
+      "entryPrice": 76,
+      "exitPrice": 77,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 3,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:42:47.100Z",
+      "closedAt": "2026-03-29T01:47:40.113Z",
+      "holdTimeMs": 293013,
+      "repriceCount": 20,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 8,
+        "clock": "0:00",
+        "gameProgress": 0.7777777777777778,
+        "secondsRemaining": 3000,
+        "homeTeam": "SFG",
+        "awayTeam": "NYY",
+        "homeScore": 1,
+        "awayScore": 3
+      },
+      "entryBook": {
+        "bestBid": 76,
+        "bestAsk": 78,
+        "bidDepth": 19849,
+        "askDepth": 19348,
+        "spread": 2,
+        "oppositeBid": 22
+      },
+      "entryDecision": {
+        "spreadPercent": 8,
+        "expectedNetPnl": 4,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.2222222222222222,
+        "timeToResolutionMs": 1980135,
+        "trackerAgeMs": 1168326,
+        "crashCheck": "drop2m=-30c,net=+30c,ups=4,downs=1,window=56",
+        "isTotalsMarket": true,
+        "marketType": "total",
+        "spreadSize": null
+      },
+      "exitReasons": [
+        "ask_track_up",
+        "ladder_up",
+        "ladder_up_timeout",
+        "ladder_up",
+        "ladder_up_timeout",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_up",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "stuck_stepdown",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "stuck_stepdown"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 1525,
+          "bid": 76,
+          "ask": 77,
+          "bidDepth": 225,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 1
+        },
+        {
+          "ts": 11551,
+          "bid": 76,
+          "ask": 78,
+          "bidDepth": 6,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 2
+        },
+        {
+          "ts": 21604,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 506,
+          "askDepth": 40,
+          "exitPrice": 80,
+          "spread": 1
+        },
+        {
+          "ts": 31605,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 506,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 41607,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 506,
+          "askDepth": 40,
+          "exitPrice": 81,
+          "spread": 1
+        },
+        {
+          "ts": 51627,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 485,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 61638,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 485,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 71659,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 485,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 81664,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 485,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 91666,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 485,
+          "askDepth": 40,
+          "exitPrice": 81,
+          "spread": 1
+        },
+        {
+          "ts": 101666,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 485,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 111672,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 485,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 121675,
+          "bid": 75,
+          "ask": 79,
+          "bidDepth": 419,
+          "askDepth": 11,
+          "exitPrice": 81,
+          "spread": 4
+        },
+        {
+          "ts": 131676,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 2294,
+          "askDepth": 43,
+          "exitPrice": 78,
+          "spread": 1
+        },
+        {
+          "ts": 141678,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 2271,
+          "askDepth": 40,
+          "exitPrice": 82,
+          "spread": 1
+        },
+        {
+          "ts": 151681,
+          "bid": 78,
+          "ask": 79,
+          "bidDepth": 402,
+          "askDepth": 14,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 161683,
+          "bid": 75,
+          "ask": 78,
+          "bidDepth": 1940,
+          "askDepth": 43,
+          "exitPrice": 78,
+          "spread": 3
+        },
+        {
+          "ts": 171688,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 2089,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 181695,
+          "bid": 77,
+          "ask": 78,
+          "bidDepth": 2089,
+          "askDepth": 43,
+          "exitPrice": 78,
+          "spread": 1
+        },
+        {
+          "ts": 191714,
+          "bid": 72,
+          "ask": 76,
+          "bidDepth": 1040,
+          "askDepth": 40,
+          "exitPrice": 80,
+          "spread": 4
+        },
+        {
+          "ts": 201715,
+          "bid": 74,
+          "ask": 77,
+          "bidDepth": 1539,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 3
+        },
+        {
+          "ts": 211716,
+          "bid": 74,
+          "ask": 77,
+          "bidDepth": 1039,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 3
+        },
+        {
+          "ts": 221716,
+          "bid": 76,
+          "ask": 78,
+          "bidDepth": 500,
+          "askDepth": 40,
+          "exitPrice": 85,
+          "spread": 2
+        },
+        {
+          "ts": 231718,
+          "bid": 76,
+          "ask": 77,
+          "bidDepth": 1940,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 1
+        },
+        {
+          "ts": 241744,
+          "bid": 76,
+          "ask": 77,
+          "bidDepth": 1940,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 1
+        },
+        {
+          "ts": 251750,
+          "bid": 76,
+          "ask": 77,
+          "bidDepth": 1039,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 1
+        },
+        {
+          "ts": 261752,
+          "bid": 12,
+          "ask": 77,
+          "bidDepth": 10,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 65
+        },
+        {
+          "ts": 271755,
+          "bid": 76,
+          "ask": 77,
+          "bidDepth": 500,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 1
+        },
+        {
+          "ts": 281759,
+          "bid": 76,
+          "ask": 77,
+          "bidDepth": 500,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 1
+        },
+        {
+          "ts": 291765,
+          "bid": 76,
+          "ask": 77,
+          "bidDepth": 500,
+          "askDepth": 3,
+          "exitPrice": 77,
+          "spread": 1
+        }
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 9,
+        "clock": "0:00",
+        "gameProgress": 0.8888888888888888,
+        "secondsRemaining": 600,
+        "homeTeam": "SFG",
+        "awayTeam": "NYY",
+        "homeScore": 1,
+        "awayScore": 3
+      },
+      "estimatedPnlCents": 1,
+      "kalshiPnlCents": 3,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXMLBTOTAL-26MAR281915KCATL-7",
+      "eventTicker": "KXMLBTOTAL-26MAR281915KCATL",
+      "sport": "mlb",
+      "side": "no",
+      "entryPrice": 86,
+      "exitPrice": 1,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": -255,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:50:08.988Z",
+      "closedAt": "2026-03-29T01:50:33.877Z",
+      "holdTimeMs": 24889,
+      "repriceCount": 1,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 9,
+        "clock": "0:00",
+        "gameProgress": 0.8888888888888888,
+        "secondsRemaining": 600,
+        "homeTeam": "ATL",
+        "awayTeam": "KCR",
+        "homeScore": 2,
+        "awayScore": 2
+      },
+      "entryBook": {
+        "bestBid": 86,
+        "bestAsk": 98,
+        "bidDepth": 1080,
+        "askDepth": 516,
+        "spread": 12,
+        "oppositeBid": 2
+      },
+      "entryDecision": {
+        "spreadPercent": 13,
+        "expectedNetPnl": 9,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.11111111111111116,
+        "timeToResolutionMs": 1501437,
+        "trackerAgeMs": 1647026,
+        "crashCheck": "drop2m=-7c,net=0c,ups=10,downs=3,window=90",
+        "isTotalsMarket": true,
+        "marketType": "total",
+        "spreadSize": null
+      },
+      "exitReasons": [
+        "stop_loss_catastrophic"
+      ],
+      "stopLoss": {
+        "triggerReason": "catastrophic_ask_collapse(ask_4,_threshold_45,_confirmed_5_ticks)",
+        "triggerBid": null,
+        "triggerAsk": 4,
+        "threshold": 45,
+        "temperature": "warm"
+      },
+      "holdSnapshots": [
+        {
+          "ts": 270,
+          "bid": 58,
+          "ask": 98,
+          "bidDepth": 1,
+          "askDepth": 24,
+          "exitPrice": 98,
+          "spread": 40
+        },
+        {
+          "ts": 10272,
+          "bid": null,
+          "ask": 4,
+          "bidDepth": 0,
+          "askDepth": 140,
+          "exitPrice": 98,
+          "spread": null
+        }
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 9,
+        "clock": "0:00",
+        "gameProgress": 0.8888888888888888,
+        "secondsRemaining": 600,
+        "homeTeam": "ATL",
+        "awayTeam": "KCR",
+        "homeScore": 2,
+        "awayScore": 2
+      },
+      "estimatedPnlCents": -257,
+      "kalshiPnlCents": -255,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3,
+      "stopLossFollowUp": {
+        "bid2min": null,
+        "ask2min": 1,
+        "bid5min": null,
+        "ask5min": 1
+      }
+    },
+    {
+      "market": "KXMLBSPREAD-26MAR281915NYYSF-NYY4",
+      "eventTicker": "KXMLBSPREAD-26MAR281915NYYSF",
+      "sport": "mlb",
+      "side": "no",
+      "entryPrice": 87,
+      "exitPrice": 92,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": 15,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:39:01.602Z",
+      "closedAt": "2026-03-29T01:53:24.133Z",
+      "holdTimeMs": 862531,
+      "repriceCount": 21,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 8,
+        "clock": "0:00",
+        "gameProgress": 0.7777777777777778,
+        "secondsRemaining": 3000,
+        "homeTeam": "SFG",
+        "awayTeam": "NYY",
+        "homeScore": 1,
+        "awayScore": 3
+      },
+      "entryBook": {
+        "bestBid": 86,
+        "bestAsk": 94,
+        "bidDepth": 20788,
+        "askDepth": 19546,
+        "spread": 8,
+        "oppositeBid": 6
+      },
+      "entryDecision": {
+        "spreadPercent": 11,
+        "expectedNetPnl": 7,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.2222222222222222,
+        "timeToResolutionMs": 2159515,
+        "trackerAgeMs": 989025,
+        "crashCheck": "drop2m=0c,net=0c,ups=4,downs=2,window=90",
+        "isTotalsMarket": true,
+        "marketType": "spread",
+        "spreadSize": 4
+      },
+      "exitReasons": [
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_down",
+        "stuck_stepdown",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "stuck_recovery",
+        "stuck_stepdown",
+        "stuck_recovery",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_up",
+        "stuck_stepdown",
+        "stop_loss_catastrophic"
+      ],
+      "stopLoss": {
+        "triggerReason": "catastrophic_no_asks(threshold_45)",
+        "triggerBid": 99,
+        "triggerAsk": null,
+        "threshold": 45,
+        "temperature": "cool"
+      },
+      "holdSnapshots": [
+        {
+          "ts": 881,
+          "bid": 86,
+          "ask": 94,
+          "bidDepth": 29,
+          "askDepth": 3,
+          "exitPrice": 94,
+          "spread": 8
+        },
+        {
+          "ts": 10884,
+          "bid": 86,
+          "ask": 92,
+          "bidDepth": 40,
+          "askDepth": 40,
+          "exitPrice": 97,
+          "spread": 6
+        },
+        {
+          "ts": 20886,
+          "bid": 86,
+          "ask": 91,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 91,
+          "spread": 5
+        },
+        {
+          "ts": 30894,
+          "bid": 85,
+          "ask": 92,
+          "bidDepth": 40,
+          "askDepth": 105,
+          "exitPrice": 93,
+          "spread": 7
+        },
+        {
+          "ts": 40897,
+          "bid": 28,
+          "ask": 91,
+          "bidDepth": 1,
+          "askDepth": 3,
+          "exitPrice": 91,
+          "spread": 63
+        },
+        {
+          "ts": 50898,
+          "bid": 33,
+          "ask": 91,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 91,
+          "spread": 58
+        },
+        {
+          "ts": 60899,
+          "bid": 35,
+          "ask": 91,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 91,
+          "spread": 56
+        },
+        {
+          "ts": 70900,
+          "bid": 21,
+          "ask": 91,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 91,
+          "spread": 70
+        },
+        {
+          "ts": 80905,
+          "bid": 21,
+          "ask": 91,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 91,
+          "spread": 70
+        },
+        {
+          "ts": 90906,
+          "bid": 21,
+          "ask": 91,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 91,
+          "spread": 70
+        },
+        {
+          "ts": 100908,
+          "bid": 84,
+          "ask": 90,
+          "bidDepth": 23,
+          "askDepth": 22,
+          "exitPrice": 91,
+          "spread": 6
+        },
+        {
+          "ts": 110909,
+          "bid": 32,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 77,
+          "exitPrice": 91,
+          "spread": 58
+        },
+        {
+          "ts": 120911,
+          "bid": 84,
+          "ask": 90,
+          "bidDepth": 40,
+          "askDepth": 43,
+          "exitPrice": 91,
+          "spread": 6
+        },
+        {
+          "ts": 130929,
+          "bid": 21,
+          "ask": 89,
+          "bidDepth": 4,
+          "askDepth": 3,
+          "exitPrice": 89,
+          "spread": 68
+        },
+        {
+          "ts": 140932,
+          "bid": 21,
+          "ask": 89,
+          "bidDepth": 9,
+          "askDepth": 3,
+          "exitPrice": 89,
+          "spread": 68
+        },
+        {
+          "ts": 150935,
+          "bid": 21,
+          "ask": 89,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 89,
+          "spread": 68
+        },
+        {
+          "ts": 160986,
+          "bid": 21,
+          "ask": 89,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 89,
+          "spread": 68
+        },
+        {
+          "ts": 170989,
+          "bid": 21,
+          "ask": 89,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 89,
+          "spread": 68
+        },
+        {
+          "ts": 181000,
+          "bid": 28,
+          "ask": 89,
+          "bidDepth": 5,
+          "askDepth": 3,
+          "exitPrice": 89,
+          "spread": 61
+        },
+        {
+          "ts": 191002,
+          "bid": 28,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 3,
+          "exitPrice": 90,
+          "spread": 62
+        },
+        {
+          "ts": 201003,
+          "bid": 40,
+          "ask": 90,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 90,
+          "spread": 50
+        },
+        {
+          "ts": 211007,
+          "bid": 21,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 3,
+          "exitPrice": 90,
+          "spread": 69
+        },
+        {
+          "ts": 221018,
+          "bid": 34,
+          "ask": 82,
+          "bidDepth": 4,
+          "askDepth": 21,
+          "exitPrice": 90,
+          "spread": 48
+        },
+        {
+          "ts": 231041,
+          "bid": 82,
+          "ask": 89,
+          "bidDepth": 40,
+          "askDepth": 4,
+          "exitPrice": 97,
+          "spread": 7
+        },
+        {
+          "ts": 241070,
+          "bid": 72,
+          "ask": 89,
+          "bidDepth": 7,
+          "askDepth": 4,
+          "exitPrice": 97,
+          "spread": 17
+        },
+        {
+          "ts": 251102,
+          "bid": 71,
+          "ask": 88,
+          "bidDepth": 40,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 17
+        },
+        {
+          "ts": 261103,
+          "bid": 29,
+          "ask": 89,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 95,
+          "spread": 60
+        },
+        {
+          "ts": 271120,
+          "bid": 31,
+          "ask": 91,
+          "bidDepth": 4,
+          "askDepth": 62,
+          "exitPrice": 97,
+          "spread": 60
+        },
+        {
+          "ts": 281132,
+          "bid": 27,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 90,
+          "spread": 63
+        },
+        {
+          "ts": 291156,
+          "bid": 37,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 90,
+          "spread": 53
+        },
+        {
+          "ts": 301162,
+          "bid": 29,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 90,
+          "spread": 61
+        },
+        {
+          "ts": 311164,
+          "bid": 30,
+          "ask": 91,
+          "bidDepth": 4,
+          "askDepth": 62,
+          "exitPrice": 94,
+          "spread": 61
+        },
+        {
+          "ts": 321164,
+          "bid": 43,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 90,
+          "spread": 47
+        },
+        {
+          "ts": 331164,
+          "bid": 31,
+          "ask": 91,
+          "bidDepth": 4,
+          "askDepth": 62,
+          "exitPrice": 96,
+          "spread": 60
+        },
+        {
+          "ts": 341173,
+          "bid": 32,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 90,
+          "spread": 58
+        },
+        {
+          "ts": 351174,
+          "bid": 33,
+          "ask": 90,
+          "bidDepth": 4,
+          "askDepth": 62,
+          "exitPrice": 97,
+          "spread": 57
+        },
+        {
+          "ts": 361175,
+          "bid": 21,
+          "ask": 88,
+          "bidDepth": 5,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 67
+        },
+        {
+          "ts": 371179,
+          "bid": 30,
+          "ask": 88,
+          "bidDepth": 7,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 58
+        },
+        {
+          "ts": 381180,
+          "bid": 21,
+          "ask": 88,
+          "bidDepth": 7,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 67
+        },
+        {
+          "ts": 391184,
+          "bid": 21,
+          "ask": 88,
+          "bidDepth": 12,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 67
+        },
+        {
+          "ts": 401188,
+          "bid": 38,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 49
+        },
+        {
+          "ts": 411211,
+          "bid": 35,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 52
+        },
+        {
+          "ts": 421213,
+          "bid": 35,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 52
+        },
+        {
+          "ts": 431214,
+          "bid": 27,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 60
+        },
+        {
+          "ts": 441214,
+          "bid": 21,
+          "ask": 87,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 66
+        },
+        {
+          "ts": 451217,
+          "bid": 27,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 61
+        },
+        {
+          "ts": 461230,
+          "bid": 34,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 54
+        },
+        {
+          "ts": 471243,
+          "bid": 27,
+          "ask": 86,
+          "bidDepth": 7,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 59
+        },
+        {
+          "ts": 481250,
+          "bid": 21,
+          "ask": 86,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 65
+        },
+        {
+          "ts": 491253,
+          "bid": 21,
+          "ask": 86,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 65
+        },
+        {
+          "ts": 501255,
+          "bid": 21,
+          "ask": 86,
+          "bidDepth": 4,
+          "askDepth": 4,
+          "exitPrice": 88,
+          "spread": 65
+        },
+        {
+          "ts": 511262,
+          "bid": 21,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 67
+        },
+        {
+          "ts": 521264,
+          "bid": 21,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 67
+        },
+        {
+          "ts": 531272,
+          "bid": 27,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 61
+        },
+        {
+          "ts": 541291,
+          "bid": 31,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 57
+        },
+        {
+          "ts": 551300,
+          "bid": 21,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 67
+        },
+        {
+          "ts": 561304,
+          "bid": 33,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 55
+        },
+        {
+          "ts": 571304,
+          "bid": 21,
+          "ask": 88,
+          "bidDepth": 4,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 67
+        },
+        {
+          "ts": 581318,
+          "bid": 30,
+          "ask": 88,
+          "bidDepth": 7,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 58
+        },
+        {
+          "ts": 593314,
+          "bid": 21,
+          "ask": 88,
+          "bidDepth": 7,
+          "askDepth": 1,
+          "exitPrice": 88,
+          "spread": 67
+        },
+        {
+          "ts": 603579,
+          "bid": 21,
+          "ask": 97,
+          "bidDepth": 7,
+          "askDepth": 50,
+          "exitPrice": 88,
+          "spread": 76
+        },
+        {
+          "ts": 613583,
+          "bid": 27,
+          "ask": 97,
+          "bidDepth": 7,
+          "askDepth": 50,
+          "exitPrice": 88,
+          "spread": 70
+        },
+        {
+          "ts": 623583,
+          "bid": 32,
+          "ask": 98,
+          "bidDepth": 7,
+          "askDepth": 23,
+          "exitPrice": 88,
+          "spread": 66
+        },
+        {
+          "ts": 633612,
+          "bid": 21,
+          "ask": 98,
+          "bidDepth": 7,
+          "askDepth": 23,
+          "exitPrice": 88,
+          "spread": 77
+        },
+        {
+          "ts": 643615,
+          "bid": 32,
+          "ask": 96,
+          "bidDepth": 7,
+          "askDepth": 23,
+          "exitPrice": 88,
+          "spread": 64
+        }
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 9,
+        "clock": "0:00",
+        "gameProgress": 0.8888888888888888,
+        "secondsRemaining": 600,
+        "homeTeam": "SFG",
+        "awayTeam": "NYY",
+        "homeScore": 1,
+        "awayScore": 3
+      },
+      "estimatedPnlCents": 12,
+      "kalshiPnlCents": 15,
+      "kalshiFeesCents": 1,
+      "kalshiContracts": 3,
+      "stopLossFollowUp": {
+        "bid2min": 99,
+        "ask2min": null,
+        "bid5min": 85,
+        "ask5min": null
+      }
+    },
+    {
+      "market": "KXMLBSPREAD-26MAR281910LAAHOU-HOU4",
+      "eventTicker": "KXMLBSPREAD-26MAR281910LAAHOU",
+      "sport": "mlb",
+      "side": "yes",
+      "entryPrice": 76,
+      "exitPrice": 82,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 18,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:55:01.429Z",
+      "closedAt": "2026-03-29T01:56:19.376Z",
+      "holdTimeMs": 77947,
+      "repriceCount": 8,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 8,
+        "clock": "0:00",
+        "gameProgress": 0.7777777777777778,
+        "secondsRemaining": 3000,
+        "homeTeam": "HOU",
+        "awayTeam": "LAA",
+        "homeScore": 11,
+        "awayScore": 6
+      },
+      "entryBook": {
+        "bestBid": 74,
+        "bestAsk": 82,
+        "bidDepth": 249,
+        "askDepth": 20790,
+        "spread": 8,
+        "oppositeBid": 18
+      },
+      "entryDecision": {
+        "spreadPercent": 8,
+        "expectedNetPnl": 4,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.2222222222222222,
+        "timeToResolutionMs": 902688,
+        "trackerAgeMs": 1945854,
+        "crashCheck": "drop2m=1c,net=-1c,ups=3,downs=2,window=90",
+        "isTotalsMarket": true,
+        "marketType": "spread",
+        "spreadSize": 4
+      },
+      "exitReasons": [
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_up",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 372,
+          "bid": 74,
+          "ask": 79,
+          "bidDepth": 62,
+          "askDepth": 40,
+          "exitPrice": 81,
+          "spread": 5
+        },
+        {
+          "ts": 10373,
+          "bid": 76,
+          "ask": 77,
+          "bidDepth": 63,
+          "askDepth": 40,
+          "exitPrice": 79,
+          "spread": 1
+        },
+        {
+          "ts": 20376,
+          "bid": 76,
+          "ask": 79,
+          "bidDepth": 63,
+          "askDepth": 3,
+          "exitPrice": 79,
+          "spread": 3
+        },
+        {
+          "ts": 30380,
+          "bid": 76,
+          "ask": 80,
+          "bidDepth": 40,
+          "askDepth": 40,
+          "exitPrice": 85,
+          "spread": 4
+        },
+        {
+          "ts": 40386,
+          "bid": 76,
+          "ask": 81,
+          "bidDepth": 1,
+          "askDepth": 3,
+          "exitPrice": 81,
+          "spread": 5
+        },
+        {
+          "ts": 50387,
+          "bid": 76,
+          "ask": 79,
+          "bidDepth": 63,
+          "askDepth": 3,
+          "exitPrice": 79,
+          "spread": 3
+        },
+        {
+          "ts": 60401,
+          "bid": 76,
+          "ask": 80,
+          "bidDepth": 63,
+          "askDepth": 40,
+          "exitPrice": 81,
+          "spread": 4
+        },
+        {
+          "ts": 70403,
+          "bid": 75,
+          "ask": 83,
+          "bidDepth": 63,
+          "askDepth": 16,
+          "exitPrice": 85,
+          "spread": 8
+        }
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 8,
+        "clock": "0:00",
+        "gameProgress": 0.7777777777777778,
+        "secondsRemaining": 3000,
+        "homeTeam": "HOU",
+        "awayTeam": "LAA",
+        "homeScore": 11,
+        "awayScore": 6
+      },
+      "estimatedPnlCents": 16,
+      "kalshiPnlCents": 18,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXMLBSPREAD-26MAR281910LAAHOU-HOU4",
+      "eventTicker": "KXMLBSPREAD-26MAR281910LAAHOU",
+      "sport": "mlb",
+      "side": "yes",
+      "entryPrice": 81,
+      "exitPrice": 86,
+      "exitType": "maker",
+      "temperature": "freezing",
+      "netPnlCents": 15,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T01:56:54.455Z",
+      "closedAt": "2026-03-29T01:57:24.731Z",
+      "holdTimeMs": 30276,
+      "repriceCount": 4,
+      "cancelRaceFill": true,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 8,
+        "clock": "0:00",
+        "gameProgress": 0.7777777777777778,
+        "secondsRemaining": 3000,
+        "homeTeam": "HOU",
+        "awayTeam": "LAA",
+        "homeScore": 11,
+        "awayScore": 6
+      },
+      "entryBook": {
+        "bestBid": 77,
+        "bestAsk": 85,
+        "bidDepth": 265,
+        "askDepth": 704,
+        "spread": 8,
+        "oppositeBid": 15
+      },
+      "entryDecision": {
+        "spreadPercent": 10,
+        "expectedNetPnl": 6,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.2222222222222222,
+        "timeToResolutionMs": 800559,
+        "trackerAgeMs": 2047983,
+        "crashCheck": "drop2m=1c,net=+5c,ups=7,downs=2,window=90",
+        "isTotalsMarket": true,
+        "marketType": "spread",
+        "spreadSize": 4
+      },
+      "exitReasons": [
+        "ask_track_up",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 1398,
+          "bid": 77,
+          "ask": 84,
+          "bidDepth": 38,
+          "askDepth": 3,
+          "exitPrice": 84,
+          "spread": 7
+        },
+        {
+          "ts": 11408,
+          "bid": 73,
+          "ask": 91,
+          "bidDepth": 43,
+          "askDepth": 18,
+          "exitPrice": 91,
+          "spread": 18
+        },
+        {
+          "ts": 21412,
+          "bid": 85,
+          "ask": 89,
+          "bidDepth": 38,
+          "askDepth": 3,
+          "exitPrice": 89,
+          "spread": 4
+        }
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 8,
+        "clock": "0:00",
+        "gameProgress": 0.7777777777777778,
+        "secondsRemaining": 3000,
+        "homeTeam": "HOU",
+        "awayTeam": "LAA",
+        "homeScore": 11,
+        "awayScore": 6
+      },
+      "estimatedPnlCents": 13,
+      "kalshiPnlCents": 15,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNBATOTAL-26MAR28CHIMEM-243",
+      "eventTicker": "KXNBATOTAL-26MAR28CHIMEM",
+      "sport": "nba",
+      "side": "yes",
+      "entryPrice": 76,
+      "exitPrice": 82,
+      "exitType": "maker",
+      "temperature": "freezing",
+      "netPnlCents": 16,
+      "contracts": 3,
+      "enteredAt": "2026-03-29T02:04:03.973Z",
+      "closedAt": "2026-03-29T02:04:27.967Z",
+      "holdTimeMs": 23994,
+      "repriceCount": 2,
+      "cancelRaceFill": true,
+      "gameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "10:05",
+        "gameProgress": 0.7899305555555556,
+        "secondsRemaining": 605,
+        "homeTeam": "MEM",
+        "awayTeam": "CHI",
+        "homeScore": 100,
+        "awayScore": 96
+      },
+      "entryBook": {
+        "bestBid": 69,
+        "bestAsk": 83,
+        "bidDepth": 21547,
+        "askDepth": 24446,
+        "spread": 14,
+        "oppositeBid": 17
+      },
+      "entryDecision": {
+        "spreadPercent": 8,
+        "expectedNetPnl": 4,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.21006944444444442,
+        "timeToResolutionMs": 3356278,
+        "trackerAgeMs": 2492135,
+        "crashCheck": "drop2m=0c,net=0c,ups=4,downs=4,window=90",
+        "isTotalsMarket": true,
+        "marketType": "total",
+        "spreadSize": null
+      },
+      "exitReasons": [
+        "ask_track_up",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 94,
+          "bid": 70,
+          "ask": 83,
+          "bidDepth": 255,
+          "askDepth": 148,
+          "exitPrice": 82,
+          "spread": 13
+        },
+        {
+          "ts": 10095,
+          "bid": 69,
+          "ask": 83,
+          "bidDepth": 50,
+          "askDepth": 220,
+          "exitPrice": 84,
+          "spread": 14
+        },
+        {
+          "ts": 20099,
+          "bid": 76,
+          "ask": 81,
+          "bidDepth": 77,
+          "askDepth": 3,
+          "exitPrice": 82,
+          "spread": 5
+        }
+      ],
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "10:02",
+        "gameProgress": 0.7909722222222222,
+        "secondsRemaining": 602,
+        "homeTeam": "MEM",
+        "awayTeam": "CHI",
+        "homeScore": 102,
+        "awayScore": 96
+      },
+      "estimatedPnlCents": 16,
+      "kalshiPnlCents": 16,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNBASPREAD-26MAR28CHIMEM-MEM9",
+      "side": "no",
+      "entryPrice": 86,
+      "currentExitPrice": 87,
+      "state": "exitPending",
+      "enteredAt": "2026-03-29T01:50:11.434Z",
+      "contracts": 3
+    }
+  ],
+  "stats": {
+    "totalTrades": 11,
+    "wins": 9,
+    "losses": 2,
+    "breakeven": 0,
+    "winRate": 0.8181818181818182,
+    "grossPnlCents": -173,
+    "totalFeesCents": 7,
+    "netPnlCents": -180,
+    "avgHoldTimeMs": 257526.27272727274,
+    "avgWinCents": 17.555555555555557,
+    "avgLossCents": -169,
+    "bestTradeCents": 33,
+    "worstTradeCents": -255,
+    "marketsTraded": [
+      "KXNHLTOTAL-26MAR28TORSTL-6",
+      "KXNHLSPREAD-26MAR28TORSTL-STL2",
+      "KXMLBSPREAD-26MAR281910LAAHOU-LAA2",
+      "KXMLBTOTAL-26MAR281915KCATL-8",
+      "KXMLBSPREAD-26MAR281910CWSMIL-MIL7",
+      "KXMLBTOTAL-26MAR281915NYYSF-6",
+      "KXMLBTOTAL-26MAR281915KCATL-7",
+      "KXMLBSPREAD-26MAR281915NYYSF-NYY4",
+      "KXMLBSPREAD-26MAR281910LAAHOU-HOU4",
+      "KXNBATOTAL-26MAR28CHIMEM-243"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 1,
+        "pnlCents": 7,
+        "avgHoldTimeMs": 139763
+      },
+      "warm": {
+        "trades": 4,
+        "pnlCents": -290,
+        "avgHoldTimeMs": 491176
+      },
+      "cool": {
+        "trades": 2,
+        "pnlCents": 21,
+        "avgHoldTimeMs": 185480
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 4,
+        "pnlCents": 82,
+        "avgHoldTimeMs": 89340.5
+      }
+    },
+    "slotUtilization": {
+      "samples": 94,
+      "avgActive": 4.74468085106383,
+      "maxObserved": 10,
+      "maxSlots": 12,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 47,
+      "avgTotalBooks": 946,
+      "avgWithBids": 837,
+      "avgTwoSided": 726,
+      "avgRejectReasons": {
+        "startup_cooldown": 20,
+        "one_sided_book": 111,
+        "awaiting_tracker": 92,
+        "price_too_high": 9,
+        "spread_persistence": 23,
+        "espn_too_early": 72,
+        "espn_pre_game": 62,
+        "price_too_low": 87,
+        "espn_game_final": 305,
+        "no_momentum": 1,
+        "espn_no_match": 130,
+        "price_unstable": 1,
+        "book_active": 1,
+        "spread_too_wide": 1,
+        "ask_unstable": 0,
+        "espn_too_late": 12,
+        "post_crash": 0,
+        "bid_drift_reset": 0,
+        "espn_blackout_zone": 9,
+        "stop_loss_cooldown": 3,
+        "empty_book": 0,
+        "low_depth": 0
+      }
+    }
+  }
+}

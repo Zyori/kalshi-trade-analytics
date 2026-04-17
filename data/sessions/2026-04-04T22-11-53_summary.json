@@ -1,0 +1,395 @@
+{
+  "sessionId": "2026-04-04T22-11-53",
+  "dataset": "v4",
+  "startedAt": "2026-04-04T22:11:53.634Z",
+  "endedAt": "2026-04-04T22:22:24.764Z",
+  "durationMs": 631130,
+  "startingBalanceCents": 4965,
+  "endingBalanceCents": 4678,
+  "trades": [
+    {
+      "market": "KXMLBTOTAL-26APR041605LADWSH-13",
+      "eventTicker": "KXMLBTOTAL-26APR041605LADWSH",
+      "sport": "mlb",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 75,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": -10,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T22:18:27.973Z",
+      "closedAt": "2026-04-04T22:18:28.272Z",
+      "holdTimeMs": 299,
+      "repriceCount": 0,
+      "exitBook": {
+        "bestBid": 75,
+        "bestAsk": 76,
+        "bidDepth": 23815,
+        "askDepth": 25284,
+        "spread": 1,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "57528c6b-5148-4694-bfbb-079def913305"
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 7,
+        "clock": "0:00",
+        "gameProgress": 0.7222222222222222,
+        "secondsRemaining": 5400,
+        "homeTeam": "WAS",
+        "awayTeam": "LAD",
+        "homeScore": 2,
+        "awayScore": 10,
+        "scoreDiff": 8,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 72,
+      "kalshiPnlCents": -10,
+      "kalshiFeesCents": 4,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXMLBTOTAL-26APR041605HOUATH-11",
+      "eventTicker": "KXMLBTOTAL-26APR041605HOUATH",
+      "sport": "mlb",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 83,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": -9,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T22:18:27.979Z",
+      "closedAt": "2026-04-04T22:19:02.120Z",
+      "holdTimeMs": 34141,
+      "repriceCount": 3,
+      "exitReasons": [
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 1975,
+          "bid": 84,
+          "ask": 86,
+          "bidDepth": 42,
+          "askDepth": 1217,
+          "exitPrice": 86,
+          "spread": 2
+        },
+        {
+          "ts": 11976,
+          "bid": 80,
+          "ask": 91,
+          "bidDepth": 25,
+          "askDepth": 3,
+          "exitPrice": 91,
+          "spread": 11
+        },
+        {
+          "ts": 21978,
+          "bid": 81,
+          "ask": 85,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 85,
+          "spread": 4
+        },
+        {
+          "ts": 32038,
+          "bid": 81,
+          "ask": 83,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 83,
+          "spread": 2
+        }
+      ],
+      "exitBook": {
+        "bestBid": 83,
+        "bestAsk": 85,
+        "bidDepth": 22688,
+        "askDepth": 21517,
+        "spread": 2,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "e81b2464-2b25-4c0a-ae74-9ade9b75c67d"
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 7,
+        "clock": "0:00",
+        "gameProgress": 0.6666666666666666,
+        "secondsRemaining": 6600,
+        "homeTeam": "ATH",
+        "awayTeam": "HOU",
+        "homeScore": 0,
+        "awayScore": 10,
+        "scoreDiff": 10,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 96,
+      "kalshiPnlCents": -9,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXMLBTOTAL-26APR041605HOUATH-15",
+      "eventTicker": "KXMLBTOTAL-26APR041605HOUATH",
+      "sport": "mlb",
+      "strategyName": "maker",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 72,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": -22,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T22:19:27.809Z",
+      "closedAt": "2026-04-04T22:21:12.975Z",
+      "holdTimeMs": 105166,
+      "repriceCount": 10,
+      "exitReasons": [
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_down",
+        "ladder_up",
+        "ladder_up_timeout",
+        "ask_track_up",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 219,
+          "bid": 71,
+          "ask": 80,
+          "bidDepth": 20,
+          "askDepth": 3,
+          "exitPrice": 84,
+          "spread": 9
+        },
+        {
+          "ts": 10220,
+          "bid": 75,
+          "ask": 78,
+          "bidDepth": 1040,
+          "askDepth": 1043,
+          "exitPrice": 78,
+          "spread": 3
+        },
+        {
+          "ts": 20225,
+          "bid": 32,
+          "ask": 80,
+          "bidDepth": 21,
+          "askDepth": 3,
+          "exitPrice": 84,
+          "spread": 48
+        },
+        {
+          "ts": 30242,
+          "bid": 73,
+          "ask": 74,
+          "bidDepth": 1040,
+          "askDepth": 3,
+          "exitPrice": 74,
+          "spread": 1
+        },
+        {
+          "ts": 40430,
+          "bid": 73,
+          "ask": 75,
+          "bidDepth": 1040,
+          "askDepth": 3,
+          "exitPrice": 75,
+          "spread": 2
+        },
+        {
+          "ts": 50436,
+          "bid": 73,
+          "ask": 75,
+          "bidDepth": 1031,
+          "askDepth": 3,
+          "exitPrice": 75,
+          "spread": 2
+        },
+        {
+          "ts": 60445,
+          "bid": 69,
+          "ask": 75,
+          "bidDepth": 40,
+          "askDepth": 3,
+          "exitPrice": 75,
+          "spread": 6
+        },
+        {
+          "ts": 70446,
+          "bid": 72,
+          "ask": 74,
+          "bidDepth": 1040,
+          "askDepth": 3,
+          "exitPrice": 74,
+          "spread": 2
+        },
+        {
+          "ts": 80446,
+          "bid": 41,
+          "ask": 76,
+          "bidDepth": 40,
+          "askDepth": 24,
+          "exitPrice": 76,
+          "spread": 35
+        },
+        {
+          "ts": 90465,
+          "bid": 72,
+          "ask": 76,
+          "bidDepth": 5040,
+          "askDepth": 2000,
+          "exitPrice": 85,
+          "spread": 4
+        },
+        {
+          "ts": 100467,
+          "bid": 68,
+          "ask": 73,
+          "bidDepth": 40,
+          "askDepth": 21,
+          "exitPrice": 75,
+          "spread": 5
+        }
+      ],
+      "exitBook": {
+        "bestBid": 72,
+        "bestAsk": 76,
+        "bidDepth": 27837,
+        "askDepth": 22991,
+        "spread": 4,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "95e0c913-709c-40b5-9b85-a84282ec8140"
+      ],
+      "eventLossCount": 1,
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 7,
+        "clock": "0:00",
+        "gameProgress": 0.6666666666666666,
+        "secondsRemaining": 6600,
+        "homeTeam": "ATH",
+        "awayTeam": "HOU",
+        "homeScore": 0,
+        "awayScore": 10,
+        "scoreDiff": 10,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 62,
+      "kalshiPnlCents": -22,
+      "kalshiFeesCents": 4,
+      "kalshiContracts": 3
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 3,
+    "wins": 0,
+    "losses": 3,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 240,
+    "totalFeesCents": 281,
+    "netPnlCents": -41,
+    "avgHoldTimeMs": 46535.333333333336,
+    "avgWinCents": 0,
+    "avgLossCents": -13.666666666666666,
+    "bestTradeCents": -9,
+    "worstTradeCents": -22,
+    "marketsTraded": [
+      "KXMLBTOTAL-26APR041605LADWSH-13",
+      "KXMLBTOTAL-26APR041605HOUATH-11",
+      "KXMLBTOTAL-26APR041605HOUATH-15"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 3,
+        "pnlCents": -41,
+        "avgHoldTimeMs": 46535.333333333336
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "strategyBreakdown": {
+      "maker": {
+        "trades": 3,
+        "pnlCents": -41,
+        "wins": 0,
+        "losses": 3
+      }
+    },
+    "slotUtilization": {
+      "samples": 19,
+      "avgActive": 0.2631578947368421,
+      "maxObserved": 1,
+      "maxSlots": 12,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 9,
+      "avgTotalBooks": 792,
+      "avgWithBids": 792,
+      "avgTwoSided": 741,
+      "avgRejectReasons": {
+        "price_too_low": 86,
+        "one_sided_book": 51,
+        "espn_pre_game": 408,
+        "espn_game_final": 59,
+        "startup_cooldown": 27,
+        "awaiting_tracker": 76,
+        "spread_persistence": 13,
+        "price_too_high": 13,
+        "spread_too_wide": 2,
+        "book_active": 2,
+        "no_momentum": 0,
+        "price_unstable": 1,
+        "espn_too_early": 52,
+        "bid_drift_reset": 0,
+        "post_crash": 0
+      }
+    }
+  }
+}

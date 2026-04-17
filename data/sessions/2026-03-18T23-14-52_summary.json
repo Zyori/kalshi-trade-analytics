@@ -1,0 +1,78 @@
+{
+  "sessionId": "2026-03-18T23-14-52",
+  "startedAt": "2026-03-18T23:14:52.921Z",
+  "endedAt": "2026-03-18T23:26:20.968Z",
+  "durationMs": 688047,
+  "startingBalanceCents": 4931,
+  "endingBalanceCents": 4768,
+  "trades": [],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLTOTAL-26MAR18PITCAR-8",
+      "side": "no",
+      "entryPrice": 83,
+      "currentExitPrice": 90,
+      "state": "exitPending",
+      "enteredAt": "2026-03-18T23:14:53.586Z"
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR18NAVYWAKE-WAKE21",
+      "side": "no",
+      "entryPrice": 81,
+      "currentExitPrice": 84,
+      "state": "exitPending",
+      "enteredAt": "2026-03-18T23:26:14.745Z"
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR18NJNYR-7",
+      "side": "no",
+      "entryPrice": 77,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-18T23:26:20.889Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": [],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  }
+}

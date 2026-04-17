@@ -1,0 +1,82 @@
+{
+  "sessionId": "2026-03-15T14-59-36",
+  "startedAt": "2026-03-15T14:59:36.782Z",
+  "endedAt": "2026-03-15T15:09:25.065Z",
+  "durationMs": 588283,
+  "startingBalanceCents": 804,
+  "endingBalanceCents": 727,
+  "trades": [
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15LANSAL-LAN",
+      "side": "yes",
+      "entryPrice": 74,
+      "exitPrice": 75,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T15:00:54.173Z",
+      "closedAt": "2026-03-15T15:01:51.176Z",
+      "holdTimeMs": 57003,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15MUNAVL-1",
+      "side": "no",
+      "entryPrice": 48,
+      "exitPrice": 49,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T15:03:55.952Z",
+      "closedAt": "2026-03-15T15:04:42.510Z",
+      "holdTimeMs": 46558,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15LANSAL-SAL",
+      "side": "no",
+      "entryPrice": 79,
+      "currentExitPrice": 80,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T14:59:43.359Z"
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15NFOFUL-3",
+      "side": "no",
+      "entryPrice": 82,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-15T15:09:24.906Z"
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15LANSAL-LAN",
+      "side": "yes",
+      "entryPrice": 77,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-15T15:09:24.906Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 2,
+    "wins": 2,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 2,
+    "totalFeesCents": 0,
+    "netPnlCents": 2,
+    "avgHoldTimeMs": 51780.5,
+    "avgWinCents": 1,
+    "avgLossCents": 0,
+    "bestTradeCents": 1,
+    "worstTradeCents": 1,
+    "marketsTraded": [
+      "KXATPCHALLENGERMATCH-26MAR15LANSAL-LAN",
+      "KXEPLTOTAL-26MAR15MUNAVL-1"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "1_uncaptured_exits",
+    "drift_-79c"
+  ]
+}

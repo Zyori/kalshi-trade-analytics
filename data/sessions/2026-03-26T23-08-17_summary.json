@@ -1,0 +1,148 @@
+{
+  "sessionId": "2026-03-26T23-08-17",
+  "dataset": "v3",
+  "startedAt": "2026-03-26T23:08:17.356Z",
+  "endedAt": "2026-03-26T23:15:36.872Z",
+  "durationMs": 439516,
+  "startingBalanceCents": 5909,
+  "endingBalanceCents": 5918,
+  "trades": [
+    {
+      "market": "KXMLBSPREAD-26MAR261615TBSTL-STL2",
+      "eventTicker": "KXMLBSPREAD-26MAR261615TBSTL",
+      "sport": "mlb",
+      "side": "yes",
+      "entryPrice": 75,
+      "exitPrice": 78,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 9,
+      "contracts": 3,
+      "enteredAt": "2026-03-26T23:10:07.750Z",
+      "closedAt": "2026-03-26T23:10:10.912Z",
+      "holdTimeMs": 3162,
+      "repriceCount": 0,
+      "gameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 8,
+        "clock": "0:00",
+        "gameProgress": 0.7777777777777778,
+        "secondsRemaining": 3000,
+        "homeTeam": "STL",
+        "awayTeam": "TBR",
+        "homeScore": 9,
+        "awayScore": 7
+      },
+      "entryBook": {
+        "bestBid": 74,
+        "bestAsk": 79,
+        "bidDepth": 1433,
+        "askDepth": 1310,
+        "spread": 5,
+        "oppositeBid": 21
+      },
+      "entryDecision": {
+        "spreadPercent": 9,
+        "expectedNetPnl": 5,
+        "stabilityScore": null,
+        "timeRemainingFraction": 0.2222222222222222,
+        "timeToResolutionMs": 303773,
+        "trackerAgeMs": 57402,
+        "crashCheck": "drop2m=0c,net=0c,ups=0,downs=0,window=90",
+        "isTotalsMarket": true,
+        "marketType": "spread",
+        "spreadSize": 2
+      },
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 8,
+        "clock": "0:00",
+        "gameProgress": 0.7777777777777778,
+        "secondsRemaining": 3000,
+        "homeTeam": "STL",
+        "awayTeam": "TBR",
+        "homeScore": 9,
+        "awayScore": 7
+      },
+      "estimatedPnlCents": 7,
+      "kalshiPnlCents": 9,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 1,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 9,
+    "totalFeesCents": 0,
+    "netPnlCents": 9,
+    "avgHoldTimeMs": 3162,
+    "avgWinCents": 9,
+    "avgLossCents": 0,
+    "bestTradeCents": 9,
+    "worstTradeCents": 9,
+    "marketsTraded": [
+      "KXMLBSPREAD-26MAR261615TBSTL-STL2"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": 9,
+        "avgHoldTimeMs": 3162
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 13,
+      "avgActive": 0.07692307692307693,
+      "maxObserved": 1,
+      "maxSlots": 10,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 7,
+      "avgTotalBooks": 534,
+      "avgWithBids": 534,
+      "avgTwoSided": 489,
+      "avgRejectReasons": {
+        "startup_cooldown": 73,
+        "espn_game_final": 15,
+        "price_too_high": 13,
+        "espn_pre_game": 198,
+        "spread_persistence": 1,
+        "price_too_low": 1,
+        "espn_no_match": 32,
+        "espn_too_early": 118,
+        "post_crash": 1,
+        "low_exit_depth": 1,
+        "book_active": 0,
+        "spread_too_wide": 0
+      }
+    }
+  }
+}

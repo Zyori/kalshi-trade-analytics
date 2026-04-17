@@ -1,0 +1,124 @@
+{
+  "sessionId": "2026-03-20T23-37-31",
+  "dataset": "v1",
+  "startedAt": "2026-03-20T23:37:31.180Z",
+  "endedAt": "2026-03-20T23:41:57.953Z",
+  "durationMs": 266773,
+  "startingBalanceCents": 4462,
+  "endingBalanceCents": 4472,
+  "trades": [
+    {
+      "market": "KXNHLSPREAD-26MAR20CARTOR-CAR1",
+      "sport": "nhl",
+      "side": "no",
+      "entryPrice": 75,
+      "exitPrice": 80,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 8,
+      "contracts": 2,
+      "enteredAt": "2026-03-20T23:40:54.846Z",
+      "closedAt": "2026-03-20T23:40:57.527Z",
+      "holdTimeMs": 2681,
+      "repriceCount": 0,
+      "gameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 1,
+        "clock": "1:46",
+        "gameProgress": 0.3038888888888889,
+        "secondsRemaining": 2506,
+        "homeTeam": "TOR",
+        "awayTeam": "CAR",
+        "homeScore": 1,
+        "awayScore": 0
+      },
+      "entryBook": {
+        "bestBid": 74,
+        "bestAsk": 81,
+        "bidDepth": 5234,
+        "askDepth": 510,
+        "spread": 7,
+        "oppositeBid": 19
+      }
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLTOTAL-26MAR20NJWSH-3",
+      "side": "yes",
+      "entryPrice": 82,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-20T23:41:57.866Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 1,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 10,
+    "totalFeesCents": 2,
+    "netPnlCents": 8,
+    "avgHoldTimeMs": 2681,
+    "avgWinCents": 8,
+    "avgLossCents": 0,
+    "bestTradeCents": 8,
+    "worstTradeCents": 8,
+    "marketsTraded": [
+      "KXNHLSPREAD-26MAR20CARTOR-CAR1"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": 8,
+        "avgHoldTimeMs": 2681
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 7,
+      "avgActive": 2,
+      "maxObserved": 3,
+      "maxSlots": 8,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 4,
+      "avgTotalBooks": 637,
+      "avgWithBids": 595,
+      "avgTwoSided": 594,
+      "avgRejectReasons": {
+        "startup_cooldown": 175,
+        "espn_no_match": 120,
+        "espn_pre_game": 212,
+        "spread_persistence": 18,
+        "price_too_high": 6,
+        "price_too_low": 9,
+        "espn_too_early": 53,
+        "spread_too_wide": 2
+      }
+    }
+  }
+}

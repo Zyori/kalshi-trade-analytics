@@ -1,0 +1,136 @@
+{
+  "sessionId": "2026-03-16T01-27-33",
+  "startedAt": "2026-03-16T01:27:33.076Z",
+  "endedAt": "2026-03-16T01:44:30.194Z",
+  "durationMs": 1017118,
+  "startingBalanceCents": 391,
+  "endingBalanceCents": 294,
+  "trades": [
+    {
+      "market": "KXWBCSPREAD-26MAR152000USADOM-USA2",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 59,
+      "netPnlCents": 9,
+      "enteredAt": "2026-03-16T01:28:34.183Z",
+      "closedAt": "2026-03-16T01:28:36.269Z",
+      "holdTimeMs": 2086,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXWBCSPREAD-26MAR152000USADOM-USA2",
+      "side": "no",
+      "entryPrice": 52,
+      "exitPrice": 55,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-16T01:28:54.874Z",
+      "closedAt": "2026-03-16T01:30:27.322Z",
+      "holdTimeMs": 92448,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBASPREAD-26MAR15GSWNYK-GSW10",
+      "side": "no",
+      "entryPrice": 83,
+      "exitPrice": 55,
+      "netPnlCents": -28,
+      "enteredAt": "2026-03-16T01:29:57.483Z",
+      "closedAt": "2026-03-16T01:31:40.909Z",
+      "holdTimeMs": 103426,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15ANAMTL-7",
+      "side": "yes",
+      "entryPrice": 63,
+      "exitPrice": 72,
+      "netPnlCents": 9,
+      "enteredAt": "2026-03-16T01:33:41.390Z",
+      "closedAt": "2026-03-16T01:33:48.108Z",
+      "holdTimeMs": 6718,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15ANAMTL-7",
+      "side": "yes",
+      "entryPrice": 62,
+      "exitPrice": 66,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-16T01:34:08.602Z",
+      "closedAt": "2026-03-16T01:34:33.075Z",
+      "holdTimeMs": 24473,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNHLSPREAD-26MAR15ANAMTL-ANA1",
+      "side": "no",
+      "entryPrice": 51,
+      "exitPrice": 55,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-16T01:36:07.359Z",
+      "closedAt": "2026-03-16T01:36:13.066Z",
+      "holdTimeMs": 5707,
+      "repriceCount": 2
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR15TORMIN-6",
+      "side": "no",
+      "entryPrice": 80,
+      "exitPrice": 46,
+      "netPnlCents": -34,
+      "enteredAt": "2026-03-16T01:36:53.276Z",
+      "closedAt": "2026-03-16T01:36:57.006Z",
+      "holdTimeMs": 3730,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR15GSWNYK-216",
+      "side": "no",
+      "entryPrice": 62,
+      "exitPrice": 68,
+      "netPnlCents": 6,
+      "enteredAt": "2026-03-16T01:38:18.245Z",
+      "closedAt": "2026-03-16T01:39:58.696Z",
+      "holdTimeMs": 100451,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXWBCTOTAL-26MAR152000USADOM-13",
+      "side": "no",
+      "entryPrice": 83,
+      "exitPrice": 22,
+      "netPnlCents": -61,
+      "enteredAt": "2026-03-16T01:30:36.817Z",
+      "closedAt": "2026-03-16T01:44:21.408Z",
+      "holdTimeMs": 824591,
+      "repriceCount": 11
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 9,
+    "wins": 6,
+    "losses": 3,
+    "breakeven": 0,
+    "winRate": 0.6666666666666666,
+    "grossPnlCents": -88,
+    "totalFeesCents": 0,
+    "netPnlCents": -88,
+    "avgHoldTimeMs": 129292.22222222222,
+    "avgWinCents": 5.833333333333333,
+    "avgLossCents": -41,
+    "bestTradeCents": 9,
+    "worstTradeCents": -61,
+    "marketsTraded": [
+      "KXWBCSPREAD-26MAR152000USADOM-USA2",
+      "KXNBASPREAD-26MAR15GSWNYK-GSW10",
+      "KXNHLTOTAL-26MAR15ANAMTL-7",
+      "KXNHLSPREAD-26MAR15ANAMTL-ANA1",
+      "KXNHLTOTAL-26MAR15TORMIN-6",
+      "KXNBATOTAL-26MAR15GSWNYK-216",
+      "KXWBCTOTAL-26MAR152000USADOM-13"
+    ]
+  },
+  "dataQuality": "verified",
+  "dataQualityIssues": []
+}

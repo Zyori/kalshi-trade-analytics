@@ -1,0 +1,871 @@
+{
+  "sessionId": "2026-04-04T00-15-31",
+  "dataset": "v4",
+  "startedAt": "2026-04-04T00:15:31.482Z",
+  "endedAt": "2026-04-04T01:23:32.771Z",
+  "durationMs": 4081289,
+  "startingBalanceCents": 4945,
+  "endingBalanceCents": 4965,
+  "trades": [
+    {
+      "market": "KXNHLSPREAD-26APR02CBJCAR-CAR2",
+      "eventTicker": null,
+      "sport": "nhl",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 83,
+      "exitPrice": 85,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 6,
+      "contracts": 3,
+      "enteredAt": "2026-04-03T00:36:37.537Z",
+      "closedAt": "2026-04-03T01:03:07.323464Z",
+      "holdTimeMs": 1589786,
+      "repriceCount": 0,
+      "estimatedPnlCents": 4,
+      "kalshiPnlCents": 6,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNBATOTAL-26APR03INDCHA-233",
+      "eventTicker": "KXNBATOTAL-26APR03INDCHA",
+      "sport": "nba",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 86,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 26,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T00:52:10.836Z",
+      "closedAt": "2026-04-04T00:52:11.112Z",
+      "holdTimeMs": 276,
+      "repriceCount": 0,
+      "exitBook": {
+        "bestBid": 86,
+        "bestAsk": 87,
+        "bidDepth": 1402842,
+        "askDepth": 108453,
+        "spread": 1,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "a3d83078-b527-456e-baf9-cc66d4f2cef9"
+      ],
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "10:04",
+        "gameProgress": 0.7902777777777777,
+        "secondsRemaining": 604,
+        "homeTeam": "CHA",
+        "awayTeam": "IND",
+        "homeScore": 106,
+        "awayScore": 87,
+        "scoreDiff": -19,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 105,
+      "kalshiPnlCents": 26,
+      "kalshiFeesCents": 4,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNBASPREAD-26APR03MINPHI-MIN3",
+      "eventTicker": "KXNBASPREAD-26APR03MINPHI",
+      "sport": "nba",
+      "strategyName": "maker",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 82,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 7,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T00:54:10.810Z",
+      "closedAt": "2026-04-04T00:54:22.043Z",
+      "holdTimeMs": 11233,
+      "repriceCount": 0,
+      "holdSnapshots": [
+        {
+          "ts": 1371,
+          "bid": 80,
+          "ask": 82,
+          "bidDepth": 500,
+          "askDepth": 3,
+          "exitPrice": 82,
+          "spread": 2
+        }
+      ],
+      "exitBook": {
+        "bestBid": 77,
+        "bestAsk": 84,
+        "bidDepth": 1856681,
+        "askDepth": 9765,
+        "spread": 7,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "9d7e493a-40d3-4f57-bd53-8db0b6e60655"
+      ],
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 3,
+        "clock": "1:23",
+        "gameProgress": 0.7211805555555556,
+        "secondsRemaining": 803,
+        "homeTeam": "PHI",
+        "awayTeam": "MIN",
+        "homeScore": 76,
+        "awayScore": 71,
+        "scoreDiff": -5,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 93,
+      "kalshiPnlCents": 7,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNBATOTAL-26APR03INDCHA-236",
+      "eventTicker": "KXNBATOTAL-26APR03INDCHA",
+      "sport": "nba",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 83,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 13,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T00:56:10.865Z",
+      "closedAt": "2026-04-04T00:56:12.812Z",
+      "holdTimeMs": 1947,
+      "repriceCount": 0,
+      "holdSnapshots": [
+        {
+          "ts": 1404,
+          "bid": 76,
+          "ask": 83,
+          "bidDepth": 500,
+          "askDepth": 3,
+          "exitPrice": 83,
+          "spread": 7
+        }
+      ],
+      "exitBook": {
+        "bestBid": 76,
+        "bestAsk": 84,
+        "bidDepth": 1342677,
+        "askDepth": 119005,
+        "spread": 8,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "53743ae0-d353-45d2-bb98-7e3b97af4c0f"
+      ],
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "8:00",
+        "gameProgress": 0.8333333333333334,
+        "secondsRemaining": 480,
+        "homeTeam": "CHA",
+        "awayTeam": "IND",
+        "homeScore": 114,
+        "awayScore": 91,
+        "scoreDiff": -23,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 96,
+      "kalshiPnlCents": 13,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNBATOTAL-26APR03INDCHA-248",
+      "eventTicker": "KXNBATOTAL-26APR03INDCHA",
+      "sport": "nba",
+      "strategyName": "maker",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 77,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": -22,
+      "contracts": 6,
+      "enteredAt": "2026-04-04T01:04:10.848Z",
+      "closedAt": "2026-04-04T01:06:18.380Z",
+      "holdTimeMs": 127532,
+      "repriceCount": 12,
+      "exitReasons": [
+        "ask_track_down",
+        "ladder_up",
+        "ladder_up_timeout",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_down",
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_down",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 917,
+          "bid": 81,
+          "ask": 84,
+          "bidDepth": 317,
+          "askDepth": 18,
+          "exitPrice": 85,
+          "spread": 3
+        },
+        {
+          "ts": 10931,
+          "bid": 82,
+          "ask": 83,
+          "bidDepth": 20,
+          "askDepth": 600,
+          "exitPrice": 86,
+          "spread": 1
+        },
+        {
+          "ts": 20950,
+          "bid": 81,
+          "ask": 82,
+          "bidDepth": 317,
+          "askDepth": 6,
+          "exitPrice": 82,
+          "spread": 1
+        },
+        {
+          "ts": 30972,
+          "bid": 81,
+          "ask": 84,
+          "bidDepth": 417,
+          "askDepth": 6,
+          "exitPrice": 84,
+          "spread": 3
+        },
+        {
+          "ts": 41001,
+          "bid": 81,
+          "ask": 84,
+          "bidDepth": 417,
+          "askDepth": 6,
+          "exitPrice": 84,
+          "spread": 3
+        },
+        {
+          "ts": 51001,
+          "bid": 81,
+          "ask": 82,
+          "bidDepth": 417,
+          "askDepth": 538,
+          "exitPrice": 82,
+          "spread": 1
+        },
+        {
+          "ts": 61006,
+          "bid": 81,
+          "ask": 83,
+          "bidDepth": 417,
+          "askDepth": 100,
+          "exitPrice": 86,
+          "spread": 2
+        },
+        {
+          "ts": 71008,
+          "bid": 76,
+          "ask": 84,
+          "bidDepth": 600,
+          "askDepth": 6,
+          "exitPrice": 84,
+          "spread": 8
+        },
+        {
+          "ts": 81012,
+          "bid": 71,
+          "ask": 84,
+          "bidDepth": 2,
+          "askDepth": 24,
+          "exitPrice": 80,
+          "spread": 13
+        },
+        {
+          "ts": 91015,
+          "bid": 74,
+          "ask": 80,
+          "bidDepth": 131,
+          "askDepth": 103,
+          "exitPrice": 85,
+          "spread": 6
+        },
+        {
+          "ts": 101035,
+          "bid": 76,
+          "ask": 82,
+          "bidDepth": 88,
+          "askDepth": 506,
+          "exitPrice": 82,
+          "spread": 6
+        },
+        {
+          "ts": 111050,
+          "bid": 76,
+          "ask": 79,
+          "bidDepth": 160,
+          "askDepth": 6,
+          "exitPrice": 79,
+          "spread": 3
+        },
+        {
+          "ts": 121069,
+          "bid": 76,
+          "ask": 79,
+          "bidDepth": 160,
+          "askDepth": 253,
+          "exitPrice": 79,
+          "spread": 3
+        }
+      ],
+      "exitBook": {
+        "bestBid": 76,
+        "bestAsk": 78,
+        "bidDepth": 576780,
+        "askDepth": 117462,
+        "spread": 2,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "0c369d5c-4b59-4f23-94c4-7f837454ca7c",
+        "3659d44d-de7c-4ffc-a72e-60ba05f193d8"
+      ],
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "5:05",
+        "gameProgress": 0.8940972222222222,
+        "secondsRemaining": 305,
+        "homeTeam": "CHA",
+        "awayTeam": "IND",
+        "homeScore": 120,
+        "awayScore": 99,
+        "scoreDiff": -21,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 157,
+      "kalshiPnlCents": -22,
+      "kalshiFeesCents": 4,
+      "kalshiContracts": 6
+    },
+    {
+      "market": "KXNBASPREAD-26APR03MINPHI-PHI3",
+      "eventTicker": "KXNBASPREAD-26APR03MINPHI",
+      "sport": "nba",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 85,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": -1,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T01:08:11.037Z",
+      "closedAt": "2026-04-04T01:08:11.380Z",
+      "holdTimeMs": 343,
+      "repriceCount": 0,
+      "exitBook": {
+        "bestBid": 85,
+        "bestAsk": 86,
+        "bidDepth": 1098398,
+        "askDepth": 116704,
+        "spread": 1,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "ec0284a5-d8f1-4266-af40-2040df3d5479"
+      ],
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "8:18",
+        "gameProgress": 0.8270833333333333,
+        "secondsRemaining": 498,
+        "homeTeam": "PHI",
+        "awayTeam": "MIN",
+        "homeScore": 91,
+        "awayScore": 79,
+        "scoreDiff": -12,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 102,
+      "kalshiPnlCents": -1,
+      "kalshiFeesCents": 4,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNHLTOTAL-26APR03PHINYI-4",
+      "eventTicker": "KXNHLTOTAL-26APR03PHINYI",
+      "sport": "nhl",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 97,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 18,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T01:16:11.031Z",
+      "closedAt": "2026-04-04T01:17:14.126Z",
+      "holdTimeMs": 63095,
+      "repriceCount": 3,
+      "exitReasons": [
+        "ask_track_up",
+        "ask_track_down",
+        "ask_track_up"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 2074,
+          "bid": 90,
+          "ask": 93,
+          "bidDepth": 50,
+          "askDepth": 3,
+          "exitPrice": 93,
+          "spread": 3
+        },
+        {
+          "ts": 12134,
+          "bid": 90,
+          "ask": 93,
+          "bidDepth": 41,
+          "askDepth": 3,
+          "exitPrice": 93,
+          "spread": 3
+        },
+        {
+          "ts": 22164,
+          "bid": 90,
+          "ask": 93,
+          "bidDepth": 41,
+          "askDepth": 3,
+          "exitPrice": 93,
+          "spread": 3
+        },
+        {
+          "ts": 32174,
+          "bid": 89,
+          "ask": 94,
+          "bidDepth": 3442,
+          "askDepth": 41,
+          "exitPrice": 97,
+          "spread": 5
+        },
+        {
+          "ts": 42180,
+          "bid": 90,
+          "ask": 92,
+          "bidDepth": 15,
+          "askDepth": 3,
+          "exitPrice": 92,
+          "spread": 2
+        },
+        {
+          "ts": 52186,
+          "bid": 90,
+          "ask": 97,
+          "bidDepth": 15,
+          "askDepth": 3,
+          "exitPrice": 97,
+          "spread": 7
+        },
+        {
+          "ts": 62207,
+          "bid": 95,
+          "ask": 97,
+          "bidDepth": 3148,
+          "askDepth": 96,
+          "exitPrice": 97,
+          "spread": 2
+        }
+      ],
+      "exitBook": {
+        "bestBid": 99,
+        "bestAsk": null,
+        "bidDepth": 26372,
+        "askDepth": 0,
+        "spread": null,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "93b04d08-9640-4df1-a283-d5839e547fbf"
+      ],
+      "exitGameContext": {
+        "sport": "nhl",
+        "gameState": "in",
+        "period": 3,
+        "clock": "11:04",
+        "gameProgress": 0.8155555555555556,
+        "secondsRemaining": 664,
+        "homeTeam": "NYI",
+        "awayTeam": "PHI",
+        "homeScore": 1,
+        "awayScore": 3,
+        "scoreDiff": 2,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 138,
+      "kalshiPnlCents": 18,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNBATOTAL-26APR03MINPHI-221",
+      "eventTicker": "KXNBATOTAL-26APR03MINPHI",
+      "sport": "nba",
+      "strategyName": "maker",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 83,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 7,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T01:18:10.978Z",
+      "closedAt": "2026-04-04T01:18:11.844Z",
+      "holdTimeMs": 866,
+      "repriceCount": 0,
+      "holdSnapshots": [
+        {
+          "ts": 320,
+          "bid": 80,
+          "ask": 83,
+          "bidDepth": 280,
+          "askDepth": 5,
+          "exitPrice": 83,
+          "spread": 3
+        }
+      ],
+      "exitBook": {
+        "bestBid": 80,
+        "bestAsk": 85,
+        "bidDepth": 420513,
+        "askDepth": 9210,
+        "spread": 5,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "b89759a4-de0e-437e-8c2d-4b5226ac57e1"
+      ],
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "4:35",
+        "gameProgress": 0.9045138888888888,
+        "secondsRemaining": 275,
+        "homeTeam": "PHI",
+        "awayTeam": "MIN",
+        "homeScore": 102,
+        "awayScore": 91,
+        "scoreDiff": -11,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 96,
+      "kalshiPnlCents": 7,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNBASPREAD-26APR03MINPHI-PHI6",
+      "eventTicker": "KXNBASPREAD-26APR03MINPHI",
+      "sport": "nba",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 77,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": -29,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T01:18:10.986Z",
+      "closedAt": "2026-04-04T01:18:41.627Z",
+      "holdTimeMs": 30641,
+      "repriceCount": 3,
+      "exitReasons": [
+        "partial_exit_resync",
+        "partial_exit_resync",
+        "ask_track_down"
+      ],
+      "holdSnapshots": [
+        {
+          "ts": 312,
+          "bid": 75,
+          "ask": 78,
+          "bidDepth": 160,
+          "askDepth": 3,
+          "exitPrice": 78,
+          "spread": 3
+        },
+        {
+          "ts": 10323,
+          "bid": 75,
+          "ask": 78,
+          "bidDepth": 8,
+          "askDepth": 1,
+          "exitPrice": 78,
+          "spread": 3
+        },
+        {
+          "ts": 20329,
+          "bid": 64,
+          "ask": 77,
+          "bidDepth": 57,
+          "askDepth": 56,
+          "exitPrice": 78,
+          "spread": 13
+        },
+        {
+          "ts": 30332,
+          "bid": 72,
+          "ask": 76,
+          "bidDepth": 676,
+          "askDepth": 1,
+          "exitPrice": 76,
+          "spread": 4
+        }
+      ],
+      "exitBook": {
+        "bestBid": 73,
+        "bestAsk": 78,
+        "bidDepth": 872622,
+        "askDepth": 16606,
+        "spread": 5,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "a7ec4473-aff1-4da7-b1c3-62e151d190c2",
+        "ffc8758e-9662-47f4-be1b-865b6d5e857a"
+      ],
+      "eventLossCount": 1,
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 4,
+        "clock": "4:35",
+        "gameProgress": 0.9045138888888888,
+        "secondsRemaining": 275,
+        "homeTeam": "PHI",
+        "awayTeam": "MIN",
+        "homeScore": 102,
+        "awayScore": 91,
+        "scoreDiff": -11,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 78,
+      "kalshiPnlCents": -29,
+      "kalshiFeesCents": 3,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNBATOTAL-26APR03CHINYK-246",
+      "eventTicker": "KXNBATOTAL-26APR03CHINYK",
+      "sport": "nba",
+      "strategyName": "maker",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 80,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 10,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T01:22:10.954Z",
+      "closedAt": "2026-04-04T01:22:29.825Z",
+      "holdTimeMs": 18871,
+      "repriceCount": 0,
+      "holdSnapshots": [
+        {
+          "ts": 517,
+          "bid": 76,
+          "ask": 80,
+          "bidDepth": 32,
+          "askDepth": 6,
+          "exitPrice": 80,
+          "spread": 4
+        },
+        {
+          "ts": 10522,
+          "bid": 74,
+          "ask": 80,
+          "bidDepth": 75,
+          "askDepth": 166,
+          "exitPrice": 80,
+          "spread": 6
+        }
+      ],
+      "exitBook": {
+        "bestBid": 71,
+        "bestAsk": 86,
+        "bidDepth": 852346,
+        "askDepth": 6666,
+        "spread": 15,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "3ad62255-242e-4e35-9a53-93ec115c6f4e"
+      ],
+      "exitGameContext": {
+        "sport": "nba",
+        "gameState": "in",
+        "period": 3,
+        "clock": "48.5",
+        "gameProgress": 0,
+        "secondsRemaining": null,
+        "homeTeam": "NYK",
+        "awayTeam": "CHI",
+        "homeScore": 104,
+        "awayScore": 70,
+        "scoreDiff": -34,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 87,
+      "kalshiPnlCents": 10,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNHLTOTAL-26APR03PHINYI-4",
+      "eventTicker": "KXNHLTOTAL-26APR03PHINYI",
+      "sport": "nhl",
+      "strategyName": "maker",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 0,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -150,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T01:18:10.991Z",
+      "closedAt": "2026-04-04T01:23:32.106Z",
+      "holdTimeMs": 321115,
+      "repriceCount": 0,
+      "needsManualReconciliation": true
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 11,
+    "wins": 7,
+    "losses": 4,
+    "breakeven": 0,
+    "winRate": 0.6363636363636364,
+    "grossPnlCents": 837,
+    "totalFeesCents": 954,
+    "netPnlCents": -115,
+    "avgHoldTimeMs": 196882.27272727274,
+    "avgWinCents": 12.428571428571429,
+    "avgLossCents": -50.5,
+    "bestTradeCents": 26,
+    "worstTradeCents": -150,
+    "marketsTraded": [
+      "KXNHLSPREAD-26APR02CBJCAR-CAR2",
+      "KXNBATOTAL-26APR03INDCHA-233",
+      "KXNBASPREAD-26APR03MINPHI-MIN3",
+      "KXNBATOTAL-26APR03INDCHA-236",
+      "KXNBATOTAL-26APR03INDCHA-248",
+      "KXNBASPREAD-26APR03MINPHI-PHI3",
+      "KXNHLTOTAL-26APR03PHINYI-4",
+      "KXNBATOTAL-26APR03MINPHI-221",
+      "KXNBASPREAD-26APR03MINPHI-PHI6",
+      "KXNBATOTAL-26APR03CHINYK-246"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 11,
+        "pnlCents": -117,
+        "avgHoldTimeMs": 196882.27272727274
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "strategyBreakdown": {
+      "maker": {
+        "trades": 11,
+        "pnlCents": -117,
+        "wins": 7,
+        "losses": 4
+      }
+    },
+    "slotUtilization": {
+      "samples": 134,
+      "avgActive": 0.15671641791044777,
+      "maxObserved": 2,
+      "maxSlots": 12,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 67,
+      "avgTotalBooks": 874,
+      "avgWithBids": 841,
+      "avgTwoSided": 747,
+      "avgRejectReasons": {
+        "one_sided_book": 94,
+        "price_too_low": 12,
+        "startup_cooldown": 6,
+        "awaiting_tracker": 115,
+        "price_unstable": 0,
+        "spread_too_wide": 1,
+        "spread_persistence": 4,
+        "espn_too_early": 183,
+        "espn_pre_game": 159,
+        "espn_no_match": 147,
+        "price_too_high": 5,
+        "espn_game_final": 142,
+        "book_active": 0,
+        "post_crash": 0,
+        "no_momentum": 0,
+        "low_exit_depth": 0,
+        "empty_book": 0,
+        "espn_too_late": 4
+      }
+    }
+  }
+}

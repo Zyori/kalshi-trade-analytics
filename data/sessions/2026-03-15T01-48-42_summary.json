@@ -1,0 +1,207 @@
+{
+  "sessionId": "2026-03-15T01-48-42",
+  "startedAt": "2026-03-15T01:48:42.416Z",
+  "endedAt": "2026-03-15T02:21:52.866Z",
+  "durationMs": 1990450,
+  "startingBalanceCents": 859,
+  "endingBalanceCents": 739,
+  "trades": [
+    {
+      "market": "KXNHLGAME-26MAR14TORBUF-TOR",
+      "side": "no",
+      "entryPrice": 48,
+      "exitPrice": 52,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T01:50:30.260Z",
+      "closedAt": "2026-03-15T01:50:32.639Z",
+      "holdTimeMs": 2379,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLGAME-26MAR14TORBUF-TOR",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 55,
+      "netPnlCents": 5,
+      "enteredAt": "2026-03-15T01:50:33.963Z",
+      "closedAt": "2026-03-15T01:50:38.937Z",
+      "holdTimeMs": 4974,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBASPREAD-26MAR14ORLMIA-ORL2",
+      "side": "yes",
+      "entryPrice": 75,
+      "exitPrice": 76,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T01:51:11.594Z",
+      "closedAt": "2026-03-15T01:52:27.285Z",
+      "holdTimeMs": 75691,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBASPREAD-26MAR14ORLMIA-ORL2",
+      "side": "yes",
+      "entryPrice": 77,
+      "exitPrice": 78,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T01:54:27.211Z",
+      "closedAt": "2026-03-15T01:56:17.309Z",
+      "holdTimeMs": 110098,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR14TOLAKR-164",
+      "side": "yes",
+      "entryPrice": 44,
+      "exitPrice": 45,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T01:57:32.667Z",
+      "closedAt": "2026-03-15T01:57:45.515Z",
+      "holdTimeMs": 12848,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR14TOLAKR-161",
+      "side": "yes",
+      "entryPrice": 52,
+      "exitPrice": 60,
+      "netPnlCents": 8,
+      "enteredAt": "2026-03-15T01:59:12.968Z",
+      "closedAt": "2026-03-15T01:59:20.296Z",
+      "holdTimeMs": 7328,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXMLSSPREAD-26MAR14RSLATX-RSL1",
+      "side": "no",
+      "entryPrice": 69,
+      "exitPrice": 77,
+      "netPnlCents": 8,
+      "enteredAt": "2026-03-15T01:53:27.539Z",
+      "closedAt": "2026-03-15T01:59:49.216Z",
+      "holdTimeMs": 381677,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR14TOLAKR-161",
+      "side": "no",
+      "entryPrice": 52,
+      "exitPrice": 53,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T01:59:56.933Z",
+      "closedAt": "2026-03-15T02:00:46.322Z",
+      "holdTimeMs": 49389,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR14TOLAKR-161",
+      "side": "yes",
+      "entryPrice": 47,
+      "exitPrice": 55,
+      "netPnlCents": 8,
+      "enteredAt": "2026-03-15T02:01:02.809Z",
+      "closedAt": "2026-03-15T02:01:06.115Z",
+      "holdTimeMs": 3306,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR14DETDAL-3",
+      "side": "yes",
+      "entryPrice": 52,
+      "exitPrice": 53,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:00:10.467Z",
+      "closedAt": "2026-03-15T02:06:10.607Z",
+      "holdTimeMs": 360140,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBASPREAD-26MAR14ORLMIA-ORL17",
+      "side": "no",
+      "entryPrice": 77,
+      "exitPrice": 78,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T02:11:21.058Z",
+      "closedAt": "2026-03-15T02:14:51.253Z",
+      "holdTimeMs": 210195,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR14DETDAL-3",
+      "side": "yes",
+      "entryPrice": 72,
+      "exitPrice": 80,
+      "netPnlCents": 8,
+      "enteredAt": "2026-03-15T02:14:53.613Z",
+      "closedAt": "2026-03-15T02:16:34.922Z",
+      "holdTimeMs": 101309,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR14DETDAL-3",
+      "side": "yes",
+      "entryPrice": 81,
+      "exitPrice": 88,
+      "netPnlCents": 7,
+      "enteredAt": "2026-03-15T02:16:56.546Z",
+      "closedAt": "2026-03-15T02:17:55.261Z",
+      "holdTimeMs": 58715,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNBATOTAL-26MAR14ORLMIA-234",
+      "side": "yes",
+      "entryPrice": 66,
+      "currentExitPrice": 67,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T01:56:36.055Z"
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR14TOLAKR-158",
+      "side": "yes",
+      "entryPrice": 73,
+      "currentExitPrice": 74,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T02:02:25.234Z"
+    },
+    {
+      "market": "KXNBASPREAD-26MAR14DENLAL-LAL11",
+      "side": "no",
+      "entryPrice": 83,
+      "currentExitPrice": 84,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T02:19:38.959Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 13,
+    "wins": 13,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 54,
+    "totalFeesCents": 0,
+    "netPnlCents": 54,
+    "avgHoldTimeMs": 106003.76923076923,
+    "avgWinCents": 4.153846153846154,
+    "avgLossCents": 0,
+    "bestTradeCents": 8,
+    "worstTradeCents": 1,
+    "marketsTraded": [
+      "KXNHLGAME-26MAR14TORBUF-TOR",
+      "KXNBASPREAD-26MAR14ORLMIA-ORL2",
+      "KXNCAAMBTOTAL-26MAR14TOLAKR-164",
+      "KXNCAAMBTOTAL-26MAR14TOLAKR-161",
+      "KXMLSSPREAD-26MAR14RSLATX-RSL1",
+      "KXNHLTOTAL-26MAR14DETDAL-3",
+      "KXNBASPREAD-26MAR14ORLMIA-ORL17"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "3_uncaptured_exits"
+  ]
+}

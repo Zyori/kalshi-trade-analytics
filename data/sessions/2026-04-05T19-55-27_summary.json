@@ -1,0 +1,114 @@
+{
+  "sessionId": "2026-04-05T19-55-27",
+  "dataset": "v5",
+  "startedAt": "2026-04-05T19:55:27.953Z",
+  "endedAt": "2026-04-05T19:57:40.576Z",
+  "durationMs": 132623,
+  "startingBalanceCents": 11714,
+  "endingBalanceCents": 11716,
+  "trades": [
+    {
+      "market": "KXMLBSPREAD-26APR051335BALPIT-PIT6",
+      "eventTicker": "KXMLBSPREAD-26APR051335BALPIT",
+      "sport": "mlb",
+      "strategyName": "session",
+      "side": "yes",
+      "entryPrice": 79,
+      "exitPrice": 81,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 2,
+      "estimatedPnlCents": 0,
+      "contracts": 1,
+      "enteredAt": "2026-04-05T19:56:59.452Z",
+      "closedAt": "2026-04-05T19:57:39.642Z",
+      "holdTimeMs": 40190,
+      "repriceCount": 0,
+      "kalshiOrderIds": [
+        "a2d6abb5-eae6-4d02-b5c6-fb5d9347384f",
+        "bb79a8ec-a260-4f76-ad71-77c535bc008a",
+        "8555e8cf-19ad-4da7-a212-b7dbd1c216bf",
+        "3fcb4a0b-307b-44bb-9f14-1566332b0708",
+        "e804410b-8d2c-4d2f-bc31-d512da987209",
+        "2211be92-46c2-4b27-bcf9-84194acc10da"
+      ],
+      "kalshiPnlCents": 2,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 1
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 1,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 2,
+    "totalFeesCents": 2,
+    "netPnlCents": 2,
+    "avgHoldTimeMs": 40190,
+    "avgWinCents": 2,
+    "avgLossCents": 0,
+    "bestTradeCents": 2,
+    "worstTradeCents": 2,
+    "marketsTraded": [
+      "KXMLBSPREAD-26APR051335BALPIT-PIT6"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 1,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 40190
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "strategyBreakdown": {
+      "session": {
+        "trades": 1,
+        "pnlCents": 0,
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "scannerStats": {
+      "samples": 1,
+      "avgTotalBooks": 878,
+      "avgWithBids": 878,
+      "avgTwoSided": 841,
+      "avgRejectReasons": {
+        "one_sided_book": 37,
+        "espn_too_early": 199,
+        "price_too_low": 82,
+        "spread_persistence": 34,
+        "espn_pre_game": 207,
+        "awaiting_tracker": 109,
+        "price_too_high": 20,
+        "spread_too_wide": 3,
+        "price_unstable": 2,
+        "bid_drift_reset": 1,
+        "book_active": 1,
+        "startup_cooldown": 180
+      }
+    }
+  }
+}

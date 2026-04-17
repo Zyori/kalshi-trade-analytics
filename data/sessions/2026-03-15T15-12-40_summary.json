@@ -1,0 +1,74 @@
+{
+  "sessionId": "2026-03-15T15-12-40",
+  "startedAt": "2026-03-15T15:12:40.820Z",
+  "endedAt": "2026-03-15T15:22:44.158Z",
+  "durationMs": 603338,
+  "startingBalanceCents": 758,
+  "endingBalanceCents": 699,
+  "trades": [
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15LANSAL-LAN",
+      "side": "yes",
+      "entryPrice": 77,
+      "exitPrice": 79,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T15:21:24.064Z",
+      "closedAt": "2026-03-15T15:21:28.040Z",
+      "holdTimeMs": 3976,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15MUNAVL-2",
+      "side": "no",
+      "entryPrice": 57,
+      "exitPrice": 59,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T15:21:46.607Z",
+      "closedAt": "2026-03-15T15:21:53.756Z",
+      "holdTimeMs": 7149,
+      "repriceCount": 1
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXEPLTOTAL-26MAR15NFOFUL-1",
+      "side": "no",
+      "entryPrice": 67,
+      "currentExitPrice": 74,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T15:14:05.075Z"
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15MUNAVL-2",
+      "side": "no",
+      "entryPrice": 56,
+      "currentExitPrice": 66,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T15:22:05.604Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 2,
+    "wins": 2,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 4,
+    "totalFeesCents": 0,
+    "netPnlCents": 4,
+    "avgHoldTimeMs": 5562.5,
+    "avgWinCents": 2,
+    "avgLossCents": 0,
+    "bestTradeCents": 2,
+    "worstTradeCents": 2,
+    "marketsTraded": [
+      "KXATPCHALLENGERMATCH-26MAR15LANSAL-LAN",
+      "KXEPLTOTAL-26MAR15MUNAVL-2"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "2_uncaptured_exits",
+    "drift_-63c"
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "sessionId": "2026-04-04T22-45-51",
+  "dataset": "v4",
+  "startedAt": "2026-04-04T22:45:51.680Z",
+  "endedAt": "2026-04-04T22:53:26.058Z",
+  "durationMs": 454378,
+  "startingBalanceCents": 4607,
+  "endingBalanceCents": 4641,
+  "trades": [
+    {
+      "market": "KXMLBSPREAD-26APR041605LADWSH-LAD7",
+      "eventTicker": "KXMLBSPREAD-26APR041605LADWSH",
+      "sport": "mlb",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 83,
+      "exitPrice": 0,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": -332,
+      "contracts": 6,
+      "enteredAt": "2026-04-04T22:24:06.604Z",
+      "closedAt": "2026-04-04T22:46:39.285Z",
+      "holdTimeMs": 1352681,
+      "repriceCount": 1,
+      "exitReasons": [
+        "max_hold_exceeded"
+      ],
+      "estimatedPnlCents": -332,
+      "kalshiPnlCents": -332,
+      "kalshiFeesCents": 0,
+      "kalshiContracts": 6
+    },
+    {
+      "market": "KXMLBSPREAD-26APR041605LADWSH-LAD7",
+      "eventTicker": "KXMLBSPREAD-26APR041605LADWSH",
+      "sport": "mlb",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 0,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -200,
+      "contracts": 4,
+      "enteredAt": "2026-04-04T22:46:46.541Z",
+      "closedAt": "2026-04-04T22:48:29.772Z",
+      "holdTimeMs": 103231,
+      "repriceCount": 0,
+      "needsManualReconciliation": true
+    },
+    {
+      "market": "KXMLBSPREAD-26APR041605LADWSH-LAD7",
+      "eventTicker": "KXMLBSPREAD-26APR041605LADWSH",
+      "sport": "mlb",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 0,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -200,
+      "contracts": 4,
+      "enteredAt": "2026-04-04T22:48:31.613Z",
+      "closedAt": "2026-04-04T22:50:43.552Z",
+      "holdTimeMs": 131939,
+      "repriceCount": 0,
+      "needsManualReconciliation": true
+    },
+    {
+      "market": "KXMLBTOTAL-26APR041605LADWSH-16",
+      "eventTicker": "KXMLBTOTAL-26APR041605LADWSH",
+      "sport": "mlb",
+      "strategyName": "maker",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 99,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 32,
+      "contracts": 2,
+      "enteredAt": "2026-04-04T22:52:46.719Z",
+      "closedAt": "2026-04-04T22:52:47.191Z",
+      "holdTimeMs": 472,
+      "repriceCount": 0,
+      "exitBook": {
+        "bestBid": 99,
+        "bestAsk": null,
+        "bidDepth": 27761,
+        "askDepth": 0,
+        "spread": null,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "e1a1f136-5706-4596-88a1-08ca45cf9866"
+      ],
+      "exitGameContext": {
+        "sport": "mlb",
+        "gameState": "in",
+        "period": 9,
+        "clock": "0:00",
+        "gameProgress": 0.9444444444444444,
+        "secondsRemaining": 600,
+        "homeTeam": "WAS",
+        "awayTeam": "LAD",
+        "homeScore": 5,
+        "awayScore": 10,
+        "scoreDiff": 5,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 96,
+      "kalshiPnlCents": 32,
+      "kalshiFeesCents": 1,
+      "kalshiContracts": 2
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXMLBSPREAD-26APR041605LADWSH-LAD7",
+      "side": "yes",
+      "entryPrice": 50,
+      "currentExitPrice": 53,
+      "state": "exitPending",
+      "enteredAt": "2026-04-04T22:50:46.635Z",
+      "contracts": 4
+    }
+  ],
+  "stats": {
+    "totalTrades": 4,
+    "wins": 1,
+    "losses": 3,
+    "breakeven": 0,
+    "winRate": 0.25,
+    "grossPnlCents": -634,
+    "totalFeesCents": 66,
+    "netPnlCents": -700,
+    "avgHoldTimeMs": 397080.75,
+    "avgWinCents": 32,
+    "avgLossCents": -244,
+    "bestTradeCents": 32,
+    "worstTradeCents": -332,
+    "marketsTraded": [
+      "KXMLBSPREAD-26APR041605LADWSH-LAD7",
+      "KXMLBTOTAL-26APR041605LADWSH-16"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 1,
+        "pnlCents": -332,
+        "avgHoldTimeMs": 1352681
+      },
+      "cool": {
+        "trades": 3,
+        "pnlCents": -368,
+        "avgHoldTimeMs": 78547.33333333333
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "strategyBreakdown": {
+      "maker": {
+        "trades": 4,
+        "pnlCents": -700,
+        "wins": 1,
+        "losses": 3
+      }
+    },
+    "slotUtilization": {
+      "samples": 13,
+      "avgActive": 0.9230769230769231,
+      "maxObserved": 1,
+      "maxSlots": 12,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 6,
+      "avgTotalBooks": 888,
+      "avgWithBids": 888,
+      "avgTwoSided": 823,
+      "avgRejectReasons": {
+        "price_too_low": 95,
+        "one_sided_book": 65,
+        "espn_pre_game": 399,
+        "espn_game_final": 72,
+        "startup_cooldown": 48,
+        "awaiting_tracker": 95,
+        "book_active": 1,
+        "price_too_high": 16,
+        "spread_too_wide": 1,
+        "post_crash": 1,
+        "spread_persistence": 19,
+        "price_unstable": 3,
+        "espn_too_early": 21,
+        "bid_drift_reset": 1,
+        "espn_no_match": 52,
+        "no_momentum": 0
+      }
+    }
+  }
+}

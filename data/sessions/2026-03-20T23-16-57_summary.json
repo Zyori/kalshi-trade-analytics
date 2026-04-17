@@ -1,0 +1,97 @@
+{
+  "sessionId": "2026-03-20T23-16-57",
+  "dataset": "v1",
+  "startedAt": "2026-03-20T23:16:57.165Z",
+  "endedAt": "2026-03-20T23:26:34.202Z",
+  "durationMs": 577037,
+  "startingBalanceCents": 4446,
+  "endingBalanceCents": 4292,
+  "trades": [],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLSPREAD-26MAR20NJWSH-NJ1",
+      "side": "no",
+      "entryPrice": 77,
+      "currentExitPrice": 83,
+      "state": "exitPending",
+      "enteredAt": "2026-03-20T23:22:19.191Z"
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR20CARTOR-2",
+      "side": "yes",
+      "entryPrice": 86,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-20T23:26:34.121Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": [],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 19,
+      "avgActive": 1.6842105263157894,
+      "maxObserved": 4,
+      "maxSlots": 8,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 9,
+      "avgTotalBooks": 459,
+      "avgWithBids": 450,
+      "avgTwoSided": 448,
+      "avgRejectReasons": {
+        "startup_cooldown": 19,
+        "price_too_low": 14,
+        "spread_persistence": 16,
+        "espn_pre_game": 210,
+        "price_too_high": 0,
+        "price_unstable": 4,
+        "spread_too_wide": 5,
+        "espn_too_early": 5,
+        "espn_no_match": 176,
+        "book_active": 0,
+        "bid_drift_reset": 0
+      }
+    }
+  }
+}

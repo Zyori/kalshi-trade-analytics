@@ -1,0 +1,86 @@
+{
+  "sessionId": "2026-03-16T22-56-53",
+  "startedAt": "2026-03-16T22:56:53.425Z",
+  "endedAt": "2026-03-16T23:47:05.920Z",
+  "durationMs": 3012495,
+  "startingBalanceCents": 301,
+  "endingBalanceCents": 241,
+  "trades": [
+    {
+      "market": "KXNHLSPREAD-26MAR16BOSNJ-BOS1",
+      "side": "no",
+      "entryPrice": 62,
+      "exitPrice": 65,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-16T23:14:16.532Z",
+      "closedAt": "2026-03-16T23:17:31.256Z",
+      "holdTimeMs": 194724,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLSPREAD-26MAR16LANYR-LA1",
+      "side": "no",
+      "entryPrice": 63,
+      "currentExitPrice": 66,
+      "state": "exitPending",
+      "enteredAt": "2026-03-16T23:30:34.627Z"
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR16BOSNJ-3",
+      "side": "yes",
+      "entryPrice": 82,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-16T23:47:05.840Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 1,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 3,
+    "totalFeesCents": 0,
+    "netPnlCents": 3,
+    "avgHoldTimeMs": 194724,
+    "avgWinCents": 3,
+    "avgLossCents": 0,
+    "bestTradeCents": 3,
+    "worstTradeCents": 3,
+    "marketsTraded": [
+      "KXNHLSPREAD-26MAR16BOSNJ-BOS1"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": 3,
+        "avgHoldTimeMs": 194724
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "1_uncaptured_exits",
+    "drift_-63c"
+  ]
+}

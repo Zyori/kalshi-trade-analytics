@@ -1,0 +1,379 @@
+{
+  "sessionId": "2026-03-15T16-21-20",
+  "startedAt": "2026-03-15T16:21:20.148Z",
+  "endedAt": "2026-03-15T17:13:29.142Z",
+  "durationMs": 3128994,
+  "startingBalanceCents": 519,
+  "endingBalanceCents": 474,
+  "trades": [
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-148",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 64,
+      "netPnlCents": 14,
+      "enteredAt": "2026-03-15T16:21:21.032Z",
+      "closedAt": "2026-03-15T16:21:28.526Z",
+      "holdTimeMs": 7494,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-154",
+      "side": "no",
+      "entryPrice": 72,
+      "exitPrice": 73,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T16:23:04.836Z",
+      "closedAt": "2026-03-15T16:23:06.777Z",
+      "holdTimeMs": 1941,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-154",
+      "side": "no",
+      "entryPrice": 71,
+      "exitPrice": 73,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T16:23:14.164Z",
+      "closedAt": "2026-03-15T16:23:49.805Z",
+      "holdTimeMs": 35641,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE12",
+      "side": "no",
+      "entryPrice": 59,
+      "exitPrice": 61,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T16:23:14.645Z",
+      "closedAt": "2026-03-15T16:26:35.343Z",
+      "holdTimeMs": 200698,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXWTAMATCH-26MAR15DOLBAR-DOL",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 45,
+      "netPnlCents": -5,
+      "enteredAt": "2026-03-15T16:21:21.032Z",
+      "closedAt": "2026-03-15T16:27:19.068Z",
+      "holdTimeMs": 358036,
+      "repriceCount": 2
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-154",
+      "side": "no",
+      "entryPrice": 67,
+      "exitPrice": 70,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T16:25:35.104Z",
+      "closedAt": "2026-03-15T16:27:50.789Z",
+      "holdTimeMs": 135685,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXWTAMATCH-26MAR15DOLBAR-BAR",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 60,
+      "netPnlCents": 10,
+      "enteredAt": "2026-03-15T16:28:35.355Z",
+      "closedAt": "2026-03-15T16:30:50.722Z",
+      "holdTimeMs": 135367,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15LFCTOT-4",
+      "side": "no",
+      "entryPrice": 67,
+      "exitPrice": 71,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T16:33:07.702Z",
+      "closedAt": "2026-03-15T16:36:27.878Z",
+      "holdTimeMs": 200176,
+      "repriceCount": 2
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "side": "no",
+      "entryPrice": 72,
+      "exitPrice": 75,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T16:30:38.471Z",
+      "closedAt": "2026-03-15T16:37:54.414Z",
+      "holdTimeMs": 435943,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-151",
+      "side": "no",
+      "entryPrice": 49,
+      "exitPrice": 36,
+      "netPnlCents": -13,
+      "enteredAt": "2026-03-15T16:37:31.341Z",
+      "closedAt": "2026-03-15T16:38:39.013Z",
+      "holdTimeMs": 67672,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXWTAMATCH-26MAR15INGSTA-ING",
+      "side": "no",
+      "entryPrice": 51,
+      "exitPrice": 58,
+      "netPnlCents": 7,
+      "enteredAt": "2026-03-15T16:34:17.155Z",
+      "closedAt": "2026-03-15T16:39:39.680Z",
+      "holdTimeMs": 322525,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "side": "no",
+      "entryPrice": 85,
+      "exitPrice": 88,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T16:41:33.155Z",
+      "closedAt": "2026-03-15T16:42:49.943Z",
+      "holdTimeMs": 76788,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXWTAMATCH-26MAR15DOLBAR-BAR",
+      "side": "yes",
+      "entryPrice": 57,
+      "exitPrice": 41,
+      "netPnlCents": -16,
+      "enteredAt": "2026-03-15T16:42:13.540Z",
+      "closedAt": "2026-03-15T16:43:14.162Z",
+      "holdTimeMs": 60622,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15LFCTOT-2",
+      "side": "yes",
+      "entryPrice": 68,
+      "exitPrice": 71,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T16:38:36.162Z",
+      "closedAt": "2026-03-15T16:43:26.128Z",
+      "holdTimeMs": 289966,
+      "repriceCount": 6
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-151",
+      "side": "yes",
+      "entryPrice": 57,
+      "exitPrice": 59,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T16:44:03.209Z",
+      "closedAt": "2026-03-15T16:44:03.673Z",
+      "holdTimeMs": 464,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-PENN3",
+      "side": "no",
+      "entryPrice": 76,
+      "exitPrice": 78,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T16:46:10.497Z",
+      "closedAt": "2026-03-15T16:46:20.571Z",
+      "holdTimeMs": 10074,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE3",
+      "side": "yes",
+      "entryPrice": 53,
+      "exitPrice": 54,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T16:46:35.209Z",
+      "closedAt": "2026-03-15T16:46:40.246Z",
+      "holdTimeMs": 5037,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "side": "no",
+      "entryPrice": 85,
+      "exitPrice": 88,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T16:46:52.389Z",
+      "closedAt": "2026-03-15T16:46:59.294Z",
+      "holdTimeMs": 6905,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15LFCTOT-2",
+      "side": "yes",
+      "entryPrice": 66,
+      "exitPrice": 68,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T16:43:35.017Z",
+      "closedAt": "2026-03-15T16:48:08.571Z",
+      "holdTimeMs": 273554,
+      "repriceCount": 4
+    },
+    {
+      "market": "KXWTAMATCH-26MAR15DOLBAR-DOL",
+      "side": "no",
+      "entryPrice": 51,
+      "exitPrice": 53,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T16:48:14.249Z",
+      "closedAt": "2026-03-15T16:48:17.157Z",
+      "holdTimeMs": 2908,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXWTAMATCH-26MAR15DOLBAR-DOL",
+      "side": "no",
+      "entryPrice": 48,
+      "exitPrice": 47,
+      "netPnlCents": -1,
+      "enteredAt": "2026-03-15T16:48:55.635Z",
+      "closedAt": "2026-03-15T16:52:19.323Z",
+      "holdTimeMs": 203688,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXWTAMATCH-26MAR15INGSTA-ING",
+      "side": "no",
+      "entryPrice": 54,
+      "exitPrice": 53,
+      "netPnlCents": -1,
+      "enteredAt": "2026-03-15T16:50:33.599Z",
+      "closedAt": "2026-03-15T16:53:24.267Z",
+      "holdTimeMs": 170668,
+      "repriceCount": 2
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR15LFCTOT-4",
+      "side": "no",
+      "entryPrice": 64,
+      "exitPrice": 68,
+      "netPnlCents": 4,
+      "enteredAt": "2026-03-15T16:51:20.875Z",
+      "closedAt": "2026-03-15T16:53:30.806Z",
+      "holdTimeMs": 129931,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "side": "no",
+      "entryPrice": 85,
+      "exitPrice": 88,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T16:56:41.683Z",
+      "closedAt": "2026-03-15T16:56:49.447Z",
+      "holdTimeMs": 7764,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "side": "no",
+      "entryPrice": 83,
+      "exitPrice": 86,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T16:57:18.624Z",
+      "closedAt": "2026-03-15T16:57:24.420Z",
+      "holdTimeMs": 5796,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-157",
+      "side": "no",
+      "entryPrice": 57,
+      "exitPrice": 62,
+      "netPnlCents": 5,
+      "enteredAt": "2026-03-15T17:09:28.540Z",
+      "closedAt": "2026-03-15T17:09:53.287Z",
+      "holdTimeMs": 24747,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXMLBSTGAME-26MAR151305DETNYY-DET",
+      "side": "no",
+      "entryPrice": 53,
+      "exitPrice": 35,
+      "netPnlCents": -18,
+      "enteredAt": "2026-03-15T17:07:48.748Z",
+      "closedAt": "2026-03-15T17:11:09.568Z",
+      "holdTimeMs": 200820,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE3",
+      "side": "yes",
+      "entryPrice": 56,
+      "exitPrice": 57,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T17:12:37.890Z",
+      "closedAt": "2026-03-15T17:12:45.400Z",
+      "holdTimeMs": 7510,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXEPLTOTAL-26MAR15LFCTOT-2",
+      "side": "yes",
+      "entryPrice": 74,
+      "currentExitPrice": 77,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T16:59:08.541Z"
+    },
+    {
+      "market": "KXMLBSTGAME-26MAR151305WSHSTL-STL",
+      "side": "no",
+      "entryPrice": 53,
+      "currentExitPrice": 55,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T17:10:12.036Z"
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15VANARK-179",
+      "side": "no",
+      "entryPrice": 77,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-15T17:13:28.907Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 28,
+    "wins": 22,
+    "losses": 6,
+    "breakeven": 0,
+    "winRate": 0.7857142857142857,
+    "grossPnlCents": 26,
+    "totalFeesCents": 0,
+    "netPnlCents": 26,
+    "avgHoldTimeMs": 120657.85714285714,
+    "avgWinCents": 3.6363636363636362,
+    "avgLossCents": -9,
+    "bestTradeCents": 14,
+    "worstTradeCents": -18,
+    "marketsTraded": [
+      "KXNCAAMBTOTAL-26MAR15PENNYALE-148",
+      "KXNCAAMBTOTAL-26MAR15PENNYALE-154",
+      "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE12",
+      "KXWTAMATCH-26MAR15DOLBAR-DOL",
+      "KXWTAMATCH-26MAR15DOLBAR-BAR",
+      "KXEPLTOTAL-26MAR15LFCTOT-4",
+      "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "KXNCAAMBTOTAL-26MAR15PENNYALE-151",
+      "KXWTAMATCH-26MAR15INGSTA-ING",
+      "KXEPLTOTAL-26MAR15LFCTOT-2",
+      "KXNCAAMBSPREAD-26MAR15PENNYALE-PENN3",
+      "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE3",
+      "KXNCAAMBTOTAL-26MAR15PENNYALE-157",
+      "KXMLBSTGAME-26MAR151305DETNYY-DET"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "2_uncaptured_exits"
+  ]
+}

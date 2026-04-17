@@ -1,0 +1,88 @@
+{
+  "sessionId": "2026-03-16T17-28-40",
+  "startedAt": "2026-03-16T17:28:40.546Z",
+  "endedAt": "2026-03-16T17:45:19.625Z",
+  "durationMs": 999079,
+  "startingBalanceCents": 326,
+  "endingBalanceCents": 301,
+  "trades": [
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR16VANTOB-VAN",
+      "side": "yes",
+      "entryPrice": 51,
+      "exitPrice": 54,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-16T17:30:04.453Z",
+      "closedAt": "2026-03-16T17:33:39.146Z",
+      "holdTimeMs": 214693,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR16VANTOB-VAN",
+      "side": "yes",
+      "entryPrice": 52,
+      "exitPrice": 26,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -29,
+      "enteredAt": "2026-03-16T17:34:09.916Z",
+      "closedAt": "2026-03-16T17:39:26.673Z",
+      "holdTimeMs": 316757,
+      "repriceCount": 2
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXATPSETWINNER-26MAR16BOLSHI-1-BOL",
+      "side": "no",
+      "entryPrice": 59,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-16T17:45:19.545Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 2,
+    "wins": 1,
+    "losses": 1,
+    "breakeven": 0,
+    "winRate": 0.5,
+    "grossPnlCents": -23,
+    "totalFeesCents": 5,
+    "netPnlCents": -28,
+    "avgHoldTimeMs": 265725,
+    "avgWinCents": 1,
+    "avgLossCents": -29,
+    "bestTradeCents": 1,
+    "worstTradeCents": -29,
+    "marketsTraded": [
+      "KXATPCHALLENGERMATCH-26MAR16VANTOB-VAN"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 2,
+        "pnlCents": -28,
+        "avgHoldTimeMs": 265725
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  },
+  "dataQuality": "verified",
+  "dataQualityIssues": []
+}

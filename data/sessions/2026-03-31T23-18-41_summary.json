@@ -1,0 +1,79 @@
+{
+  "sessionId": "2026-03-31T23-18-41",
+  "dataset": "v4",
+  "startedAt": "2026-03-31T23:18:41.308Z",
+  "endedAt": "2026-03-31T23:29:31.776Z",
+  "durationMs": 650468,
+  "startingBalanceCents": 5034,
+  "endingBalanceCents": 5034,
+  "trades": [],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": [],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 20,
+      "avgActive": 0,
+      "maxObserved": 0,
+      "maxSlots": 12,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 10,
+      "avgTotalBooks": 908,
+      "avgWithBids": 908,
+      "avgTwoSided": 887,
+      "avgRejectReasons": {
+        "price_too_high": 1,
+        "price_too_low": 12,
+        "spread_persistence": 4,
+        "startup_cooldown": 35,
+        "espn_too_early": 286,
+        "espn_pre_game": 445,
+        "awaiting_tracker": 103,
+        "one_sided_book": 21,
+        "price_unstable": 1,
+        "spread_too_wide": 0
+      }
+    }
+  }
+}

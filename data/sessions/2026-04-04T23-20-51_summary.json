@@ -1,0 +1,272 @@
+{
+  "sessionId": "2026-04-04T23-20-51",
+  "dataset": "v4",
+  "startedAt": "2026-04-04T23:20:51.376Z",
+  "endedAt": "2026-04-04T23:45:33.427Z",
+  "durationMs": 1482051,
+  "startingBalanceCents": 4659,
+  "endingBalanceCents": 12390,
+  "trades": [
+    {
+      "market": "KXNCAAMBSPREAD-26APR04ILLCONN-ILL2",
+      "eventTicker": "KXNCAAMBSPREAD-26APR04ILLCONN",
+      "sport": "ncaamb",
+      "strategyName": "session",
+      "side": "no",
+      "entryPrice": 88,
+      "exitPrice": 90,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 4,
+      "estimatedPnlCents": 4,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T23:36:11.639Z",
+      "closedAt": "2026-04-04T23:36:16.711Z",
+      "holdTimeMs": 5072,
+      "repriceCount": 0,
+      "kalshiPnlCents": 4,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26APR04ILLCONN-148",
+      "eventTicker": "KXNCAAMBTOTAL-26APR04ILLCONN",
+      "sport": "ncaamb",
+      "strategyName": "session",
+      "side": "no",
+      "entryPrice": 81,
+      "exitPrice": 83,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 4,
+      "estimatedPnlCents": 4,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T23:36:47.141Z",
+      "closedAt": "2026-04-04T23:36:54.660Z",
+      "holdTimeMs": 7519,
+      "repriceCount": 0,
+      "kalshiPnlCents": 4,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26APR04ILLCONN-CONN1",
+      "eventTicker": "KXNCAAMBSPREAD-26APR04ILLCONN",
+      "sport": "ncaamb",
+      "strategyName": "maker",
+      "side": "yes",
+      "entryPrice": 50,
+      "exitPrice": 75,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": -22,
+      "contracts": 6,
+      "enteredAt": "2026-04-04T23:37:56.983Z",
+      "closedAt": "2026-04-04T23:38:09.150Z",
+      "holdTimeMs": 12167,
+      "repriceCount": 0,
+      "holdSnapshots": [
+        {
+          "ts": 768,
+          "bid": 74,
+          "ask": 75,
+          "bidDepth": 81,
+          "askDepth": 6,
+          "exitPrice": 75,
+          "spread": 1
+        },
+        {
+          "ts": 10771,
+          "bid": 74,
+          "ask": 75,
+          "bidDepth": 34,
+          "askDepth": 248,
+          "exitPrice": 75,
+          "spread": 1
+        }
+      ],
+      "exitBook": {
+        "bestBid": 74,
+        "bestAsk": 78,
+        "bidDepth": 2727598,
+        "askDepth": 1393807,
+        "spread": 4,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "f469970e-c718-4d7f-bc9a-c4b17006bd9e"
+      ],
+      "exitGameContext": {
+        "sport": "ncaamb",
+        "gameState": "in",
+        "period": 2,
+        "clock": "12:54",
+        "gameProgress": 0.6775,
+        "secondsRemaining": 774,
+        "homeTeam": "CONN",
+        "awayTeam": "ILL",
+        "homeScore": 49,
+        "awayScore": 40,
+        "scoreDiff": -9,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 145,
+      "kalshiPnlCents": -22,
+      "kalshiFeesCents": 4,
+      "kalshiContracts": 6
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26APR04ILLCONN-151",
+      "eventTicker": "KXNCAAMBTOTAL-26APR04ILLCONN",
+      "sport": "ncaamb",
+      "strategyName": "maker",
+      "side": "no",
+      "entryPrice": 50,
+      "exitPrice": 85,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": -8,
+      "contracts": 3,
+      "enteredAt": "2026-04-04T23:44:56.996Z",
+      "closedAt": "2026-04-04T23:45:00.383Z",
+      "holdTimeMs": 3387,
+      "repriceCount": 0,
+      "holdSnapshots": [
+        {
+          "ts": 1084,
+          "bid": 84,
+          "ask": 85,
+          "bidDepth": 1418,
+          "askDepth": 3,
+          "exitPrice": 85,
+          "spread": 1
+        }
+      ],
+      "exitBook": {
+        "bestBid": 85,
+        "bestAsk": 86,
+        "bidDepth": 5379849,
+        "askDepth": 18127,
+        "spread": 1,
+        "wallDepth": 0
+      },
+      "recovered": true,
+      "kalshiOrderIds": [
+        "304b2d4d-3d7f-4c19-bbf9-b7204df9473a"
+      ],
+      "exitGameContext": {
+        "sport": "ncaamb",
+        "gameState": "in",
+        "period": 2,
+        "clock": "11:15",
+        "gameProgress": 0.71875,
+        "secondsRemaining": 675,
+        "homeTeam": "CONN",
+        "awayTeam": "ILL",
+        "homeScore": 54,
+        "awayScore": 42,
+        "scoreDiff": -12,
+        "marginVsSpread": null
+      },
+      "estimatedPnlCents": 102,
+      "kalshiPnlCents": -8,
+      "kalshiFeesCents": 2,
+      "kalshiContracts": 3
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 4,
+    "wins": 2,
+    "losses": 2,
+    "breakeven": 0,
+    "winRate": 0.5,
+    "grossPnlCents": 267,
+    "totalFeesCents": 289,
+    "netPnlCents": -22,
+    "avgHoldTimeMs": 7036.25,
+    "avgWinCents": 4,
+    "avgLossCents": -15,
+    "bestTradeCents": 4,
+    "worstTradeCents": -22,
+    "marketsTraded": [
+      "KXNCAAMBSPREAD-26APR04ILLCONN-ILL2",
+      "KXNCAAMBTOTAL-26APR04ILLCONN-148",
+      "KXNCAAMBSPREAD-26APR04ILLCONN-CONN1",
+      "KXNCAAMBTOTAL-26APR04ILLCONN-151"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 2,
+        "pnlCents": 8,
+        "avgHoldTimeMs": 6295.5
+      },
+      "cool": {
+        "trades": 2,
+        "pnlCents": -30,
+        "avgHoldTimeMs": 7777
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "strategyBreakdown": {
+      "session": {
+        "trades": 2,
+        "pnlCents": 8,
+        "wins": 2,
+        "losses": 0
+      },
+      "maker": {
+        "trades": 2,
+        "pnlCents": -30,
+        "wins": 0,
+        "losses": 2
+      }
+    },
+    "slotUtilization": {
+      "samples": 48,
+      "avgActive": 0.041666666666666664,
+      "maxObserved": 1,
+      "maxSlots": 12,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 24,
+      "avgTotalBooks": 855,
+      "avgWithBids": 854,
+      "avgTwoSided": 822,
+      "avgRejectReasons": {
+        "espn_too_early": 243,
+        "espn_game_final": 147,
+        "espn_pre_game": 214,
+        "startup_cooldown": 10,
+        "awaiting_tracker": 94,
+        "one_sided_book": 32,
+        "price_unstable": 1,
+        "price_too_high": 5,
+        "spread_persistence": 13,
+        "price_too_low": 18,
+        "book_active": 0,
+        "espn_no_match": 61,
+        "no_momentum": 0,
+        "bid_drift_reset": 0,
+        "espn_too_late": 15,
+        "post_crash": 0
+      }
+    }
+  }
+}

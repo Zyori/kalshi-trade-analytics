@@ -1,0 +1,105 @@
+{
+  "sessionId": "2026-03-15T16-07-38",
+  "startedAt": "2026-03-15T16:07:38.733Z",
+  "endedAt": "2026-03-15T16:20:06.196Z",
+  "durationMs": 747463,
+  "startingBalanceCents": 651,
+  "endingBalanceCents": 519,
+  "trades": [
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "side": "no",
+      "entryPrice": 76,
+      "exitPrice": 77,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T16:15:32.720Z",
+      "closedAt": "2026-03-15T16:16:09.791Z",
+      "holdTimeMs": 37071,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-145",
+      "side": "no",
+      "entryPrice": 71,
+      "exitPrice": 72,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T16:18:17.171Z",
+      "closedAt": "2026-03-15T16:18:30.163Z",
+      "holdTimeMs": 12992,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE18",
+      "side": "no",
+      "entryPrice": 77,
+      "exitPrice": 78,
+      "netPnlCents": 1,
+      "enteredAt": "2026-03-15T16:18:58.828Z",
+      "closedAt": "2026-03-15T16:19:24.603Z",
+      "holdTimeMs": 25775,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "side": "no",
+      "entryPrice": 71,
+      "exitPrice": 73,
+      "netPnlCents": 2,
+      "enteredAt": "2026-03-15T16:17:29.982Z",
+      "closedAt": "2026-03-15T16:19:24.860Z",
+      "holdTimeMs": 114878,
+      "repriceCount": 1
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXWTAMATCH-26MAR15DOLBAR-DOL",
+      "side": "no",
+      "entryPrice": 61,
+      "currentExitPrice": 69,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T16:18:55.583Z"
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PENNYALE-148",
+      "side": "no",
+      "entryPrice": 70,
+      "currentExitPrice": 71,
+      "state": "exitPending",
+      "enteredAt": "2026-03-15T16:19:48.862Z"
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE15",
+      "side": "no",
+      "entryPrice": 67,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-15T16:20:06.041Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 4,
+    "wins": 4,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 5,
+    "totalFeesCents": 0,
+    "netPnlCents": 5,
+    "avgHoldTimeMs": 47679,
+    "avgWinCents": 1.25,
+    "avgLossCents": 0,
+    "bestTradeCents": 2,
+    "worstTradeCents": 1,
+    "marketsTraded": [
+      "KXATPCHALLENGERMATCH-26MAR15DELDE-DE",
+      "KXNCAAMBTOTAL-26MAR15PENNYALE-145",
+      "KXNCAAMBSPREAD-26MAR15PENNYALE-YALE18"
+    ]
+  },
+  "dataQuality": "incomplete",
+  "dataQualityIssues": [
+    "2_uncaptured_exits",
+    "drift_-137c"
+  ]
+}

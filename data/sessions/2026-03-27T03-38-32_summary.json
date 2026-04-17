@@ -1,0 +1,87 @@
+{
+  "sessionId": "2026-03-27T03-38-32",
+  "dataset": "v3",
+  "startedAt": "2026-03-27T03:38:32.935Z",
+  "endedAt": "2026-03-27T12:40:17.041Z",
+  "durationMs": 32504106,
+  "startingBalanceCents": 5351,
+  "endingBalanceCents": 5351,
+  "trades": [],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 0,
+    "wins": 0,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": 0,
+    "totalFeesCents": 0,
+    "netPnlCents": 0,
+    "avgHoldTimeMs": 0,
+    "avgWinCents": 0,
+    "avgLossCents": 0,
+    "bestTradeCents": 0,
+    "worstTradeCents": 0,
+    "marketsTraded": [],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "freezing": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 1080,
+      "avgActive": 0,
+      "maxObserved": 0,
+      "maxSlots": 10,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 541,
+      "avgTotalBooks": 778,
+      "avgWithBids": 661,
+      "avgTwoSided": 596,
+      "avgRejectReasons": {
+        "startup_cooldown": 1,
+        "espn_too_early": 0,
+        "espn_no_match": 12,
+        "espn_game_final": 80,
+        "price_too_high": 4,
+        "spread_persistence": 1,
+        "price_too_low": 1,
+        "low_exit_depth": 0,
+        "espn_game_ending": 5,
+        "low_depth": 0,
+        "empty_book": 5,
+        "spread_too_wide": 0,
+        "price_unstable": 0,
+        "book_active": 0,
+        "post_crash": 0,
+        "no_momentum": 0,
+        "espn_pre_game": 566,
+        "bid_drift_reset": 0
+      }
+    }
+  }
+}

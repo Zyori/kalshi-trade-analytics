@@ -1,0 +1,176 @@
+{
+  "sessionId": "2026-03-21T13-38-16",
+  "dataset": "v1",
+  "startedAt": "2026-03-21T13:38:16.146Z",
+  "endedAt": "2026-03-21T14:41:35.361Z",
+  "durationMs": 3799215,
+  "startingBalanceCents": 4691,
+  "endingBalanceCents": 4703,
+  "trades": [
+    {
+      "market": "KXEPLTOTAL-26MAR21BRILFC-4",
+      "sport": "soccer.epl",
+      "side": "no",
+      "entryPrice": 68,
+      "exitPrice": 71,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 4,
+      "contracts": 2,
+      "enteredAt": "2026-03-21T14:03:20.816Z",
+      "closedAt": "2026-03-21T14:11:19.679Z",
+      "holdTimeMs": 478863,
+      "repriceCount": 1,
+      "gameContext": {
+        "sport": "soccer.epl",
+        "gameState": "in",
+        "period": 2,
+        "clock": "56'",
+        "gameProgress": 0.5,
+        "secondsRemaining": 2040,
+        "homeTeam": "BHA",
+        "awayTeam": "LIV",
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      "entryBook": {
+        "bestBid": 67,
+        "bestAsk": 75,
+        "bidDepth": 1927,
+        "askDepth": 2162,
+        "spread": 8,
+        "oppositeBid": 25
+      },
+      "exitGameContext": {
+        "sport": "soccer.epl",
+        "gameState": "in",
+        "period": 2,
+        "clock": "65'",
+        "gameProgress": 0.5,
+        "secondsRemaining": 1500,
+        "homeTeam": "BHA",
+        "awayTeam": "LIV",
+        "homeScore": 2,
+        "awayScore": 1
+      }
+    },
+    {
+      "market": "KXEPLTOTAL-26MAR21BRILFC-4",
+      "sport": "soccer.epl",
+      "side": "no",
+      "entryPrice": 81,
+      "exitPrice": 84,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 4,
+      "contracts": 2,
+      "enteredAt": "2026-03-21T14:24:09.692Z",
+      "closedAt": "2026-03-21T14:24:55.093Z",
+      "holdTimeMs": 45401,
+      "repriceCount": 1,
+      "gameContext": {
+        "sport": "soccer.epl",
+        "gameState": "in",
+        "period": 2,
+        "clock": "77'",
+        "gameProgress": 0.5,
+        "secondsRemaining": 780,
+        "homeTeam": "BHA",
+        "awayTeam": "LIV",
+        "homeScore": 2,
+        "awayScore": 1
+      },
+      "entryBook": {
+        "bestBid": 80,
+        "bestAsk": 87,
+        "bidDepth": 2896,
+        "askDepth": 1868,
+        "spread": 7,
+        "oppositeBid": 13
+      },
+      "exitGameContext": {
+        "sport": "soccer.epl",
+        "gameState": "in",
+        "period": 2,
+        "clock": "77'",
+        "gameProgress": 0.5,
+        "secondsRemaining": 780,
+        "homeTeam": "BHA",
+        "awayTeam": "LIV",
+        "homeScore": 2,
+        "awayScore": 1
+      }
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 2,
+    "wins": 2,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 12,
+    "totalFeesCents": 4,
+    "netPnlCents": 8,
+    "avgHoldTimeMs": 262132,
+    "avgWinCents": 4,
+    "avgLossCents": 0,
+    "bestTradeCents": 4,
+    "worstTradeCents": 4,
+    "marketsTraded": [
+      "KXEPLTOTAL-26MAR21BRILFC-4"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 2,
+        "pnlCents": 8,
+        "avgHoldTimeMs": 262132
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 125,
+      "avgActive": 0.256,
+      "maxObserved": 1,
+      "maxSlots": 8,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 63,
+      "avgTotalBooks": 698,
+      "avgWithBids": 696,
+      "avgTwoSided": 695,
+      "avgRejectReasons": {
+        "startup_cooldown": 14,
+        "price_too_high": 2,
+        "spread_persistence": 1,
+        "price_too_low": 1,
+        "espn_pre_game": 606,
+        "espn_no_match": 58,
+        "espn_game_final": 14,
+        "book_active": 0,
+        "post_crash": 0,
+        "espn_game_ending": 0
+      }
+    }
+  }
+}

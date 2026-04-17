@@ -1,0 +1,120 @@
+{
+  "sessionId": "2026-03-20T21-25-00",
+  "dataset": "v1",
+  "startedAt": "2026-03-20T21:25:00.179Z",
+  "endedAt": "2026-03-20T21:28:49.500Z",
+  "durationMs": 229321,
+  "startingBalanceCents": 4547,
+  "endingBalanceCents": 4446,
+  "trades": [
+    {
+      "market": "KXEPLTOTAL-26MAR20BOUMUN-3",
+      "sport": "soccer.epl",
+      "side": "no",
+      "entryPrice": 78,
+      "exitPrice": 29,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -102,
+      "contracts": 2,
+      "enteredAt": "2026-03-20T21:25:49.829Z",
+      "closedAt": "2026-03-20T21:28:22.594Z",
+      "holdTimeMs": 152765,
+      "repriceCount": 1,
+      "cancelRaceFill": true,
+      "gameContext": {
+        "sport": "soccer.epl",
+        "gameState": "in",
+        "period": 2,
+        "clock": "67'",
+        "gameProgress": 0.5,
+        "secondsRemaining": 1380,
+        "homeTeam": "BOU",
+        "awayTeam": "MAN",
+        "homeScore": 1,
+        "awayScore": 1
+      },
+      "entryBook": {
+        "bestBid": 77,
+        "bestAsk": 78,
+        "bidDepth": 1928,
+        "askDepth": 9468,
+        "spread": 1,
+        "oppositeBid": 22
+      },
+      "stopLoss": {
+        "triggerReason": "max_loss(49c_=62.8%_of_entry_78,_threshold_28.5%,_bid_29,_ask_60,_confirmed_5_ticks)",
+        "triggerBid": 29,
+        "triggerAsk": 60,
+        "threshold": 56,
+        "temperature": "cool"
+      }
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 0,
+    "losses": 1,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": -98,
+    "totalFeesCents": 4,
+    "netPnlCents": -102,
+    "avgHoldTimeMs": 152765,
+    "avgWinCents": 0,
+    "avgLossCents": -102,
+    "bestTradeCents": -102,
+    "worstTradeCents": -102,
+    "marketsTraded": [
+      "KXEPLTOTAL-26MAR20BOUMUN-3"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": -102,
+        "avgHoldTimeMs": 152765
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 7,
+      "avgActive": 0.7142857142857143,
+      "maxObserved": 1,
+      "maxSlots": 8,
+      "pctAtCapacity": 0
+    },
+    "scannerStats": {
+      "samples": 3,
+      "avgTotalBooks": 442,
+      "avgWithBids": 412,
+      "avgTwoSided": 406,
+      "avgRejectReasons": {
+        "price_too_high": 23,
+        "price_too_low": 110,
+        "startup_cooldown": 80,
+        "spread_persistence": 174,
+        "price_unstable": 20
+      }
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "sessionId": "2026-03-19T02-41-47",
+  "startedAt": "2026-03-19T02:41:47.873Z",
+  "endedAt": "2026-03-19T02:57:55.219Z",
+  "durationMs": 967346,
+  "startingBalanceCents": 4130,
+  "endingBalanceCents": 4216,
+  "trades": [
+    {
+      "market": "KXNBASPREAD-26MAR18DENMEM-MEM2",
+      "side": "no",
+      "entryPrice": 68,
+      "exitPrice": 74,
+      "exitType": "maker",
+      "temperature": "lukewarm",
+      "netPnlCents": 10,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T02:43:02.286Z",
+      "closedAt": "2026-03-19T02:44:28.625Z",
+      "holdTimeMs": 86339,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNBATOTAL-26MAR18ATLDAL-241",
+      "side": "yes",
+      "entryPrice": 87,
+      "exitPrice": 97,
+      "exitType": "maker",
+      "temperature": "hot",
+      "netPnlCents": 18,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T02:45:07.701Z",
+      "closedAt": "2026-03-19T02:45:23.005Z",
+      "holdTimeMs": 15304,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR18DENMEM-234",
+      "side": "yes",
+      "entryPrice": 84,
+      "exitPrice": 97,
+      "exitType": "maker",
+      "temperature": "warm",
+      "netPnlCents": 24,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T02:45:36.022Z",
+      "closedAt": "2026-03-19T02:50:14.270Z",
+      "holdTimeMs": 278248,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR18DAYBRAD-146",
+      "side": "yes",
+      "entryPrice": 74,
+      "exitPrice": 80,
+      "exitType": "maker",
+      "temperature": "lukewarm",
+      "netPnlCents": 10,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T02:50:49.774Z",
+      "closedAt": "2026-03-19T02:51:48.548Z",
+      "holdTimeMs": 58774,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR18DAYBRAD-DAY13",
+      "side": "yes",
+      "entryPrice": 66,
+      "exitPrice": 72,
+      "exitType": "maker",
+      "temperature": "lukewarm",
+      "netPnlCents": 10,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T02:52:12.059Z",
+      "closedAt": "2026-03-19T02:52:54.063Z",
+      "holdTimeMs": 42004,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR18DENMEM-246",
+      "side": "no",
+      "entryPrice": 71,
+      "exitPrice": 73,
+      "exitType": "maker",
+      "temperature": "lukewarm",
+      "netPnlCents": 2,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T02:53:08.538Z",
+      "closedAt": "2026-03-19T02:53:10.719Z",
+      "holdTimeMs": 2181,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR18STLCGY-4",
+      "side": "yes",
+      "entryPrice": 76,
+      "exitPrice": 82,
+      "exitType": "maker",
+      "temperature": "lukewarm",
+      "netPnlCents": 10,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T02:43:26.630Z",
+      "closedAt": "2026-03-19T02:53:28.575Z",
+      "holdTimeMs": 601945,
+      "repriceCount": 3
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNCAAMBTOTAL-26MAR18GWUVU-157",
+      "side": "yes",
+      "entryPrice": 87,
+      "currentExitPrice": null,
+      "state": "exitPending",
+      "enteredAt": "2026-03-19T02:41:48.479Z"
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR18MURRNEV-175",
+      "side": "no",
+      "entryPrice": 80,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-19T02:57:55.103Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 7,
+    "wins": 7,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 98,
+    "totalFeesCents": 14,
+    "netPnlCents": 84,
+    "avgHoldTimeMs": 154970.7142857143,
+    "avgWinCents": 12,
+    "avgLossCents": 0,
+    "bestTradeCents": 24,
+    "worstTradeCents": 2,
+    "marketsTraded": [
+      "KXNBASPREAD-26MAR18DENMEM-MEM2",
+      "KXNBATOTAL-26MAR18ATLDAL-241",
+      "KXNBATOTAL-26MAR18DENMEM-234",
+      "KXNCAAMBTOTAL-26MAR18DAYBRAD-146",
+      "KXNCAAMBSPREAD-26MAR18DAYBRAD-DAY13",
+      "KXNBATOTAL-26MAR18DENMEM-246",
+      "KXNHLTOTAL-26MAR18STLCGY-4"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 1,
+        "pnlCents": 18,
+        "avgHoldTimeMs": 15304
+      },
+      "warm": {
+        "trades": 1,
+        "pnlCents": 24,
+        "avgHoldTimeMs": 278248
+      },
+      "lukewarm": {
+        "trades": 5,
+        "pnlCents": 42,
+        "avgHoldTimeMs": 158248.6
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  }
+}

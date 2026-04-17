@@ -1,0 +1,77 @@
+{
+  "sessionId": "2026-03-17T00-10-34",
+  "startedAt": "2026-03-17T00:10:34.078Z",
+  "endedAt": "2026-03-17T00:11:38.160Z",
+  "durationMs": 64082,
+  "startingBalanceCents": 244,
+  "endingBalanceCents": 294,
+  "trades": [
+    {
+      "market": "KXNBATOTAL-26MAR16PORBKN-219",
+      "side": "no",
+      "entryPrice": 97,
+      "exitPrice": 52,
+      "exitType": "taker",
+      "temperature": "warm",
+      "netPnlCents": -46,
+      "enteredAt": "2026-03-17T00:10:34.529Z",
+      "closedAt": "2026-03-17T00:10:48.227Z",
+      "holdTimeMs": 13698,
+      "repriceCount": 1
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNHLTOTAL-26MAR16UTADAL-6",
+      "side": "no",
+      "entryPrice": 55,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-17T00:11:38.081Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 0,
+    "losses": 1,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": -45,
+    "totalFeesCents": 1,
+    "netPnlCents": -46,
+    "avgHoldTimeMs": 13698,
+    "avgWinCents": 0,
+    "avgLossCents": -46,
+    "bestTradeCents": -46,
+    "worstTradeCents": -46,
+    "marketsTraded": [
+      "KXNBATOTAL-26MAR16PORBKN-219"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 1,
+        "pnlCents": -46,
+        "avgHoldTimeMs": 13698
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  },
+  "dataQuality": "suspect",
+  "dataQualityIssues": [
+    "drift_+96c"
+  ]
+}

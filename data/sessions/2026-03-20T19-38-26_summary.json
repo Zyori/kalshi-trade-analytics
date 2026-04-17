@@ -1,0 +1,79 @@
+{
+  "sessionId": "2026-03-20T19-38-26",
+  "dataset": "v1",
+  "startedAt": "2026-03-20T19:38:26.107Z",
+  "endedAt": "2026-03-20T19:54:46.101Z",
+  "durationMs": 979994,
+  "startingBalanceCents": 4592,
+  "endingBalanceCents": 4547,
+  "trades": [
+    {
+      "market": "KXNCAAMBTOTAL-26MAR20WRSTUVA-160",
+      "side": "yes",
+      "entryPrice": 65,
+      "exitPrice": 45,
+      "exitType": "taker",
+      "temperature": "lukewarm",
+      "netPnlCents": -45,
+      "contracts": 2,
+      "enteredAt": "2026-03-20T19:45:52.644Z",
+      "closedAt": "2026-03-20T19:46:54.880Z",
+      "holdTimeMs": 62236,
+      "repriceCount": 2,
+      "cancelRaceFill": true
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 0,
+    "losses": 1,
+    "breakeven": 0,
+    "winRate": 0,
+    "grossPnlCents": -40,
+    "totalFeesCents": 5,
+    "netPnlCents": -45,
+    "avgHoldTimeMs": 62236,
+    "avgWinCents": 0,
+    "avgLossCents": -45,
+    "bestTradeCents": -45,
+    "worstTradeCents": -45,
+    "marketsTraded": [
+      "KXNCAAMBTOTAL-26MAR20WRSTUVA-160"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 1,
+        "pnlCents": -45,
+        "avgHoldTimeMs": 62236
+      },
+      "cool": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    },
+    "slotUtilization": {
+      "samples": 32,
+      "avgActive": 0.0625,
+      "maxObserved": 1,
+      "maxSlots": 8,
+      "pctAtCapacity": 0
+    }
+  }
+}

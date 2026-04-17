@@ -1,0 +1,79 @@
+{
+  "sessionId": "2026-03-18T21-57-20",
+  "startedAt": "2026-03-18T21:57:20.771Z",
+  "endedAt": "2026-03-18T22:05:26.057Z",
+  "durationMs": 485286,
+  "startingBalanceCents": 4999,
+  "endingBalanceCents": 5097,
+  "trades": [
+    {
+      "market": "KXUCLGAME-26MAR18TOTATM-ATM",
+      "side": "no",
+      "entryPrice": 83,
+      "exitPrice": 99,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 14,
+      "contracts": 1,
+      "enteredAt": "2026-03-18T21:57:21.472Z",
+      "closedAt": "2026-03-18T21:57:28.786Z",
+      "holdTimeMs": 7314,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXUCLSPREAD-26MAR18LFCGAL-LFC3",
+      "side": "no",
+      "entryPrice": 50,
+      "currentExitPrice": 1,
+      "state": "exitPending",
+      "enteredAt": "2026-03-18T21:57:21.562Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 1,
+    "wins": 1,
+    "losses": 0,
+    "breakeven": 0,
+    "winRate": 1,
+    "grossPnlCents": 16,
+    "totalFeesCents": 2,
+    "netPnlCents": 14,
+    "avgHoldTimeMs": 7314,
+    "avgWinCents": 14,
+    "avgLossCents": 0,
+    "bestTradeCents": 14,
+    "worstTradeCents": 14,
+    "marketsTraded": [
+      "KXUCLGAME-26MAR18TOTATM-ATM"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 1,
+        "pnlCents": 14,
+        "avgHoldTimeMs": 7314
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "sessionId": "2026-03-19T00-56-44",
+  "startedAt": "2026-03-19T00:56:44.850Z",
+  "endedAt": "2026-03-19T01:02:45.495Z",
+  "durationMs": 360645,
+  "startingBalanceCents": 4411,
+  "endingBalanceCents": 4306,
+  "trades": [
+    {
+      "market": "KXNBASPREAD-26MAR18GSWBOS-BOS28",
+      "side": "no",
+      "entryPrice": 80,
+      "exitPrice": 92,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 10,
+      "contracts": 1,
+      "enteredAt": "2026-03-19T00:56:45.689Z",
+      "closedAt": "2026-03-19T00:56:53.186Z",
+      "holdTimeMs": 7497,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR18GWUVU-GW14",
+      "side": "no",
+      "entryPrice": 65,
+      "exitPrice": 68,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 4,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T00:56:45.610Z",
+      "closedAt": "2026-03-19T00:57:48.219Z",
+      "holdTimeMs": 62609,
+      "repriceCount": 0
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR18NAVYWAKE-151",
+      "side": "no",
+      "entryPrice": 81,
+      "exitPrice": 54,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -59,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T00:56:45.512Z",
+      "closedAt": "2026-03-19T00:58:05.377Z",
+      "holdTimeMs": 79865,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR18NAVYWAKE-WAKE12",
+      "side": "yes",
+      "entryPrice": 75,
+      "exitPrice": 85,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 18,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T00:58:34.698Z",
+      "closedAt": "2026-03-19T00:58:55.470Z",
+      "holdTimeMs": 20772,
+      "repriceCount": 2
+    },
+    {
+      "market": "KXNHLTOTAL-26MAR18PITCAR-6",
+      "side": "no",
+      "entryPrice": 73,
+      "exitPrice": 46,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -59,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T00:56:45.865Z",
+      "closedAt": "2026-03-19T01:01:13.738Z",
+      "holdTimeMs": 267873,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBSPREAD-26MAR18NAVYWAKE-WAKE12",
+      "side": "yes",
+      "entryPrice": 74,
+      "exitPrice": 13,
+      "exitType": "taker",
+      "temperature": "cool",
+      "netPnlCents": -125,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T00:59:28.271Z",
+      "closedAt": "2026-03-19T01:01:55.507Z",
+      "holdTimeMs": 147236,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR18GSWBOS-214",
+      "side": "yes",
+      "entryPrice": 65,
+      "exitPrice": 68,
+      "exitType": "maker",
+      "temperature": "cool",
+      "netPnlCents": 4,
+      "contracts": 2,
+      "enteredAt": "2026-03-19T01:01:17.213Z",
+      "closedAt": "2026-03-19T01:01:56.327Z",
+      "holdTimeMs": 39114,
+      "repriceCount": 0
+    }
+  ],
+  "abandonedPositions": [
+    {
+      "market": "KXNBASPREAD-26MAR18LACNOP-LAC13",
+      "side": "no",
+      "entryPrice": 75,
+      "currentExitPrice": 78,
+      "state": "exitPending",
+      "enteredAt": "2026-03-19T00:57:24.003Z"
+    },
+    {
+      "market": "KXNBATOTAL-26MAR18OKCBKN-200",
+      "side": "no",
+      "entryPrice": 64,
+      "currentExitPrice": 67,
+      "state": "exitPending",
+      "enteredAt": "2026-03-19T00:57:54.839Z"
+    },
+    {
+      "market": "KXNBASPREAD-26MAR18GSWBOS-BOS22",
+      "side": "no",
+      "entryPrice": 84,
+      "currentExitPrice": 87,
+      "state": "exitPending",
+      "enteredAt": "2026-03-19T01:00:40.209Z"
+    },
+    {
+      "market": "KXNBATOTAL-26MAR18GSWBOS-214",
+      "side": "yes",
+      "entryPrice": 65,
+      "currentExitPrice": 68,
+      "state": "exitPending",
+      "enteredAt": "2026-03-19T01:02:14.646Z"
+    },
+    {
+      "market": "KXNBASPREAD-26MAR18PORIND-POR28",
+      "side": "no",
+      "entryPrice": 75,
+      "currentExitPrice": null,
+      "state": "entryPending",
+      "enteredAt": "2026-03-19T01:02:45.313Z"
+    }
+  ],
+  "stats": {
+    "totalTrades": 7,
+    "wins": 4,
+    "losses": 3,
+    "breakeven": 0,
+    "winRate": 0.5714285714285714,
+    "grossPnlCents": -186,
+    "totalFeesCents": 21,
+    "netPnlCents": -207,
+    "avgHoldTimeMs": 89280.85714285714,
+    "avgWinCents": 9,
+    "avgLossCents": -81,
+    "bestTradeCents": 18,
+    "worstTradeCents": -125,
+    "marketsTraded": [
+      "KXNBASPREAD-26MAR18GSWBOS-BOS28",
+      "KXNCAAMBSPREAD-26MAR18GWUVU-GW14",
+      "KXNCAAMBTOTAL-26MAR18NAVYWAKE-151",
+      "KXNCAAMBSPREAD-26MAR18NAVYWAKE-WAKE12",
+      "KXNHLTOTAL-26MAR18PITCAR-6",
+      "KXNBATOTAL-26MAR18GSWBOS-214"
+    ],
+    "temperatureBreakdown": {
+      "hot": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "warm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "lukewarm": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      },
+      "cool": {
+        "trades": 7,
+        "pnlCents": -207,
+        "avgHoldTimeMs": 89280.85714285714
+      },
+      "cold": {
+        "trades": 0,
+        "pnlCents": 0,
+        "avgHoldTimeMs": 0
+      }
+    }
+  }
+}

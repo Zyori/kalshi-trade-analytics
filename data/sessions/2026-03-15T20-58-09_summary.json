@@ -1,0 +1,90 @@
+{
+  "sessionId": "2026-03-15T20-58-09",
+  "startedAt": "2026-03-15T20:58:09.055Z",
+  "endedAt": "2026-03-15T21:03:57.727Z",
+  "durationMs": 348672,
+  "startingBalanceCents": 527,
+  "endingBalanceCents": 454,
+  "trades": [
+    {
+      "market": "KXNBATOTAL-26MAR15DALCLE-235",
+      "side": "no",
+      "entryPrice": 58,
+      "exitPrice": 50,
+      "netPnlCents": -8,
+      "enteredAt": "2026-03-15T20:58:27.133Z",
+      "closedAt": "2026-03-15T20:59:30.928Z",
+      "holdTimeMs": 63795,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR15DALCLE-232",
+      "side": "yes",
+      "entryPrice": 54,
+      "exitPrice": 57,
+      "netPnlCents": 3,
+      "enteredAt": "2026-03-15T21:00:10.320Z",
+      "closedAt": "2026-03-15T21:00:29.979Z",
+      "holdTimeMs": 19659,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNHLSPREAD-26MAR15STLWPG-WPG1",
+      "side": "no",
+      "entryPrice": 56,
+      "exitPrice": 25,
+      "netPnlCents": -31,
+      "enteredAt": "2026-03-15T21:01:26.373Z",
+      "closedAt": "2026-03-15T21:01:56.924Z",
+      "holdTimeMs": 30551,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNCAAMBTOTAL-26MAR15PURMICH-164",
+      "side": "no",
+      "entryPrice": 84,
+      "exitPrice": 66,
+      "netPnlCents": -18,
+      "enteredAt": "2026-03-15T21:02:18.998Z",
+      "closedAt": "2026-03-15T21:02:46.801Z",
+      "holdTimeMs": 27803,
+      "repriceCount": 1
+    },
+    {
+      "market": "KXNBATOTAL-26MAR15DALCLE-241",
+      "side": "no",
+      "entryPrice": 61,
+      "exitPrice": 53,
+      "netPnlCents": -8,
+      "enteredAt": "2026-03-15T21:02:21.196Z",
+      "closedAt": "2026-03-15T21:03:06.883Z",
+      "holdTimeMs": 45687,
+      "repriceCount": 1
+    }
+  ],
+  "abandonedPositions": [],
+  "stats": {
+    "totalTrades": 5,
+    "wins": 1,
+    "losses": 4,
+    "breakeven": 0,
+    "winRate": 0.2,
+    "grossPnlCents": -62,
+    "totalFeesCents": 0,
+    "netPnlCents": -62,
+    "avgHoldTimeMs": 37499,
+    "avgWinCents": 3,
+    "avgLossCents": -16.25,
+    "bestTradeCents": 3,
+    "worstTradeCents": -31,
+    "marketsTraded": [
+      "KXNBATOTAL-26MAR15DALCLE-235",
+      "KXNBATOTAL-26MAR15DALCLE-232",
+      "KXNHLSPREAD-26MAR15STLWPG-WPG1",
+      "KXNCAAMBTOTAL-26MAR15PURMICH-164",
+      "KXNBATOTAL-26MAR15DALCLE-241"
+    ]
+  },
+  "dataQuality": "verified",
+  "dataQualityIssues": []
+}
