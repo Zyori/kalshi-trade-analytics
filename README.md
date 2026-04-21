@@ -1,13 +1,16 @@
 # Kalshi Trade Analytics
 
-Data analysis of 1,634 automated event contract trades executed by a live sports trading bot on [Kalshi](https://kalshi.com), spanning NBA, NHL, MLB, NCAA basketball, soccer, and tennis markets from March–April 2026.
+Data analysis of 1,634 automated event contract trades executed by a live spread scalping bot on [Kalshi](https://kalshi.com), spanning NBA, NHL, MLB, NCAA basketball, soccer, and tennis markets from March–April 2026.
 
-For context on the trading bot itself, see the [engineering case study](https://github.com/Zyori/kalshi-bot-case-study).
+The bot scanned hundreds of live in-game markets for moments when bid-ask spreads widened beyond their norm — typically during volatile game events when emotional bettors panic — entered on the favorable side, and exited when the spread compressed back. For context on the bot's engineering, see the [case study](https://github.com/Zyori/kalshi-bot-case-study).
+
+**Start here:** [Executive Summary](notebooks/00_executive_summary.ipynb) — the key findings in one notebook.
 
 ## Notebooks
 
 | # | Notebook | Focus | Key Libraries |
 |---|---|---|---|
+| 0 | [**Executive Summary**](notebooks/00_executive_summary.ipynb) | Key findings, charts, and conclusions | all |
 | 1 | [Data Loading & Validation](notebooks/01_data_loading.ipynb) | Schema validation, data cleaning, feature engineering | pandas, Pydantic |
 | 2 | [Exploratory Analysis](notebooks/02_exploratory_analysis.ipynb) | Win rates, PnL distributions, hold time patterns, equity curves | pandas, matplotlib, seaborn |
 | 3 | [Statistical Testing](notebooks/03_statistical_testing.ipynb) | Hypothesis testing, confidence intervals, streak analysis | scipy, numpy |
